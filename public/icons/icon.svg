@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Logo Simulasi Ujian Online (UO) mandiri Universitas Terbuka">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#002868" />
+      <stop offset="100%" stop-color="#004DB8" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD028" />
+      <stop offset="100%" stop-color="#F5B700" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Square App Badge -->
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="url(#bgGrad)" stroke="#F5B700" stroke-width="16" />
+
+  <!-- Subtle Inner Frame -->
+  <rect x="44" y="44" width="424" height="424" rx="72" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="4" />
+
+  <!-- Graduation Mortarboard Cap -->
+  <polygon points="256,104 392,162 256,220 120,162" fill="url(#goldGrad)" />
+  <path d="M174,190 L174,238 C174,258 212,276 256,276 C300,276 338,258 338,238 L338,190 L256,225 Z" fill="#FFFFFF" fill-opacity="0.95" />
+  <!-- Cap Tassel -->
+  <line x1="366" y1="173" x2="366" y2="236" stroke="#FFD028" stroke-width="10" stroke-linecap="round" />
+  <circle cx="366" cy="244" r="11" fill="#FFD028" />
+
+  <!-- Open Book Pages -->
+  <path d="M108,292 C148,274 206,278 248,304 L248,402 C206,378 148,374 108,390 Z" fill="#FFFFFF" />
+  <path d="M404,292 C364,274 306,278 264,304 L264,402 C306,378 364,374 404,390 Z" fill="#E8F0FE" />
+  <!-- Book Spine Highlight -->
+  <rect x="248" y="302" width="16" height="102" rx="6" fill="#F5B700" />
+
+  <!-- Verification Checkmark Badge on Book -->
+  <circle cx="256" cy="348" r="42" fill="#002868" stroke="#F5B700" stroke-width="8" />
+  <path d="M236,348 L250,362 L278,332" fill="none" stroke="#F5B700" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

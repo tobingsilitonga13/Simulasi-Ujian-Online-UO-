@@ -1,0 +1,6 @@
+{
+  "name": "Simulasi UO Semester 7 by: Mr. Tobing",
+  "description": "Simulasi Ujian Online (UO) Universitas Terbuka Semester 7 PGSD untuk mata kuliah PDGK4204, SPGK4404, IDIK4017, dan IDIK4008.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

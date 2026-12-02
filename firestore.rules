@@ -1,0 +1,116 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net: Default-deny all reads and writes
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Reusable Hardened Primitives
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isDeveloperAdmin() {
+      return isSignedIn() &&
+        request.auth.token.email_verified == true &&
+        request.auth.token.email == 'tobingsilitonga13@gmail.com';
+    }
+
+    function isValidReflection(data) {
+      return data.keys().hasAll([
+          'studentName',
+          'courseLabel',
+          'readiness',
+          'reflectionText',
+          'nextAction',
+          'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'studentName',
+          'courseLabel',
+          'readiness',
+          'examScore',
+          'reflectionText',
+          'nextAction',
+          'createdAt'
+        ]) &&
+        data.studentName is string &&
+        data.studentName.size() >= 2 &&
+        data.studentName.size() <= 80 &&
+        data.courseLabel is string &&
+        data.courseLabel.size() >= 1 &&
+        data.courseLabel.size() <= 120 &&
+        data.readiness is string &&
+        data.readiness in ['menguasai', 'pendalaman', 'kesulitan'] &&
+        data.reflectionText is string &&
+        data.reflectionText.size() >= 10 &&
+        data.reflectionText.size() <= 1500 &&
+        data.nextAction is string &&
+        data.nextAction.size() <= 300 &&
+        (!('examScore' in data) || (
+          data.examScore is number &&
+          data.examScore >= 0 &&
+          data.examScore <= 100
+        )) &&
+        data.createdAt is timestamp &&
+        data.createdAt == request.time;
+    }
+
+    function isValidDeveloperRating(data) {
+      return data.keys().hasAll([
+          'studentName',
+          'prodi',
+          'rating',
+          'feedbackText',
+          'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'studentName',
+          'prodi',
+          'rating',
+          'feedbackText',
+          'createdAt'
+        ]) &&
+        data.studentName is string &&
+        data.studentName.size() >= 2 &&
+        data.studentName.size() <= 80 &&
+        data.prodi is string &&
+        data.prodi in ['PGSD', 'PAI', 'KEARSIPAN'] &&
+        data.rating is int &&
+        data.rating >= 1 &&
+        data.rating <= 5 &&
+        data.feedbackText is string &&
+        data.feedbackText.size() <= 1500 &&
+        data.createdAt is timestamp &&
+        data.createdAt == request.time;
+    }
+
+    // Participant Self-Reflections: participants can submit validated entries; only the developer can read/delete in real time
+    match /reflections/{reflectionId} {
+      allow get: if isDeveloperAdmin() && isValidId(reflectionId);
+      allow list: if isDeveloperAdmin();
+      allow create: if isValidId(reflectionId) && isValidReflection(incoming());
+      allow update: if false;
+      allow delete: if isDeveloperAdmin() && isValidId(reflectionId);
+    }
+
+    // Participant Developer Ratings: participants can submit validated ratings; only the developer can read/delete in real time
+    match /developer_ratings/{ratingId} {
+      allow get: if isDeveloperAdmin() && isValidId(ratingId);
+      allow list: if isDeveloperAdmin();
+      allow create: if isValidId(ratingId) && isValidDeveloperRating(incoming());
+      allow update: if false;
+      allow delete: if isDeveloperAdmin() && isValidId(ratingId);
+    }
+  }
+}

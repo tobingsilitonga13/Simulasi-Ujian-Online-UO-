@@ -1,0 +1,112 @@
+{
+  "entities": {
+    "Reflection": {
+      "title": "Reflection",
+      "description": "Self-reflection entry submitted by an exam participant after practicing or finishing a simulation.",
+      "type": "object",
+      "properties": {
+        "studentName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80,
+          "description": "Participant display name."
+        },
+        "courseLabel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "Course code/title or study topic."
+        },
+        "readiness": {
+          "type": "string",
+          "enum": ["menguasai", "pendalaman", "kesulitan"],
+          "description": "Self-assessed mastery readiness level."
+        },
+        "examScore": {
+          "type": "number",
+          "description": "Optional simulation exam score between 0 and 100."
+        },
+        "reflectionText": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 1500,
+          "description": "Participant reflection notes on exam experience and difficult topics."
+        },
+        "nextAction": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 300,
+          "description": "Optional follow-up study plan."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Authoritative server timestamp when the reflection was submitted."
+        }
+      },
+      "required": [
+        "studentName",
+        "courseLabel",
+        "readiness",
+        "reflectionText",
+        "nextAction",
+        "createdAt"
+      ]
+    },
+    "DeveloperRating": {
+      "title": "DeveloperRating",
+      "description": "App rating (1-5 stars) and constructive feedback submitted by a participant for the developer (Mr. T).",
+      "type": "object",
+      "properties": {
+        "studentName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80,
+          "description": "Participant display name or default label."
+        },
+        "prodi": {
+          "type": "string",
+          "enum": ["PGSD", "PAI", "KEARSIPAN"],
+          "description": "Study program selected by the participant."
+        },
+        "rating": {
+          "type": "number",
+          "enum": [1, 2, 3, 4, 5],
+          "description": "Star rating from 1 to 5."
+        },
+        "feedbackText": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 1500,
+          "description": "Optional appreciation, bug report, or feature suggestion for the developer."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Authoritative server timestamp when the rating was submitted."
+        }
+      },
+      "required": [
+        "studentName",
+        "prodi",
+        "rating",
+        "feedbackText",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/reflections/{reflectionId}": {
+      "schema": {
+        "$ref": "#/entities/Reflection"
+      },
+      "description": "Collection of participant exam reflections ordered by server creation timestamp for real-time developer review."
+    },
+    "/developer_ratings/{ratingId}": {
+      "schema": {
+        "$ref": "#/entities/DeveloperRating"
+      },
+      "description": "Collection of participant star ratings and feedback for the developer, monitored in real time."
+    }
+  }
+}

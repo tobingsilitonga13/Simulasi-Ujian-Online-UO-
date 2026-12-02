@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    --theme-page-bg: #F2F6FC;
+    --theme-header-top: #001B48;
+    --theme-header-main: #002868;
+    --theme-header-border: #001D4D;
+    --theme-hero-from: #00225B;
+    --theme-hero-via: #0A4DA2;
+    --theme-hero-to: #0D7B83;
+    --theme-primary: #003B8E;
+    --theme-primary-hover: #002868;
+    --theme-secondary: #0F766E;
+    --theme-secondary-hover: #115E59;
+    --theme-accent: #F5B700;
+    --theme-accent-hover: #FFD028;
+    --theme-accent-text: #002868;
+    --theme-tint-bg: #EFF6FF;
+    --theme-tint-border: #BFDBFE;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--theme-page-bg);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes arduino-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes arduino-color-shift {
+  0%, 100% {
+    color: #FDE047;
+  }
+  33% {
+    color: #67E8F9;
+  }
+  66% {
+    color: #6EE7B7;
+  }
+}
+
+.arduino-marquee-track {
+  display: inline-flex;
+  align-items: center;
+  width: max-content;
+  will-change: transform;
+  animation: arduino-marquee 22s linear infinite;
+}
+
+.arduino-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.arduino-marquee-colored {
+  animation: arduino-color-shift 9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
