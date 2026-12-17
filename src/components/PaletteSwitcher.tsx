@@ -14,7 +14,7 @@ export const PaletteSwitcher: React.FC<PaletteSwitcherProps> = ({
   return (
     <div
       data-testid="palette-switcher"
-      className="panel-theme-card rounded-xl border p-4 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+      className="panel-theme-card rounded-xl border p-4 shadow-sm flex flex-col gap-3"
     >
       <div className="flex items-center gap-2.5 min-w-0">
         <div
@@ -40,7 +40,7 @@ export const PaletteSwitcher: React.FC<PaletteSwitcherProps> = ({
       <div
         role="group"
         aria-label="Pilih Palet Warna Aplikasi"
-        className="grid grid-cols-2 lg:grid-cols-4 gap-2 shrink-0"
+        className="grid grid-cols-2 sm:grid-cols-4 gap-2 w-full"
       >
         {THEME_PALETTES.map((palette) => {
           const isSelected = palette.id === activePalette;

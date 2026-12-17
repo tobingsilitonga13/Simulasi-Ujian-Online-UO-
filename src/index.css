@@ -212,13 +212,11 @@
   position: relative;
   background: linear-gradient(
     138deg,
-    rgba(255, 255, 255, 0.86) 0%,
-    rgba(239, 246, 255, 0.78) 52%,
-    rgba(254, 249, 195, 0.72) 100%
+    rgba(255, 255, 255, 0.96) 0%,
+    rgba(239, 246, 255, 0.93) 52%,
+    rgba(254, 249, 195, 0.90) 100%
   );
-  backdrop-filter: blur(18px) saturate(165%);
-  -webkit-backdrop-filter: blur(18px) saturate(165%);
-  border: 1px solid rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.92);
   box-shadow:
     0 14px 34px -16px rgba(0, 40, 104, 0.24),
     0 6px 16px -10px rgba(202, 138, 4, 0.22),
@@ -265,8 +263,6 @@
 .morph-glass-btn {
   position: relative;
   overflow: hidden;
-  backdrop-filter: blur(14px) saturate(175%);
-  -webkit-backdrop-filter: blur(14px) saturate(175%);
   border: 1px solid rgba(255, 255, 255, 0.42);
   box-shadow:
     0 10px 24px -10px rgba(0, 40, 104, 0.48),

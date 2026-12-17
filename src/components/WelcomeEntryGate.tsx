@@ -18,7 +18,7 @@ import {
   validateBirthdayWishInput,
   validateInitialCheckin,
 } from '../utils/welcomeCheckin';
-import { VantaHeroBackground } from './VantaHeroBackground';
+import { BlenderCampus3DScene } from './BlenderCampus3DScene';
 import appEmblemLogo from '../assets/images/logo_mr_t_resmi.webp';
 
 type EntryRoleOption = 'mahasiswa' | 'developer' | null;
@@ -186,13 +186,23 @@ export const WelcomeEntryGate: React.FC<WelcomeEntryGateProps> = ({
   return (
     <div
       data-testid="welcome-entry-gate"
-      className="relative min-h-screen flex flex-col justify-between overflow-hidden text-white transition-colors"
-      style={{
-        background:
-          'linear-gradient(135deg, var(--theme-hero-from) 0%, var(--theme-hero-via) 52%, var(--theme-hero-to) 100%)',
-      }}
+      className="relative min-h-screen flex flex-col justify-between overflow-hidden bg-[#070c17] text-white transition-colors"
     >
-      <VantaHeroBackground paletteId={activePalette} />
+      <BlenderCampus3DScene
+        mode="welcome"
+        paletteId={activePalette}
+        className="fixed inset-0 z-0"
+      />
+
+      {/* Atmospheric Twilight Scrim for Crisp Typography Over 3D Scene */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none fixed inset-0 z-[1]"
+        style={{
+          background:
+            'radial-gradient(circle at 50% 42%, rgba(7, 12, 23, 0.36) 0%, rgba(7, 12, 23, 0.78) 68%, rgba(5, 8, 17, 0.90) 100%)',
+        }}
+      />
 
       {/* Centered Entry Workspace */}
       <main className="relative z-10 flex-1 flex flex-col items-center justify-center px-4 sm:px-6 py-7 sm:py-10">
@@ -213,13 +223,13 @@ export const WelcomeEntryGate: React.FC<WelcomeEntryGateProps> = ({
                   e.currentTarget.src = appEmblemLogo;
                 }
               }}
-              className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-contain drop-shadow-xl"
+              className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-contain drop-shadow-[0_12px_28px_rgba(0,0,0,0.65)]"
             />
             <div className="space-y-0.5">
-              <p className="text-lg sm:text-xl font-extrabold tracking-normal text-white">
+              <p className="font-display text-xl sm:text-2xl font-extrabold tracking-tight text-white drop-shadow-sm">
                 {branding.appName}
               </p>
-              <p className="text-xs sm:text-sm font-medium text-white/85">
+              <p className="text-xs sm:text-sm font-medium text-amber-300/95">
                 {branding.appSubtitle}
               </p>
             </div>
@@ -232,22 +242,15 @@ export const WelcomeEntryGate: React.FC<WelcomeEntryGateProps> = ({
             transition={{ duration: 0.24, delay: 0.02, ease: 'easeOut' }}
             aria-label="Motivasi Gaul Harian"
             data-testid="welcome-daily-motivation"
-            className="panel-theme-card text-slate-900 rounded-2xl overflow-hidden shadow-lg border"
+            className="rounded-2xl overflow-hidden shadow-[0_20px_50px_-14px_rgba(0,0,0,0.75)] border border-amber-400/25 bg-[#0b1324]/92 text-slate-100"
           >
             <div className="px-5 py-3.5 sm:px-6 sm:py-4 flex items-start gap-3">
-              <div
-                className="w-9 h-9 rounded-lg border flex items-center justify-center shrink-0 mt-0.5"
-                style={{
-                  backgroundColor: 'var(--theme-tint-bg)',
-                  borderColor: 'var(--theme-tint-border)',
-                  color: 'var(--theme-primary)',
-                }}
-              >
+              <div className="w-9 h-9 rounded-lg border border-amber-400/35 bg-amber-400/15 text-amber-300 flex items-center justify-center shrink-0 mt-0.5">
                 <Sparkles className="w-4 h-4" aria-hidden="true" />
               </div>
               <div className="min-w-0 space-y-1">
-                <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] font-bold uppercase tracking-wider text-slate-500">
-                  <span style={{ color: 'var(--theme-primary)' }}>Motivasi Gaul Hari Ini</span>
+                <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] font-bold uppercase tracking-wider text-slate-400">
+                  <span className="text-amber-300">Motivasi Gaul Hari Ini</span>
                   <span aria-hidden="true">·</span>
                   <span>{fullDateLabel}</span>
                   <span aria-hidden="true">·</span>
@@ -255,7 +258,7 @@ export const WelcomeEntryGate: React.FC<WelcomeEntryGateProps> = ({
                 </div>
                 <p
                   data-testid="welcome-daily-quote-text"
-                  className="text-xs sm:text-sm font-bold text-slate-900 leading-relaxed"
+                  className="text-xs sm:text-sm font-semibold text-white leading-relaxed"
                 >
                   “{dailyMotivation.quote}”
                 </p>
@@ -417,7 +420,7 @@ export const WelcomeEntryGate: React.FC<WelcomeEntryGateProps> = ({
             transition={{ duration: 0.25, delay: 0.05, ease: [0.16, 1, 0.3, 1] }}
             aria-labelledby="welcome-panel-heading"
             data-testid="welcome-role-panel"
-            className="panel-theme-card text-slate-900 rounded-2xl overflow-hidden shadow-2xl border"
+            className="rounded-2xl overflow-hidden shadow-[0_28px_64px_-16px_rgba(0,0,0,0.85)] border border-slate-700/80 bg-[#0c1528]/94 text-slate-100"
           >
             <div
               className="h-1.5 w-full"
@@ -431,13 +434,12 @@ export const WelcomeEntryGate: React.FC<WelcomeEntryGateProps> = ({
               <div className="space-y-1">
                 <h1
                   id="welcome-panel-heading"
-                  className="font-display text-2xl sm:text-[26px] font-extrabold tracking-tight"
-                  style={{ color: 'var(--theme-primary)' }}
+                  className="font-display text-2xl sm:text-[28px] font-extrabold tracking-tight text-white"
                 >
-                  Masuk Sebagai
+                  Masuk <span className="text-amber-300">Sebagai</span>
                 </h1>
-                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  Pilih akses peran Anda untuk mulai menggunakan platform belajar dan alat pendukung mahasiswa.
+                <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                  Pilih akses peran Anda untuk masuk ke ruang 3D platform belajar mahasiswa Universitas Terbuka.
                 </p>
               </div>
 
@@ -568,15 +570,15 @@ export const WelcomeEntryGate: React.FC<WelcomeEntryGateProps> = ({
                   transition={{ duration: 0.18, ease: 'easeOut' }}
                   onSubmit={handleSubmitStudent}
                   data-testid="welcome-mahasiswa-form"
-                  className="pt-4 border-t border-slate-200/80 space-y-4"
+                  className="pt-4 border-t border-slate-700/70 space-y-4"
                 >
                   {/* Step 1: Full Name */}
                   <div className="space-y-1.5">
                     <label
                       htmlFor="welcome-student-name-input"
-                      className="block text-sm font-bold text-slate-800"
+                      className="block text-sm font-bold text-slate-100"
                     >
-                      Nama Lengkap <span className="text-rose-600">*</span>
+                      Nama Lengkap <span className="text-rose-400">*</span>
                     </label>
                     <input
                       ref={inputRef}
@@ -587,14 +589,14 @@ export const WelcomeEntryGate: React.FC<WelcomeEntryGateProps> = ({
                       onChange={(e) => handleNameChange(e.target.value)}
                       placeholder="Contoh: Tarisa Fitri"
                       autoComplete="name"
-                      className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-base text-slate-900 placeholder:text-slate-400 bg-white transition-colors focus:outline-none focus:ring-2 focus:border-[#003B8E] focus:ring-[#003B8E]/20"
+                      className="w-full px-4 py-2.5 rounded-xl border border-slate-600 text-base text-white placeholder:text-slate-400 bg-slate-950/90 transition-colors focus:outline-none focus:ring-2 focus:border-amber-400 focus:ring-amber-400/25"
                     />
                   </div>
 
                   {/* Step 2: Kabar & Perasaan Awal */}
                   <div className="space-y-2">
-                    <p className="text-sm font-bold text-slate-800">
-                      Gimana kabarmu hari ini? <span className="text-rose-600">*</span>
+                    <p className="text-sm font-bold text-slate-100">
+                      Gimana kabarmu hari ini? <span className="text-rose-400">*</span>
                     </p>
                     <div
                       role="radiogroup"
@@ -612,20 +614,11 @@ export const WelcomeEntryGate: React.FC<WelcomeEntryGateProps> = ({
                             data-testid={`checkin-mood-${opt.id}`}
                             onClick={() => handleSelectMood(opt.id)}
                             title={opt.hint}
-                            className={`min-h-[44px] px-3 py-2 rounded-xl border text-left text-xs font-bold transition-all cursor-pointer flex items-center gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-900 ${
+                            className={`min-h-[44px] px-3 py-2 rounded-xl border text-left text-xs font-bold transition-all cursor-pointer flex items-center gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300 ${
                               active
-                                ? 'shadow-sm bg-white'
-                                : 'bg-white/75 border-slate-300/80 text-slate-700 hover:bg-white'
+                                ? 'border-amber-400 bg-amber-400/15 text-amber-200 shadow-sm'
+                                : 'bg-slate-900/90 border-slate-700 text-slate-200 hover:bg-slate-800 hover:border-slate-500'
                             }`}
-                            style={
-                              active
-                                ? {
-                                    borderColor: 'var(--theme-primary)',
-                                    backgroundColor: 'var(--theme-tint-bg)',
-                                    color: 'var(--theme-primary)',
-                                  }
-                                : undefined
-                            }
                           >
                             <span className="text-base leading-none shrink-0" aria-hidden="true">
                               {opt.emoji}
@@ -647,17 +640,13 @@ export const WelcomeEntryGate: React.FC<WelcomeEntryGateProps> = ({
                     >
                       <div
                         data-testid="welcome-personalized-greeting"
-                        className="rounded-xl border p-3.5 sm:p-4 space-y-1.5"
-                        style={{
-                          backgroundColor: 'var(--theme-tint-bg)',
-                          borderColor: 'var(--theme-tint-border)',
-                        }}
+                        className="rounded-xl border border-amber-400/35 bg-slate-900/90 p-3.5 sm:p-4 space-y-1.5"
                       >
-                        <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider" style={{ color: 'var(--theme-primary)' }}>
+                        <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-amber-300">
                           <HeartHandshake className="w-4 h-4 shrink-0" aria-hidden="true" />
                           <span>Sapaan &amp; Refleksi Awal</span>
                         </div>
-                        <p className="text-xs sm:text-sm font-semibold text-slate-800 leading-relaxed">
+                        <p className="text-xs sm:text-sm font-semibold text-slate-100 leading-relaxed">
                           {contextualGreeting}
                         </p>
                       </div>
@@ -665,9 +654,9 @@ export const WelcomeEntryGate: React.FC<WelcomeEntryGateProps> = ({
                       <div className="space-y-1.5">
                         <label
                           htmlFor="welcome-reflection-answer-input"
-                          className="block text-sm font-bold text-slate-800"
+                          className="block text-sm font-bold text-slate-100"
                         >
-                          Jawaban / Cerita Singkatmu <span className="text-rose-600">*</span>
+                          Jawaban / Cerita Singkatmu <span className="text-rose-400">*</span>
                         </label>
                         <textarea
                           ref={answerRef}
@@ -681,7 +670,7 @@ export const WelcomeEntryGate: React.FC<WelcomeEntryGateProps> = ({
                             if (errorMsg) setErrorMsg(null);
                           }}
                           placeholder="Ceritakan singkat di sini ya 😀"
-                          className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-slate-900 placeholder:text-slate-400 bg-white resize-y focus:outline-none focus:ring-2 focus:border-[#003B8E] focus:ring-[#003B8E]/20"
+                          className="w-full px-4 py-2.5 rounded-xl border border-slate-600 text-sm text-white placeholder:text-slate-400 bg-slate-950/90 resize-y focus:outline-none focus:ring-2 focus:border-amber-400 focus:ring-amber-400/25"
                         />
                       </div>
                     </motion.div>
@@ -692,7 +681,7 @@ export const WelcomeEntryGate: React.FC<WelcomeEntryGateProps> = ({
                       id="welcome-checkin-error"
                       role="alert"
                       data-testid="welcome-checkin-error"
-                      className="text-xs font-semibold text-rose-600"
+                      className="text-xs font-semibold text-rose-400"
                     >
                       {errorMsg}
                     </p>
@@ -701,8 +690,7 @@ export const WelcomeEntryGate: React.FC<WelcomeEntryGateProps> = ({
                   <button
                     type="submit"
                     data-testid="welcome-enter-btn"
-                    className="w-full min-h-[44px] py-3 px-4 rounded-xl text-white font-bold text-sm inline-flex items-center justify-center gap-2 transition-all hover:brightness-110 active:scale-[0.99] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-900"
-                    style={{ backgroundColor: 'var(--theme-primary)' }}
+                    className="w-full min-h-[44px] py-3 px-4 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-sm inline-flex items-center justify-center gap-2 transition-all active:scale-[0.99] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
                   >
                     <span>Masuk ke Aplikasi</span>
                     <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />

@@ -7,6 +7,7 @@ import {
   BookOpen,
   BookOpenCheck,
   CheckCircle2,
+  ChevronDown,
   ClipboardCheck,
   Clock,
   ExternalLink,
@@ -75,7 +76,12 @@ import { PrivacyPolicyModal } from './PrivacyPolicyModal';
 import { CustomFeatureReaderModal } from './CustomFeatureReaderModal';
 import { PWAInstallButton } from './PWAInstallButton';
 import { HeroControlPanel, HeroPanelTab } from './HeroControlPanel';
-import { VantaHeroBackground } from './VantaHeroBackground';
+import { BlenderCampus3DScene } from './BlenderCampus3DScene';
+import { RemotionPhoneShowcase } from './RemotionPhoneShowcase';
+import {
+  resolveChapterFromScrollProgress,
+  Scene3DChapterId,
+} from '../utils/scene3dChoreography';
 import { RoughHighlight } from './RoughHighlight';
 import { LottieIllustration } from './LottieIllustration';
 import appEmblemLogo from '../assets/images/logo_mr_t_resmi.webp';
@@ -226,7 +232,29 @@ export const HomePage: React.FC<HomePageProps> = ({
   const [avatarFailed, setAvatarFailed] = useState(false);
   const [calculatorScheme, setCalculatorScheme] = useState<CourseCategory>('TTM');
   const [marqueeSpeed, setMarqueeSpeed] = useState<number>(() => loadSavedMarqueeSpeed());
+  const [scrollProgress, setScrollProgress] = useState<number>(0);
+  const [openFaqIdx, setOpenFaqIdx] = useState<number | null>(0);
   const { scrollTo } = useSmoothScroll();
+
+  useEffect(() => {
+    if (activeApp !== 'launcher' || typeof window === 'undefined') {
+      setScrollProgress(0);
+      return;
+    }
+    const updateScroll = () => {
+      const doc = document.documentElement;
+      const maxScroll = Math.max(1, doc.scrollHeight - window.innerHeight);
+      const next = Math.max(0, Math.min(1, window.scrollY / maxScroll));
+      setScrollProgress(next);
+    };
+    updateScroll();
+    window.addEventListener('scroll', updateScroll, { passive: true });
+    window.addEventListener('resize', updateScroll, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', updateScroll);
+      window.removeEventListener('resize', updateScroll);
+    };
+  }, [activeApp]);
 
   useEffect(() => {
     const { speed, heroDurationSec, subDurationSec, rainbowDurationSec } =
@@ -408,15 +436,59 @@ export const HomePage: React.FC<HomePageProps> = ({
             ? 'grid-cols-5'
             : 'grid-cols-6';
 
+  const { chapterId: activeSceneChapter } = resolveChapterFromScrollProgress(scrollProgress);
+
+  const handleJumpToChapter = (chapter: Scene3DChapterId) => {
+    const idMap: Record<Scene3DChapterId, string> = {
+      hero: '#remotion-ch-hero',
+      apps: '#remotion-ch-apps',
+      roles: '#remotion-ch-roles',
+      radar: '#remotion-ch-radar',
+      faq: '#remotion-ch-faq',
+    };
+    scrollTo(idMap[chapter], { offset: -76 });
+  };
+
   return (
-    <div className="min-h-screen flex flex-col text-slate-900 bg-academic-canvas transition-colors">
+    <div
+      className={`min-h-screen flex flex-col transition-colors ${
+        activeApp === 'launcher'
+          ? 'relative bg-[#070c17] text-slate-100'
+          : 'text-slate-900 bg-academic-canvas'
+      }`}
+    >
+      {activeApp === 'launcher' && (
+        <>
+          <BlenderCampus3DScene
+            mode="remotion-scroll"
+            paletteId={activePalette}
+            scrollProgress={scrollProgress}
+            className="fixed inset-0 z-0"
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none fixed inset-0 z-[1]"
+            style={{
+              background:
+                'linear-gradient(105deg, rgba(7, 12, 23, 0.78) 0%, rgba(7, 12, 23, 0.30) 52%, rgba(7, 12, 23, 0.62) 100%)',
+            }}
+          />
+        </>
+      )}
+
       {/* Top Bar Contract: Compact 3-zone sticky header */}
       <header
-        className="sticky top-0 z-30 text-white border-b transition-colors"
-        style={{
-          backgroundColor: 'var(--theme-header-main)',
-          borderColor: 'var(--theme-header-border)',
-        }}
+        className={`sticky top-0 z-30 text-white border-b transition-colors ${
+          activeApp === 'launcher' ? 'bg-[#070c17]/92 border-white/15' : ''
+        }`}
+        style={
+          activeApp === 'launcher'
+            ? undefined
+            : {
+                backgroundColor: 'var(--theme-header-main)',
+                borderColor: 'var(--theme-header-border)',
+              }
+        }
       >
         <div className="max-w-[1440px] mx-auto px-3 sm:px-6 h-14 lg:h-16 flex items-center justify-between gap-2 lg:gap-5">
           <div className="flex items-center gap-2.5 min-w-0">
@@ -631,351 +703,511 @@ export const HomePage: React.FC<HomePageProps> = ({
         )}
 
         <div className="flex-1 min-w-0 flex flex-col">
-          {/* HALAMAN AWAL: 4 BAR UTAMA YANG SIMPEL & PROFESIONAL */}
+          {/* HALAMAN AWAL: BLENDER + REMOTION FULL 3D SCROLL SHOWCASE */}
           {activeApp === 'launcher' && (
-            <main id="beranda-utama" className="flex-1">
-              <section
-                className="relative overflow-hidden text-white border-b-4 transition-colors"
-                style={{
-                  background:
-                    'linear-gradient(135deg, var(--theme-hero-from) 0%, var(--theme-hero-via) 55%, var(--theme-hero-to) 100%)',
-                  borderColor: 'var(--theme-accent)',
-                }}
-              >
-                <VantaHeroBackground paletteId={activePalette} />
-                <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6 lg:py-8 space-y-4">
-                  <p
-                    data-testid="launcher-brand-subtitle"
-                    className="text-center text-[13px] sm:text-[15px] lg:text-base font-extrabold uppercase tracking-[0.12em] text-[#FEF08A] drop-shadow-[0_1px_2px_rgba(0,0,0,0.45)]"
-                  >
-                    {branding.fullTitle}
-                  </p>
+            <main id="beranda-utama" className="relative z-10 flex-1">
+              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 lg:py-10">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+                  {/* Left Column: Remotion Scroll Story Chapters & Full Portal Controls */}
+                  <div className="lg:col-span-7 space-y-12 lg:space-y-16">
+                    {/* CHAPTER 1: HERO DIORAMA + ARDUINO MARQUEE + LAUNCHER DOCK */}
+                    <section id="remotion-ch-hero" className="space-y-5">
+                      <div className="flex items-center gap-3">
+                        <img
+                          src={branding.logoSrc}
+                          alt={`Logo ${branding.fullTitle}`}
+                          data-testid="launcher-hero-logo"
+                          onError={(e) => {
+                            if (e.currentTarget.src !== appEmblemLogo) {
+                              e.currentTarget.src = appEmblemLogo;
+                            }
+                          }}
+                          className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl object-contain drop-shadow-[0_10px_24px_rgba(0,0,0,0.65)] shrink-0"
+                        />
+                        <div>
+                          <p
+                            data-testid="launcher-brand-subtitle"
+                            className="text-xs sm:text-sm font-extrabold uppercase tracking-[0.14em] text-amber-300"
+                          >
+                            {branding.fullTitle}
+                          </p>
+                          <p className="text-xs text-slate-300">
+                            Lingkungan 3D Interaktif Mahasiswa Universitas Terbuka
+                          </p>
+                        </div>
+                      </div>
 
-                  <div className="flex flex-col items-center sm:flex-row sm:items-center gap-4">
-                    <img
-                      src={branding.logoSrc}
-                      alt={`Logo ${branding.fullTitle}`}
-                      data-testid="launcher-hero-logo"
-                      onError={(e) => {
-                        if (e.currentTarget.src !== appEmblemLogo) {
-                          e.currentTarget.src = appEmblemLogo;
-                        }
-                      }}
-                      className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl object-contain drop-shadow-lg shrink-0"
-                    />
-
-                    <div className="flex-1 w-full min-w-0 space-y-2">
-                      {/* Arduino LED Running Welcome Banner */}
-                      <div
-                        data-testid="launcher-arduino-marquee"
-                        aria-label={welcomeMarqueeText}
-                        className="w-full overflow-hidden rounded-xl border border-white/25 bg-slate-950/85 px-4 py-3 shadow-[inset_0_2px_10px_rgba(0,0,0,0.65)]"
-                      >
-                        <h1 className="sr-only">
-                          {welcomeMarqueeText}
+                      <div className="space-y-2.5">
+                        <h1 className="font-display text-3xl sm:text-5xl font-extrabold leading-[1.08] tracking-tight text-white">
+                          Kampus Digital UT,{' '}
+                          <span className="text-amber-300">hadir di genggamanmu.</span>
                         </h1>
-                        <div className="arduino-marquee-hero-track text-sm sm:text-base font-extrabold tracking-wide whitespace-nowrap">
-                          <span className="arduino-led-colored pr-16">
-                            {welcomeMarqueeText}
-                          </span>
-                          <span aria-hidden="true" className="arduino-led-colored pr-16">
-                            {welcomeMarqueeText}
-                          </span>
-                        </div>
-                      </div>
-
-                      {/* Sub-keterangan teks berjalan tanpa kotak Arduino */}
-                      <div
-                        data-testid="launcher-sub-marquee"
-                        aria-label={subMarqueeText}
-                        className="w-full overflow-hidden py-1"
-                      >
-                        <div className="arduino-marquee-track text-xs sm:text-sm font-semibold text-[#FEF08A] whitespace-nowrap">
-                          <span className="pr-16">
-                            {subMarqueeText}
-                          </span>
-                          <span aria-hidden="true" className="pr-16">
-                            {subMarqueeText}
-                          </span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
-
-              <section className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6 lg:py-8 flex flex-col gap-5">
-                {studioConfig.announcementEnabled &&
-                  (studioConfig.announcementText.trim() ||
-                    (studioConfig.announcementCountdownEnabled &&
-                      Boolean(sanitizeCountdownTargetAt(studioConfig.announcementCountdownTargetAt)))) && (
-                  <div
-                    data-testid="portal-announcement-banner"
-                    role="status"
-                    className="rounded-2xl border border-amber-300 bg-amber-50 px-4 py-3.5 flex items-start gap-3 text-amber-950 shadow-xs"
-                  >
-                    <div className="w-8 h-8 rounded-lg bg-amber-500 text-white flex items-center justify-center shrink-0 mt-0.5">
-                      <Megaphone className="w-4 h-4" aria-hidden="true" />
-                    </div>
-                    <div className="flex-1 min-w-0">
-                      <p className="text-[11px] font-extrabold uppercase tracking-wider text-amber-800">
-                        Pengumuman Pengembang
-                      </p>
-                      {studioConfig.announcementText.trim() && (
-                        <p className="text-xs sm:text-sm font-semibold leading-relaxed text-slate-900 mt-0.5">
-                          {studioConfig.announcementText}
+                        <p className="text-sm sm:text-base text-slate-200 leading-relaxed max-w-xl">
+                          Simulasi 84 mata kuliah HOTS, alat dokumen PDF &amp; Word lokal, pra-cek kemiripan Drillbit, Modul Ajar PGSD, hingga asisten Karil dalam satu ruang belajar 3D terpadu.
                         </p>
-                      )}
-                      {studioConfig.announcementCountdownEnabled &&
-                        Boolean(sanitizeCountdownTargetAt(studioConfig.announcementCountdownTargetAt)) && (
-                        <div className="mt-2.5">
-                          <ArduinoCountdownDisplay
-                            targetAt={studioConfig.announcementCountdownTargetAt}
-                            label={studioConfig.announcementCountdownLabel}
-                          />
+                      </div>
+
+                      {/* Arduino LED Running Welcome Banner & Sub-Marquee */}
+                      <div className="space-y-1.5">
+                        <div
+                          data-testid="launcher-arduino-marquee"
+                          aria-label={welcomeMarqueeText}
+                          className="w-full overflow-hidden rounded-xl border border-amber-400/30 bg-[#040812]/95 px-4 py-2.5 shadow-[inset_0_2px_10px_rgba(0,0,0,0.75)]"
+                        >
+                          <div className="arduino-marquee-hero-track text-xs sm:text-sm font-extrabold tracking-wide whitespace-nowrap">
+                            <span className="arduino-led-colored pr-16">
+                              {welcomeMarqueeText}
+                            </span>
+                            <span aria-hidden="true" className="arduino-led-colored pr-16">
+                              {welcomeMarqueeText}
+                            </span>
+                          </div>
+                        </div>
+
+                        <div
+                          data-testid="launcher-sub-marquee"
+                          aria-label={subMarqueeText}
+                          className="w-full overflow-hidden py-0.5"
+                        >
+                          <div className="arduino-marquee-track text-xs font-semibold text-amber-200 whitespace-nowrap">
+                            <span className="pr-16">{subMarqueeText}</span>
+                            <span aria-hidden="true" className="pr-16">{subMarqueeText}</span>
+                          </div>
+                        </div>
+                      </div>
+
+                      {/* Pengumuman Pengembang + Countdown */}
+                      {studioConfig.announcementEnabled &&
+                        (studioConfig.announcementText.trim() ||
+                          (studioConfig.announcementCountdownEnabled &&
+                            Boolean(sanitizeCountdownTargetAt(studioConfig.announcementCountdownTargetAt)))) && (
+                        <div
+                          data-testid="portal-announcement-banner"
+                          role="status"
+                          className="rounded-2xl border border-amber-400/45 bg-amber-950/65 px-4 py-3.5 flex items-start gap-3 text-amber-50 shadow-md"
+                        >
+                          <div className="w-8 h-8 rounded-lg bg-amber-400 text-slate-950 flex items-center justify-center shrink-0 mt-0.5">
+                            <Megaphone className="w-4 h-4" aria-hidden="true" />
+                          </div>
+                          <div className="flex-1 min-w-0">
+                            <p className="text-[11px] font-extrabold uppercase tracking-wider text-amber-300">
+                              Pengumuman Pengembang
+                            </p>
+                            {studioConfig.announcementText.trim() && (
+                              <p className="text-xs sm:text-sm font-semibold leading-relaxed text-white mt-0.5">
+                                {studioConfig.announcementText}
+                              </p>
+                            )}
+                            {studioConfig.announcementCountdownEnabled &&
+                              Boolean(sanitizeCountdownTargetAt(studioConfig.announcementCountdownTargetAt)) && (
+                              <div className="mt-2.5">
+                                <ArduinoCountdownDisplay
+                                  targetAt={studioConfig.announcementCountdownTargetAt}
+                                  label={studioConfig.announcementCountdownLabel}
+                                />
+                              </div>
+                            )}
+                          </div>
                         </div>
                       )}
-                    </div>
-                  </div>
-                )}
 
-                {/* Compact Active Visitor / Role Context Line */}
-                <div
-                  data-testid="launcher-active-user-bar"
-                  className="flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm text-slate-600 px-1"
-                >
-                  <span className="inline-flex items-center gap-1.5 min-w-0">
-                    <User className="w-3.5 h-3.5 shrink-0 text-[#003B8E]" aria-hidden="true" />
-                    <span className="truncate">
-                      Masuk sebagai:{' '}
-                      <strong className="text-slate-900">
-                        {isNameReady ? trimmedStudentName : 'Mahasiswa/Pengunjung'}
-                      </strong>
-                      {studentMood && (
-                        <>
-                          <span aria-hidden="true" className="mx-1.5 text-slate-400">·</span>
-                          <span className="font-semibold text-slate-700">
-                            {CHECKIN_MOOD_LABELS[studentMood]}
+                      {/* Active Visitor / Role Context Line */}
+                      <div
+                        data-testid="launcher-active-user-bar"
+                        className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-white/15 bg-[#0b1324]/90 px-4 py-2.5 text-xs sm:text-sm text-slate-300"
+                      >
+                        <span className="inline-flex items-center gap-1.5 min-w-0">
+                          <User className="w-3.5 h-3.5 shrink-0 text-amber-300" aria-hidden="true" />
+                          <span className="truncate">
+                            Masuk sebagai:{' '}
+                            <strong className="text-white">
+                              {isNameReady ? trimmedStudentName : 'Mahasiswa/Pengunjung'}
+                            </strong>
+                            {studentMood && (
+                              <>
+                                <span aria-hidden="true" className="mx-1.5 text-slate-500">·</span>
+                                <span className="font-semibold text-amber-200">
+                                  {CHECKIN_MOOD_LABELS[studentMood]}
+                                </span>
+                              </>
+                            )}
                           </span>
-                        </>
-                      )}
-                    </span>
-                  </span>
-                  <button
-                    type="button"
-                    data-testid="launcher-switch-role-btn"
-                    onClick={onReturnToEntryGate}
-                    className="font-semibold text-[#003B8E] hover:text-[#002868] underline underline-offset-2 whitespace-nowrap shrink-0 cursor-pointer"
-                  >
-                    Ganti Peran / Ubah Nama
-                  </button>
-                </div>
-
-                {/* Menu Utama Portal (Dinamis Mengikuti Organisasi Pengembang) */}
-                <nav
-                  aria-label={`Navigasi Utama ${branding.appName}`}
-                  data-testid="portal-launcher-bars"
-                  className="fixed bottom-0 left-0 right-0 z-40 h-16 mobile-nav-theme-surface text-white shadow-[0_-6px_22px_rgba(15,23,42,0.22)] lg:static lg:w-full lg:max-w-5xl lg:mx-auto lg:h-[76px] lg:rounded-2xl lg:px-3 lg:border lg:border-white/25 lg:shadow-[0_18px_40px_-14px_rgba(0,40,104,0.45)]"
-                >
-                  <div className={`grid ${launcherDockGridClass} gap-0.5 sm:gap-1 h-full max-w-4xl mx-auto px-1`}>
-                    {effectiveLauncherBars.map((bar) => {
-                      const isSimulasi = bar.id === 'simulasi';
-                      const isDokumen = bar.id === 'dokumen';
-                      const isDrillbit = bar.id === 'drillbit';
-                      const isModul = bar.id === 'modul';
-                      const isKaril = bar.id === 'karil';
-
-                      const badgeBgClass = isSimulasi
-                        ? 'bg-gradient-to-br from-[#002868] via-[#2563EB] to-[#38BDF8] text-white'
-                        : isDokumen
-                          ? 'bg-gradient-to-br from-[#0F766E] via-[#06B6D4] to-[#10B981] text-white'
-                          : isDrillbit
-                            ? 'bg-gradient-to-br from-[#003B8E] via-[#1D4ED8] to-[#EAB308] text-white'
-                            : isModul
-                              ? 'bg-gradient-to-br from-[#059669] via-[#10B981] to-[#FACC15] text-white'
-                              : isKaril
-                                ? 'bg-gradient-to-br from-[#1E3A8A] via-[#0284C7] to-[#F59E0B] text-white'
-                                : 'bg-gradient-to-br from-[#6D28D9] via-[#9333EA] to-[#F59E0B] text-white';
-
-                      const BarIcon = isSimulasi
-                        ? MonitorCheck
-                        : isDokumen
-                          ? Files
-                          : isDrillbit
-                            ? FileSearch
-                            : isModul
-                              ? BookOpenCheck
-                              : isKaril
-                                ? BookMarked
-                                : ShieldCheck;
-
-                      return (
+                        </span>
                         <button
-                          key={bar.id}
                           type="button"
-                          data-testid={`launcher-bar-${bar.id}`}
-                          title={bar.title}
-                          aria-label={bar.title}
-                          onClick={() => handleLauncherAction(bar.id)}
-                          className="group relative min-h-[44px] h-full rounded-xl flex flex-col items-center justify-center gap-1 px-0.5 transition-all duration-200 ease-out hover:-translate-y-0.5 active:translate-y-0 hover:bg-white/12 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#FACC15]"
+                          data-testid="launcher-switch-role-btn"
+                          onClick={onReturnToEntryGate}
+                          className="font-semibold text-amber-300 hover:text-amber-200 underline underline-offset-2 whitespace-nowrap shrink-0 cursor-pointer"
                         >
-                          <span
-                            aria-hidden="true"
-                            className="absolute top-0 left-1/2 -translate-x-1/2 h-0.5 rounded-full bg-amber-300 w-0 opacity-0 group-hover:w-8 group-hover:opacity-100 group-focus-visible:w-8 group-focus-visible:opacity-100 transition-all duration-200"
-                          />
-                          <span
-                            className={`w-7 h-6 sm:w-8 sm:h-7 lg:w-9 lg:h-8 rounded-lg flex items-center justify-center shrink-0 ring-1 ring-white/30 shadow-xs transition-transform duration-200 ease-out group-hover:-translate-y-0.5 group-hover:scale-105 ${badgeBgClass}`}
-                          >
-                            <BarIcon className="w-[15px] h-[15px] sm:w-[17px] sm:h-[17px] lg:w-[18px] lg:h-[18px]" aria-hidden="true" />
-                          </span>
-                          <span className="text-[9.5px] sm:text-[10px] lg:text-xs leading-none whitespace-nowrap font-semibold text-white/95 group-hover:text-[#FEF08A]">
-                            {bar.shortLabel}
-                          </span>
+                          Ganti Peran / Ubah Nama
                         </button>
-                      );
-                    })}
-                  </div>
-                </nav>
+                      </div>
 
-                {/* Ringkasan Sub-Aplikasi & Akses Profil / Privasi */}
-                <div className="morph-glass-card rounded-3xl p-5 sm:p-6 space-y-4">
-                  <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-                    <div className="space-y-1">
-                      <p className="text-xs font-extrabold uppercase tracking-wider text-[#003B8E]">
-                        {Math.max(1, effectiveLauncherBars.filter((b) => b.id !== 'privasi').length)} Sub-Aplikasi Terpadu · Gratis untuk Mahasiswa UT
-                      </p>
-                      <h2 data-testid="summary-brand-title" className="text-lg sm:text-xl font-extrabold text-slate-900">
-                        {branding.appName}
-                      </h2>
-                      <p className="text-xs sm:text-sm text-slate-700 leading-relaxed prose-justify max-w-2xl">
-                        Pilih salah satu dari menu utama ({effectiveLauncherBars.map((b) => b.title).join(', ')}) atau buka navigator untuk melompat langsung ke fitur spesifik.
-                      </p>
-                    </div>
+                      {/* Menu Utama Portal (6 Bar Dinamis Mengikuti Organisasi Pengembang) */}
+                      <nav
+                        aria-label={`Navigasi Utama ${branding.appName}`}
+                        data-testid="portal-launcher-bars"
+                        className="fixed bottom-0 left-0 right-0 z-40 h-16 mobile-nav-theme-surface text-white shadow-[0_-6px_22px_rgba(15,23,42,0.45)] lg:static lg:w-full lg:h-[78px] lg:rounded-2xl lg:px-3 lg:border lg:border-white/20 lg:bg-[#0c1528]/94 lg:shadow-[0_18px_40px_-14px_rgba(0,0,0,0.75)]"
+                      >
+                        <div className={`grid ${launcherDockGridClass} gap-0.5 sm:gap-1 h-full max-w-4xl mx-auto px-1`}>
+                          {effectiveLauncherBars.map((bar) => {
+                            const isSimulasi = bar.id === 'simulasi';
+                            const isDokumen = bar.id === 'dokumen';
+                            const isDrillbit = bar.id === 'drillbit';
+                            const isModul = bar.id === 'modul';
+                            const isKaril = bar.id === 'karil';
 
-                    <div className="flex flex-wrap items-center gap-2.5 shrink-0">
-                      <MorphingGlassButton
-                        onClick={onOpenDeveloperProfile}
-                        variant="blue-gold"
-                        compact
-                        leadingIcon={<UserRound className="w-4 h-4 shrink-0" aria-hidden="true" />}
-                        label="Tentang Pengembang"
-                      />
-                      <MorphingGlassButton
-                        onClick={() => setIsNestedNavOpen(true)}
-                        variant="gold-blue"
-                        compact
-                        leadingIcon={<Menu className="w-4 h-4 shrink-0" aria-hidden="true" />}
-                        label="Buka Navigator"
-                      />
-                    </div>
-                  </div>
-                </div>
+                            const badgeBgClass = isSimulasi
+                              ? 'bg-gradient-to-br from-[#002868] via-[#2563EB] to-[#38BDF8] text-white'
+                              : isDokumen
+                                ? 'bg-gradient-to-br from-[#0F766E] via-[#06B6D4] to-[#10B981] text-white'
+                                : isDrillbit
+                                  ? 'bg-gradient-to-br from-[#003B8E] via-[#1D4ED8] to-[#EAB308] text-white'
+                                  : isModul
+                                    ? 'bg-gradient-to-br from-[#059669] via-[#10B981] to-[#FACC15] text-white'
+                                    : isKaril
+                                      ? 'bg-gradient-to-br from-[#1E3A8A] via-[#0284C7] to-[#F59E0B] text-white'
+                                      : 'bg-gradient-to-br from-[#6D28D9] via-[#9333EA] to-[#F59E0B] text-white';
 
-                {/* Fitur Tambahan Kustom Pengembang */}
-                {enabledCustomFeatures.length > 0 && (
-                  <section
-                    data-testid="custom-features-section"
-                    aria-label="Fitur Tambahan Pengembang"
-                    className="space-y-3"
-                  >
-                    <div className="flex items-center justify-between gap-2">
-                      <h3 className="text-sm sm:text-base font-extrabold text-slate-900 inline-flex items-center gap-2">
-                        <Sparkles className="w-4 h-4 text-[#B45309]" aria-hidden="true" />
-                        <span>Fitur Tambahan Pengembang ({enabledCustomFeatures.length})</span>
-                      </h3>
-                    </div>
+                            const BarIcon = isSimulasi
+                              ? MonitorCheck
+                              : isDokumen
+                                ? Files
+                                : isDrillbit
+                                  ? FileSearch
+                                  : isModul
+                                    ? BookOpenCheck
+                                    : isKaril
+                                      ? BookMarked
+                                      : ShieldCheck;
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-                      {enabledCustomFeatures.map((feat) => {
-                        const topBarBg =
-                          feat.accentColor === 'emerald'
-                            ? 'bg-emerald-600'
-                            : feat.accentColor === 'amber'
-                              ? 'bg-amber-600'
-                              : feat.accentColor === 'indigo'
-                                ? 'bg-indigo-600'
-                                : feat.accentColor === 'rose'
-                                  ? 'bg-rose-600'
-                                  : 'bg-[#003B8E]';
+                            return (
+                              <button
+                                key={bar.id}
+                                type="button"
+                                data-testid={`launcher-bar-${bar.id}`}
+                                title={bar.title}
+                                aria-label={bar.title}
+                                onClick={() => handleLauncherAction(bar.id)}
+                                className="group relative min-h-[44px] h-full rounded-xl flex flex-col items-center justify-center gap-1 px-0.5 transition-all duration-200 ease-out hover:-translate-y-0.5 active:translate-y-0 hover:bg-white/10 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#FACC15]"
+                              >
+                                <span
+                                  aria-hidden="true"
+                                  className="absolute top-0 left-1/2 -translate-x-1/2 h-0.5 rounded-full bg-amber-300 w-0 opacity-0 group-hover:w-8 group-hover:opacity-100 group-focus-visible:w-8 group-focus-visible:opacity-100 transition-all duration-200"
+                                />
+                                <span
+                                  className={`w-7 h-6 sm:w-8 sm:h-7 lg:w-9 lg:h-8 rounded-lg flex items-center justify-center shrink-0 ring-1 ring-white/30 shadow-xs transition-transform duration-200 ease-out group-hover:-translate-y-0.5 group-hover:scale-105 ${badgeBgClass}`}
+                                >
+                                  <BarIcon className="w-[15px] h-[15px] sm:w-[17px] sm:h-[17px] lg:w-[18px] lg:h-[18px]" aria-hidden="true" />
+                                </span>
+                                <span className="text-[9.5px] sm:text-[10px] lg:text-xs leading-none whitespace-nowrap font-semibold text-white/95 group-hover:text-[#FEF08A]">
+                                  {bar.shortLabel}
+                                </span>
+                              </button>
+                            );
+                          })}
+                        </div>
+                      </nav>
+                    </section>
 
-                        if (feat.actionType === 'external-link' && isSafeHttpUrl(feat.actionValue)) {
-                          return (
-                            <a
-                              key={feat.id}
-                              href={feat.actionValue}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              data-testid={`custom-feature-card-${feat.id}`}
-                              className="group bg-white rounded-2xl border border-slate-200 hover:border-slate-300 shadow-xs hover:shadow-md overflow-hidden flex flex-col justify-between transition-all"
-                            >
-                              <div>
-                                <div className={`h-1.5 w-full ${topBarBg}`} />
-                                <div className="p-4 space-y-1.5">
-                                  <p className="text-[11px] font-bold uppercase tracking-wide text-slate-500">
-                                    {feat.shortLabel}
-                                    {feat.badgeText ? ` · ${feat.badgeText}` : ''}
-                                  </p>
-                                  <h4 className="text-base font-extrabold text-slate-900 leading-snug">
-                                    {feat.title}
-                                  </h4>
-                                  <p className="text-xs text-slate-600 leading-relaxed">
-                                    {feat.description}
-                                  </p>
-                                </div>
-                              </div>
-                              <div className="px-4 py-3 border-t border-slate-100 bg-slate-50/70 flex items-center justify-between text-xs font-bold text-[#003B8E]">
-                                <span>Buka Tautan</span>
-                                <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-                              </div>
-                            </a>
-                          );
-                        }
+                    {/* CHAPTER 2: RINGKASAN SUB-APLIKASI & FITUR KUSTOM */}
+                    <section
+                      id="remotion-ch-apps"
+                      className="rounded-3xl border border-slate-700/80 bg-[#0b1324]/92 p-5 sm:p-7 space-y-5 shadow-[0_24px_60px_-16px_rgba(0,0,0,0.85)]"
+                    >
+                      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                        <div className="space-y-1.5">
+                          <p className="text-xs font-extrabold uppercase tracking-wider text-amber-300">
+                            {Math.max(1, effectiveLauncherBars.filter((b) => b.id !== 'privasi').length)} Sub-Aplikasi Terpadu · Gratis untuk Mahasiswa UT
+                          </p>
+                          <h2 data-testid="summary-brand-title" className="font-display text-xl sm:text-2xl font-extrabold text-white">
+                            {branding.appName}
+                          </h2>
+                          <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-xl">
+                            Pilih langsung dari menu utama ({effectiveLauncherBars.map((b) => b.title).join(', ')}) atau buka navigator cepat untuk melompat ke sub-fitur spesifik.
+                          </p>
+                        </div>
 
-                        return (
-                          <button
-                            key={feat.id}
-                            type="button"
-                            data-testid={`custom-feature-card-${feat.id}`}
-                            onClick={() => {
-                              if (feat.actionType === 'internal-shortcut') {
-                                executeInternalShortcut(feat.actionValue);
-                              } else {
-                                setActiveCustomFeature(feat);
+                        <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+                          <MorphingGlassButton
+                            onClick={onOpenDeveloperProfile}
+                            variant="blue-gold"
+                            compact
+                            leadingIcon={<UserRound className="w-4 h-4 shrink-0" aria-hidden="true" />}
+                            label="Tentang Pengembang"
+                          />
+                          <MorphingGlassButton
+                            onClick={() => setIsNestedNavOpen(true)}
+                            variant="gold-blue"
+                            compact
+                            leadingIcon={<Menu className="w-4 h-4 shrink-0" aria-hidden="true" />}
+                            label="Buka Navigator"
+                          />
+                        </div>
+                      </div>
+
+                      {enabledCustomFeatures.length > 0 && (
+                        <div
+                          data-testid="custom-features-section"
+                          aria-label="Fitur Tambahan Pengembang"
+                          className="pt-4 border-t border-slate-800 space-y-3"
+                        >
+                          <h3 className="text-sm font-extrabold text-amber-200 inline-flex items-center gap-2">
+                            <Sparkles className="w-4 h-4 text-amber-400" aria-hidden="true" />
+                            <span>Fitur Tambahan Pengembang ({enabledCustomFeatures.length})</span>
+                          </h3>
+
+                          <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                            {enabledCustomFeatures.map((feat) => {
+                              const topBarBg =
+                                feat.accentColor === 'emerald'
+                                  ? 'bg-emerald-500'
+                                  : feat.accentColor === 'amber'
+                                    ? 'bg-amber-400'
+                                    : feat.accentColor === 'indigo'
+                                      ? 'bg-indigo-500'
+                                      : feat.accentColor === 'rose'
+                                        ? 'bg-rose-500'
+                                        : 'bg-sky-500';
+
+                              if (feat.actionType === 'external-link' && isSafeHttpUrl(feat.actionValue)) {
+                                return (
+                                  <a
+                                    key={feat.id}
+                                    href={feat.actionValue}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    data-testid={`custom-feature-card-${feat.id}`}
+                                    className="group bg-slate-900/95 rounded-2xl border border-slate-700 hover:border-amber-400/60 overflow-hidden flex flex-col justify-between transition-all"
+                                  >
+                                    <div>
+                                      <div className={`h-1.5 w-full ${topBarBg}`} />
+                                      <div className="p-4 space-y-1">
+                                        <p className="text-[11px] font-bold uppercase tracking-wide text-amber-300">
+                                          {feat.shortLabel}
+                                          {feat.badgeText ? ` · ${feat.badgeText}` : ''}
+                                        </p>
+                                        <h4 className="text-base font-extrabold text-white leading-snug">
+                                          {feat.title}
+                                        </h4>
+                                        <p className="text-xs text-slate-300 leading-relaxed">
+                                          {feat.description}
+                                        </p>
+                                      </div>
+                                    </div>
+                                    <div className="px-4 py-2.5 border-t border-slate-800 flex items-center justify-between text-xs font-bold text-amber-300">
+                                      <span>Buka Tautan</span>
+                                      <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                                    </div>
+                                  </a>
+                                );
                               }
-                            }}
-                            className="group bg-white rounded-2xl border border-slate-200 hover:border-slate-300 shadow-xs hover:shadow-md overflow-hidden text-left flex flex-col justify-between transition-all cursor-pointer"
-                          >
-                            <div>
-                              <div className={`h-1.5 w-full ${topBarBg}`} />
-                              <div className="p-4 space-y-1.5">
-                                <p className="text-[11px] font-bold uppercase tracking-wide text-slate-500">
-                                  {feat.shortLabel}
-                                  {feat.badgeText ? ` · ${feat.badgeText}` : ''}
-                                </p>
-                                <h4 className="text-base font-extrabold text-slate-900 leading-snug">
-                                  {feat.title}
-                                </h4>
-                                <p className="text-xs text-slate-600 leading-relaxed">
-                                  {feat.description}
-                                </p>
-                              </div>
-                            </div>
-                            <div className="px-4 py-3 border-t border-slate-100 bg-slate-50/70 flex items-center justify-between text-xs font-bold text-[#003B8E]">
-                              <span>
-                                {feat.actionType === 'internal-shortcut' ? 'Buka Pintasan' : 'Baca Panduan'}
-                              </span>
-                              <ArrowLeft className="w-3.5 h-3.5 rotate-180" aria-hidden="true" />
-                            </div>
-                          </button>
-                        );
-                      })}
-                    </div>
-                  </section>
-                )}
 
-                {/* Panel Ubah Warna tetap tersedia agar mahasiswa bebas memilih palet */}
-                <PaletteSwitcher activePalette={activePalette} onSelectPalette={onSelectPalette} />
-              </section>
+                              return (
+                                <button
+                                  key={feat.id}
+                                  type="button"
+                                  data-testid={`custom-feature-card-${feat.id}`}
+                                  onClick={() => {
+                                    if (feat.actionType === 'internal-shortcut') {
+                                      executeInternalShortcut(feat.actionValue);
+                                    } else {
+                                      setActiveCustomFeature(feat);
+                                    }
+                                  }}
+                                  className="group bg-slate-900/95 rounded-2xl border border-slate-700 hover:border-amber-400/60 overflow-hidden text-left flex flex-col justify-between transition-all cursor-pointer"
+                                >
+                                  <div>
+                                    <div className={`h-1.5 w-full ${topBarBg}`} />
+                                    <div className="p-4 space-y-1">
+                                      <p className="text-[11px] font-bold uppercase tracking-wide text-amber-300">
+                                        {feat.shortLabel}
+                                        {feat.badgeText ? ` · ${feat.badgeText}` : ''}
+                                      </p>
+                                      <h4 className="text-base font-extrabold text-white leading-snug">
+                                        {feat.title}
+                                      </h4>
+                                      <p className="text-xs text-slate-300 leading-relaxed">
+                                        {feat.description}
+                                      </p>
+                                    </div>
+                                  </div>
+                                  <div className="px-4 py-2.5 border-t border-slate-800 flex items-center justify-between text-xs font-bold text-amber-300">
+                                    <span>
+                                      {feat.actionType === 'internal-shortcut' ? 'Buka Pintasan' : 'Baca Panduan'}
+                                    </span>
+                                    <ArrowLeft className="w-3.5 h-3.5 rotate-180" aria-hidden="true" />
+                                  </div>
+                                </button>
+                              );
+                            })}
+                          </div>
+                        </div>
+                      )}
+                    </section>
+
+                    {/* CHAPTER 3: SATU PORTAL, TIGA PERAN (REMOTION ROLE SHOWCASE) */}
+                    <section id="remotion-ch-roles" className="space-y-4">
+                      <div className="space-y-1.5">
+                        <p className="text-xs font-extrabold uppercase tracking-wider text-amber-300">
+                          Satu portal, tiga peran.
+                        </p>
+                        <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-white leading-tight">
+                          Dirancang untuk perjalanan kuliahmu.
+                        </h2>
+                        <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-xl">
+                          Dari persiapan Ujian Online hingga penyusunan tugas Karil dan perangkat ajar PGSD, setiap kebutuhan berada di jalur yang rapi.
+                        </p>
+                      </div>
+
+                      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+                        <button
+                          type="button"
+                          onClick={() => handleOpenApp('simulasi', 'beranda')}
+                          className="rounded-2xl border border-slate-700/80 bg-[#0b1324]/92 p-4 text-left space-y-2 hover:border-amber-400/60 transition-colors cursor-pointer"
+                        >
+                          <div className="w-9 h-9 rounded-lg bg-sky-500/15 border border-sky-400/35 text-sky-300 flex items-center justify-center">
+                            <GraduationCap className="w-4 h-4" aria-hidden="true" />
+                          </div>
+                          <h3 className="text-sm font-extrabold text-white">Mahasiswa UT</h3>
+                          <p className="text-xs text-slate-300 leading-relaxed">
+                            Latihan 50 soal HOTS teracak, kalkulator bobot nilai &amp; tes sumatif per modul.
+                          </p>
+                        </button>
+
+                        <button
+                          type="button"
+                          onClick={() => handleOpenApp('modul')}
+                          className="rounded-2xl border border-slate-700/80 bg-[#0b1324]/92 p-4 text-left space-y-2 hover:border-amber-400/60 transition-colors cursor-pointer"
+                        >
+                          <div className="w-9 h-9 rounded-lg bg-emerald-500/15 border border-emerald-400/35 text-emerald-300 flex items-center justify-center">
+                            <BookOpenCheck className="w-4 h-4" aria-hidden="true" />
+                          </div>
+                          <h3 className="text-sm font-extrabold text-white">Calon Guru PGSD</h3>
+                          <p className="text-xs text-slate-300 leading-relaxed">
+                            Generator Modul Ajar Kurikulum Merdeka siap unduh tanpa format berantakan.
+                          </p>
+                        </button>
+
+                        <button
+                          type="button"
+                          onClick={() => handleOpenApp('drillbit')}
+                          className="rounded-2xl border border-slate-700/80 bg-[#0b1324]/92 p-4 text-left space-y-2 hover:border-amber-400/60 transition-colors cursor-pointer"
+                        >
+                          <div className="w-9 h-9 rounded-lg bg-amber-400/15 border border-amber-400/35 text-amber-300 flex items-center justify-center">
+                            <FileSearch className="w-4 h-4" aria-hidden="true" />
+                          </div>
+                          <h3 className="text-sm font-extrabold text-white">Peneliti &amp; Karil</h3>
+                          <p className="text-xs text-slate-300 leading-relaxed">
+                            Pra-cek kemiripan Drillbit, penyusun sitasi APA 7 &amp; konversi dokumen lokal.
+                          </p>
+                        </button>
+                      </div>
+                    </section>
+
+                    {/* CHAPTER 4: RADAR JANGKAUAN & PALET SUASANA 3D */}
+                    <section
+                      id="remotion-ch-radar"
+                      className="rounded-3xl border border-amber-400/30 bg-[#0b1324]/92 p-5 sm:p-7 space-y-5 shadow-[0_24px_60px_-16px_rgba(0,0,0,0.85)]"
+                    >
+                      <div className="space-y-1.5">
+                        <p className="text-xs font-extrabold uppercase tracking-wider text-amber-300">
+                          Jangkauan &amp; Keunggulan Lokal
+                        </p>
+                        <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-white leading-tight">
+                          Cepat, aman, &amp; langsung di perangkatmu.
+                        </h2>
+                        <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                          Pemrosesan berkas dokumen dan simulasi berjalan langsung di browser tanpa mengunggah dokumen pribadimu ke pihak luar.
+                        </p>
+                      </div>
+
+                      <div className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-950/85 divide-y divide-slate-800 text-xs sm:text-sm">
+                        <div className="px-4 py-3 flex items-center justify-between gap-4">
+                          <span className="text-slate-300 font-semibold">Bank Soal Lintas Prodi</span>
+                          <span className="font-mono-tabular font-extrabold text-amber-300">84 Mata Kuliah</span>
+                        </div>
+                        <div className="px-4 py-3 flex items-center justify-between gap-4">
+                          <span className="text-slate-300 font-semibold">Utilitas Dokumen &amp; PDF Offline</span>
+                          <span className="font-mono-tabular font-extrabold text-emerald-300">Gratis · Tanpa Batas</span>
+                        </div>
+                        <div className="px-4 py-3 flex items-center justify-between gap-4">
+                          <span className="text-slate-300 font-semibold">Akses Mahasiswa UT Seluruh Daerah</span>
+                          <span className="font-mono-tabular font-extrabold text-sky-300">24/7 Web &amp; PWA</span>
+                        </div>
+                      </div>
+
+                      {/* Panel Ubah Warna mengubah tema UI sekaligus atmosfer pencahayaan 3D */}
+                      <div className="pt-1">
+                        <PaletteSwitcher activePalette={activePalette} onSelectPalette={onSelectPalette} />
+                      </div>
+                    </section>
+
+                    {/* CHAPTER 5: FAQ & PASANG APLIKASI */}
+                    <section id="remotion-ch-faq" className="space-y-4 pb-6">
+                      <h2 className="font-display text-2xl font-extrabold text-white">
+                        Yang sering ditanyakan
+                      </h2>
+                      <div className="space-y-2.5">
+                        {[
+                          {
+                            q: 'Apakah semua fitur Simulasi UO dan Alat Dokumen benar-benar gratis?',
+                            a: 'Ya, seluruh sub-aplikasi di platform Mr. T Official Apps dapat digunakan gratis tanpa biaya langganan untuk mendukung belajar mahasiswa UT.',
+                          },
+                          {
+                            q: 'Apakah berkas Word/PDF dan naskah Pra-Cek Drillbit diunggah ke server?',
+                            a: 'Tidak. Konversi Word/PDF, kompresi dokumen, dan analisis Pra-Cek Drillbit diproses langsung di perangkat Anda.',
+                          },
+                          {
+                            q: 'Bagaimana cara memakai aplikasi saat sinyal kurang stabil?',
+                            a: 'Anda dapat menekan tombol Pasang Aplikasi (PWA) di bilah atas agar aplikasi tersimpan di layar utama HP atau laptop dan tetap ringan saat dibuka kembali.',
+                          },
+                        ].map((item, idx) => {
+                          const isOpen = openFaqIdx === idx;
+                          return (
+                            <div
+                              key={item.q}
+                              className="rounded-2xl border border-slate-700/80 bg-[#0b1324]/92 overflow-hidden"
+                            >
+                              <button
+                                type="button"
+                                aria-expanded={isOpen}
+                                onClick={() => setOpenFaqIdx(isOpen ? null : idx)}
+                                className="w-full px-4 py-3.5 text-left flex items-center justify-between gap-3 text-xs sm:text-sm font-bold text-white hover:bg-white/5 transition-colors cursor-pointer"
+                              >
+                                <span>{item.q}</span>
+                                <ChevronDown
+                                  className={`w-4 h-4 shrink-0 text-amber-300 transition-transform duration-200 ${
+                                    isOpen ? 'rotate-180' : ''
+                                  }`}
+                                  aria-hidden="true"
+                                />
+                              </button>
+                              {isOpen && (
+                                <div className="px-4 pb-3.5 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2.5">
+                                  {item.a}
+                                </div>
+                              )}
+                            </div>
+                          );
+                        })}
+                      </div>
+                    </section>
+                  </div>
+
+                  {/* Right Column: Sticky Synchronized Remotion Phone Preview */}
+                  <aside className="lg:col-span-5 lg:sticky lg:top-24 pt-2 lg:pt-4">
+                    <RemotionPhoneShowcase
+                      activeChapter={activeSceneChapter}
+                      activeAppCount={Math.max(1, effectiveLauncherBars.filter((b) => b.id !== 'privasi').length)}
+                      studentName={isNameReady ? trimmedStudentName : ''}
+                      brandName={branding.appName}
+                      onLaunchApp={(app) => handleOpenApp(app, 'beranda')}
+                      onSelectChapter={handleJumpToChapter}
+                    />
+                  </aside>
+                </div>
+              </div>
             </main>
           )}
 
@@ -1113,14 +1345,24 @@ export const HomePage: React.FC<HomePageProps> = ({
               >
                 {/* Hero Banner (Kiri) + Panel Khusus Terpadu (Kanan) */}
                 <section
-                  className="relative overflow-hidden text-white border-b-4 transition-colors"
+                  className="relative overflow-hidden bg-[#070c17] text-white border-b-4 transition-colors"
                   style={{
-                    background:
-                      'linear-gradient(135deg, var(--theme-hero-from) 0%, var(--theme-hero-via) 52%, var(--theme-hero-to) 100%)',
                     borderColor: 'var(--theme-accent)',
                   }}
                 >
-                  <VantaHeroBackground paletteId={activePalette} />
+                  <BlenderCampus3DScene
+                    mode="welcome"
+                    paletteId={activePalette}
+                    className="absolute inset-0 z-0"
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 z-[1]"
+                    style={{
+                      background:
+                        'linear-gradient(100deg, rgba(7, 12, 23, 0.88) 0%, rgba(7, 12, 23, 0.62) 60%, rgba(7, 12, 23, 0.78) 100%)',
+                    }}
+                  />
                   <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 lg:py-7">
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
                       <motion.div
@@ -2049,13 +2291,17 @@ export const HomePage: React.FC<HomePageProps> = ({
           )}
 
           <footer
-            className={`text-white/85 pt-5 border-t transition-colors ${
+            className={`relative z-10 text-white/85 pt-5 border-t transition-colors ${
               activeApp === 'simulasi' || activeApp === 'launcher' ? 'pb-22 lg:pb-6' : 'pb-6'
-            }`}
-            style={{
-              backgroundColor: 'var(--theme-header-main)',
-              borderColor: 'var(--theme-header-border)',
-            }}
+            } ${activeApp === 'launcher' ? 'bg-[#060a14]/95 border-white/15' : ''}`}
+            style={
+              activeApp === 'launcher'
+                ? undefined
+                : {
+                    backgroundColor: 'var(--theme-header-main)',
+                    borderColor: 'var(--theme-header-border)',
+                  }
+            }
           >
             <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-2.5">
               <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-xs sm:text-sm">
