@@ -93,6 +93,437 @@
         "feedbackText",
         "createdAt"
       ]
+    },
+    "PortalStudioConfig": {
+      "title": "PortalStudioConfig",
+      "description": "Developer-managed global portal configuration controlling app branding (name, subtitle, logo), feature visibility, bar ordering, and portal announcements.",
+      "type": "object",
+      "properties": {
+        "appName": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 60,
+          "description": "Optional custom application brand title (empty uses default)."
+        },
+        "appSubtitle": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 80,
+          "description": "Optional custom application tagline or campus subtitle (empty uses default)."
+        },
+        "appLogoUrl": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 120000,
+          "description": "Optional custom HTTPS URL or bounded raster data URI (PNG/JPEG/WebP) for the app logo."
+        },
+        "announcementEnabled": {
+          "type": "boolean",
+          "description": "Whether the portal announcement strip is visible to users."
+        },
+        "announcementText": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 300,
+          "description": "Developer announcement text shown at the top of the portal."
+        },
+        "announcementCountdownEnabled": {
+          "type": "boolean",
+          "description": "Whether an Arduino-style digital countdown timer accompanies the announcement banner."
+        },
+        "announcementCountdownLabel": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 60,
+          "description": "Optional heading label shown above the Arduino countdown display."
+        },
+        "announcementCountdownTargetAt": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 40,
+          "description": "Target UTC ISO-8601 timestamp for the announcement countdown timer (empty when unset)."
+        },
+        "marqueeWelcomeText": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 300,
+          "description": "Optional custom welcome marquee banner text (empty uses default)."
+        },
+        "marqueeSubText": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 300,
+          "description": "Optional custom secondary marquee text (empty uses default)."
+        },
+        "appOrder": {
+          "type": "array",
+          "description": "Ordered list of built-in portal launcher IDs."
+        },
+        "disabledIds": {
+          "type": "array",
+          "description": "Bounded list of built-in feature/panel/tool IDs hidden by the developer."
+        },
+        "updatedByUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "description": "UID of the developer admin who saved the configuration."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Authoritative server timestamp of last configuration update."
+        }
+      },
+      "required": [
+        "appName",
+        "appSubtitle",
+        "appLogoUrl",
+        "announcementEnabled",
+        "announcementText",
+        "announcementCountdownEnabled",
+        "announcementCountdownLabel",
+        "announcementCountdownTargetAt",
+        "marqueeWelcomeText",
+        "marqueeSubText",
+        "appOrder",
+        "disabledIds",
+        "updatedByUid",
+        "updatedAt"
+      ]
+    },
+    "DeveloperFeature": {
+      "title": "DeveloperFeature",
+      "description": "Custom feature, sub-app module, study guide, or external link added by the developer inside Panel Pengembang.",
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80,
+          "description": "Feature display title."
+        },
+        "shortLabel": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 16,
+          "description": "Compact label for docks and badges."
+        },
+        "badgeText": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 40,
+          "description": "Short metadata subtitle or tag."
+        },
+        "category": {
+          "type": "string",
+          "enum": ["sub-app", "tool", "panduan", "tautan"],
+          "description": "Feature classification."
+        },
+        "description": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 400,
+          "description": "Short explanation shown on launcher cards."
+        },
+        "actionType": {
+          "type": "string",
+          "enum": ["guide-panel", "internal-shortcut", "external-link"],
+          "description": "Behavior when a user selects this feature."
+        },
+        "actionValue": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 500,
+          "description": "Target shortcut identifier or validated HTTPS URL."
+        },
+        "contentBody": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 4000,
+          "description": "Rich text content displayed when actionType is guide-panel."
+        },
+        "accentColor": {
+          "type": "string",
+          "enum": ["blue", "emerald", "amber", "indigo", "rose"],
+          "description": "Card accent palette key."
+        },
+        "enabled": {
+          "type": "boolean",
+          "description": "Whether this custom feature is active and visible to users."
+        },
+        "sortOrder": {
+          "type": "number",
+          "description": "Display order integer from 0 to 999."
+        },
+        "updatedByUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "description": "UID of the developer admin who created or updated this feature."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Authoritative server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Authoritative server update timestamp."
+        }
+      },
+      "required": [
+        "title",
+        "shortLabel",
+        "badgeText",
+        "category",
+        "description",
+        "actionType",
+        "actionValue",
+        "contentBody",
+        "accentColor",
+        "enabled",
+        "sortOrder",
+        "updatedByUid",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "PortalBarOverride": {
+      "title": "PortalBarOverride",
+      "description": "Developer label and description customization for one of the built-in portal launcher bars.",
+      "type": "object",
+      "properties": {
+        "shortLabel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 20,
+          "description": "Custom short label shown on the navigation dock."
+        },
+        "title": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80,
+          "description": "Custom bar title."
+        },
+        "badgeText": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 40,
+          "description": "Custom badge subtitle."
+        },
+        "subtitle": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 300,
+          "description": "Custom descriptive subtitle."
+        },
+        "isPublic": {
+          "type": "boolean",
+          "description": "Public visibility flag for list query enforcement."
+        },
+        "updatedByUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "description": "UID of the developer admin who saved the override."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Authoritative server update timestamp."
+        }
+      },
+      "required": [
+        "shortLabel",
+        "title",
+        "badgeText",
+        "subtitle",
+        "isPublic",
+        "updatedByUid",
+        "updatedAt"
+      ]
+    },
+    "VisitorLog": {
+      "title": "VisitorLog",
+      "description": "Privacy-conscious visitor session and navigation event logged for developer traffic monitoring.",
+      "type": "object",
+      "properties": {
+        "visitorKey": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 32,
+          "description": "Anonymous persistent browser visitor identifier."
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 80,
+          "description": "Optional participant name voluntarily entered in the exam workspace."
+        },
+        "appSection": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80,
+          "description": "Sub-application or exam code visited."
+        },
+        "eventType": {
+          "type": "string",
+          "enum": ["visit", "feature", "exam"],
+          "description": "Type of navigation or visit activity."
+        },
+        "deviceType": {
+          "type": "string",
+          "enum": ["Desktop", "Mobile", "Tablet"],
+          "description": "Classified device form factor."
+        },
+        "deviceBrand": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "Detected phone or laptop brand/model label used by the visitor."
+        },
+        "browserName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "Browser family label."
+        },
+        "osName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "Operating system family label."
+        },
+        "screenSize": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 24,
+          "description": "Viewport dimensions string such as 390x844."
+        },
+        "referrerHost": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "Sanitized referrer host or direct access label."
+        },
+        "visitorType": {
+          "type": "string",
+          "enum": ["pengunjung", "pengembang"],
+          "description": "Role tag distinguishing regular visitors from signed-in developer test sessions."
+        },
+        "visitedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Authoritative server timestamp when the visit event was recorded."
+        }
+      },
+      "required": [
+        "visitorKey",
+        "displayName",
+        "appSection",
+        "eventType",
+        "deviceType",
+        "browserName",
+        "osName",
+        "screenSize",
+        "referrerHost",
+        "visitorType",
+        "visitedAt"
+      ]
+    },
+    "InitialCheckin": {
+      "title": "InitialCheckin",
+      "description": "Initial mood check-in and warm reflection answer submitted by a visitor at the welcome entry gate for developer monitoring.",
+      "type": "object",
+      "properties": {
+        "visitorKey": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 32,
+          "description": "Persistent visitor identifier."
+        },
+        "studentName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80,
+          "description": "Visitor full name."
+        },
+        "mood": {
+          "type": "string",
+          "enum": ["bersyukur", "bahagia", "semangat", "sedih", "bingung", "ragu", "lelah"],
+          "description": "Initial emotional state chosen before entering the app."
+        },
+        "promptMessage": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 350,
+          "description": "Contextual Indonesian greeting and question presented to the visitor."
+        },
+        "reflectionAnswer": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 600,
+          "description": "Visitor response to the initial reflection question."
+        },
+        "deviceBrand": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "Detected phone or laptop brand used during check-in."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Authoritative server timestamp when the check-in was submitted."
+        }
+      },
+      "required": [
+        "visitorKey",
+        "studentName",
+        "mood",
+        "promptMessage",
+        "reflectionAnswer",
+        "deviceBrand",
+        "createdAt"
+      ]
+    },
+    "BirthdayWish": {
+      "title": "BirthdayWish",
+      "description": "Birthday greeting and prayer submitted by a student or visitor for developer Mr. T.",
+      "type": "object",
+      "properties": {
+        "senderName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80,
+          "description": "Full name of the student or visitor sending the birthday wish."
+        },
+        "wishMessage": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 600,
+          "description": "Birthday greeting and prayer message for Mr. T."
+        },
+        "birthdayYear": {
+          "type": "integer",
+          "minimum": 2024,
+          "maximum": 2100,
+          "description": "Calendar year of the May 13 birthday greeting."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Authoritative server timestamp when the wish was submitted."
+        }
+      },
+      "required": [
+        "senderName",
+        "wishMessage",
+        "birthdayYear",
+        "createdAt"
+      ]
     }
   },
   "firestore": {
@@ -107,6 +538,42 @@
         "$ref": "#/entities/DeveloperRating"
       },
       "description": "Collection of participant star ratings and feedback for the developer, monitored in real time."
+    },
+    "/app_config/{configId}": {
+      "schema": {
+        "$ref": "#/entities/PortalStudioConfig"
+      },
+      "description": "Public-read, developer-write configuration document (portal_studio) organizing built-in feature availability, bar order, and announcements."
+    },
+    "/developer_features/{featureId}": {
+      "schema": {
+        "$ref": "#/entities/DeveloperFeature"
+      },
+      "description": "Collection of custom features, sub-apps, guides, and links added and managed dynamically by the developer."
+    },
+    "/portal_bar_overrides/{barId}": {
+      "schema": {
+        "$ref": "#/entities/PortalBarOverride"
+      },
+      "description": "Collection of developer title/label customizations for built-in launcher bars."
+    },
+    "/visitor_logs/{logId}": {
+      "schema": {
+        "$ref": "#/entities/VisitorLog"
+      },
+      "description": "Collection of immutable visitor traffic events readable and deletable only by the verified developer admin."
+    },
+    "/initial_checkins/{checkinId}": {
+      "schema": {
+        "$ref": "#/entities/InitialCheckin"
+      },
+      "description": "Collection of initial mood check-ins and reflection answers monitored in real time inside the developer panel."
+    },
+    "/birthday_wishes/{wishId}": {
+      "schema": {
+        "$ref": "#/entities/BirthdayWish"
+      },
+      "description": "Collection of student and visitor May 13 birthday wishes and prayers for developer Mr. T, readable and deletable only by verified developer accounts."
     }
   }
 }

@@ -1,19 +1,13 @@
 import {createRoot} from 'react-dom/client';
 import App from './App.tsx';
 import {ErrorBoundary} from './components/ErrorBoundary';
+import {registerServiceWorkerWithAutoUpdate} from './utils/pwaUpdate';
 import './index.css';
 
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js').catch((err) => {
-      console.error('Pendaftaran Service Worker gagal:', err);
-    });
-  });
-}
+registerServiceWorkerWithAutoUpdate();
 
 createRoot(document.getElementById('root')!).render(
   <ErrorBoundary>
     <App />
   </ErrorBoundary>
 );
-

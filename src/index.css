@@ -2,29 +2,45 @@
 
 @layer base {
   :root {
-    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-sans: 'Manrope', system-ui, -apple-system, sans-serif;
     --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
-    --theme-page-bg: #F2F6FC;
-    --theme-header-top: #001B48;
-    --theme-header-main: #002868;
-    --theme-header-border: #001D4D;
+    --theme-page-bg: #EAF2FF;
+    --theme-header-top: #00225B;
+    --theme-header-main: #003B8E;
+    --theme-header-border: #002868;
     --theme-hero-from: #00225B;
-    --theme-hero-via: #0A4DA2;
-    --theme-hero-to: #0D7B83;
+    --theme-hero-via: #1D4ED8;
+    --theme-hero-to: #CA8A04;
     --theme-primary: #003B8E;
     --theme-primary-hover: #002868;
-    --theme-secondary: #0F766E;
-    --theme-secondary-hover: #115E59;
-    --theme-accent: #F5B700;
-    --theme-accent-hover: #FFD028;
+    --theme-secondary: #1D4ED8;
+    --theme-secondary-hover: #1E40AF;
+    --theme-accent: #FACC15;
+    --theme-accent-hover: #FDE047;
     --theme-accent-text: #002868;
     --theme-tint-bg: #EFF6FF;
-    --theme-tint-border: #BFDBFE;
+    --theme-tint-border: #93C5FD;
+    --theme-panel-from: #F0F7FF;
+    --theme-panel-to: #FEFCE8;
+    --theme-panel-border: #93C5FD;
   }
 
   body {
     font-family: var(--font-sans);
     background-color: var(--theme-page-bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  .font-display {
+    font-family: var(--font-display);
+    font-variation-settings: "SOFT" 45, "WONK" 0;
+    letter-spacing: -0.02em;
+  }
+
+  h1 {
+    text-wrap: balance;
   }
 
   .font-mono-tabular {
@@ -34,6 +50,55 @@
 
   .tabular-nums {
     font-variant-numeric: tabular-nums;
+  }
+
+  .bg-academic-canvas {
+    background-color: var(--theme-page-bg);
+    background-image: radial-gradient(rgba(15, 23, 42, 0.045) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  .surface-elevated {
+    box-shadow:
+      0 1px 2px rgba(15, 23, 42, 0.04),
+      0 10px 24px -14px rgba(15, 23, 42, 0.1);
+  }
+
+  .sidebar-theme-surface {
+    background: linear-gradient(
+      180deg,
+      var(--theme-header-top) 0%,
+      var(--theme-header-main) 46%,
+      var(--theme-hero-to) 100%
+    );
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  .mobile-nav-theme-surface {
+    background: linear-gradient(
+      90deg,
+      var(--theme-header-top) 0%,
+      var(--theme-header-main) 58%,
+      var(--theme-hero-to) 100%
+    );
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+  }
+
+  .panel-theme-card {
+    background: linear-gradient(
+      145deg,
+      var(--theme-panel-from) 0%,
+      var(--theme-panel-to) 100%
+    );
+    border-color: var(--theme-panel-border);
+  }
+
+  .prose-justify {
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+    -webkit-hyphens: auto;
+    overflow-wrap: break-word;
   }
 }
 
@@ -63,7 +128,7 @@
   align-items: center;
   width: max-content;
   will-change: transform;
-  animation: arduino-marquee 22s linear infinite;
+  animation: arduino-marquee var(--arduino-sub-duration, 22s) linear infinite;
 }
 
 .arduino-marquee-track:hover {
@@ -72,6 +137,299 @@
 
 .arduino-marquee-colored {
   animation: arduino-color-shift 9s ease-in-out infinite;
+}
+
+@keyframes arduino-rainbow-flow {
+  0% {
+    background-position: 0px 50%;
+  }
+  100% {
+    background-position: 340px 50%;
+  }
+}
+
+.arduino-marquee-hero-track {
+  display: inline-flex;
+  align-items: center;
+  width: max-content;
+  will-change: transform;
+  animation: arduino-marquee var(--arduino-hero-duration, 18s) linear infinite;
+}
+
+.arduino-marquee-hero-track:hover {
+  animation-play-state: paused;
+}
+
+.arduino-led-colored {
+  background-image: linear-gradient(
+    90deg,
+    #FB7185 0%,
+    #FACC15 17%,
+    #4ADE80 34%,
+    #38BDF8 51%,
+    #C084FC 68%,
+    #FB923C 85%,
+    #FB7185 100%
+  );
+  background-size: 340px 100%;
+  background-repeat: repeat-x;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: arduino-rainbow-flow var(--arduino-rainbow-duration, 4.5s) linear infinite;
+}
+
+@keyframes arduino-led-blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0.35;
+  }
+}
+
+.arduino-countdown-board {
+  background-color: #020617;
+  background-image: radial-gradient(rgba(148, 163, 184, 0.16) 1px, transparent 1px);
+  background-size: 8px 8px;
+}
+
+.arduino-segment-cell {
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.94) 0%, rgba(2, 6, 23, 0.98) 100%);
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.75);
+}
+
+.arduino-led-dot {
+  animation: arduino-led-blink 1s steps(2, start) infinite;
+}
+
+.arduino-colon-blink {
+  animation: arduino-led-blink 1s steps(2, start) infinite;
+}
+
+/* Luxury Morphing Arrow Glassy Launcher Bars */
+.morph-glass-card {
+  position: relative;
+  background: linear-gradient(
+    138deg,
+    rgba(255, 255, 255, 0.86) 0%,
+    rgba(239, 246, 255, 0.78) 52%,
+    rgba(254, 249, 195, 0.72) 100%
+  );
+  backdrop-filter: blur(18px) saturate(165%);
+  -webkit-backdrop-filter: blur(18px) saturate(165%);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  box-shadow:
+    0 14px 34px -16px rgba(0, 40, 104, 0.24),
+    0 6px 16px -10px rgba(202, 138, 4, 0.22),
+    inset 0 1px 1px rgba(255, 255, 255, 0.96),
+    inset 0 -1px 0 rgba(147, 197, 253, 0.42);
+  transition:
+    transform 240ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 260ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 240ms ease;
+}
+
+.morph-glass-card:hover,
+.morph-glass-card:focus-visible {
+  border-color: rgba(250, 204, 21, 0.72);
+  box-shadow:
+    0 24px 48px -18px rgba(0, 59, 142, 0.34),
+    0 12px 24px -12px rgba(234, 179, 8, 0.34),
+    inset 0 1px 2px rgba(255, 255, 255, 1),
+    inset 0 -1px 0 rgba(250, 204, 21, 0.55);
+}
+
+.morph-glass-card-shine {
+  position: absolute;
+  inset: -40% auto -40% -65%;
+  width: 55%;
+  background: linear-gradient(
+    105deg,
+    transparent 15%,
+    rgba(255, 255, 255, 0.62) 48%,
+    rgba(254, 240, 138, 0.28) 56%,
+    transparent 85%
+  );
+  transform: translateX(-120%) skewX(-20deg);
+  transition: transform 650ms cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.group:hover .morph-glass-card-shine,
+.group:focus-visible .morph-glass-card-shine {
+  transform: translateX(340%) skewX(-20deg);
+}
+
+/* Morphing Arrow Glassy CTA Button */
+.morph-glass-btn {
+  position: relative;
+  overflow: hidden;
+  backdrop-filter: blur(14px) saturate(175%);
+  -webkit-backdrop-filter: blur(14px) saturate(175%);
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  box-shadow:
+    0 10px 24px -10px rgba(0, 40, 104, 0.48),
+    0 4px 12px -6px rgba(202, 138, 4, 0.34),
+    inset 0 1px 1px rgba(255, 255, 255, 0.55),
+    inset 0 -2px 6px rgba(0, 22, 66, 0.36);
+  transition:
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 240ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 220ms ease;
+}
+
+.morph-glass-btn--blue-gold {
+  background: linear-gradient(
+    115deg,
+    rgba(0, 45, 114, 0.92) 0%,
+    rgba(29, 78, 216, 0.86) 52%,
+    rgba(194, 128, 6, 0.90) 100%
+  );
+}
+
+.morph-glass-btn--gold-blue {
+  background: linear-gradient(
+    115deg,
+    rgba(180, 118, 4, 0.92) 0%,
+    rgba(29, 78, 216, 0.86) 52%,
+    rgba(0, 45, 114, 0.92) 100%
+  );
+}
+
+.morph-glass-btn--emerald-gold {
+  background: linear-gradient(
+    115deg,
+    rgba(21, 128, 61, 0.94) 0%,
+    rgba(13, 148, 136, 0.88) 54%,
+    rgba(194, 128, 6, 0.90) 100%
+  );
+}
+
+.morph-glass-btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.28) 0%,
+    rgba(255, 255, 255, 0.04) 48%,
+    transparent 52%
+  );
+  pointer-events: none;
+}
+
+.morph-glass-btn-sweep {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    rgba(254, 240, 138, 0.32) 48%,
+    rgba(255, 255, 255, 0.45) 54%,
+    transparent 80%
+  );
+  transform: translateX(-115%);
+  transition: transform 520ms cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.group:hover .morph-glass-btn,
+.group:focus-visible .morph-glass-btn {
+  border-color: rgba(254, 240, 138, 0.82);
+  box-shadow:
+    0 14px 28px -10px rgba(0, 45, 114, 0.56),
+    0 6px 18px -6px rgba(234, 179, 8, 0.45),
+    inset 0 1px 2px rgba(255, 255, 255, 0.72),
+    inset 0 -2px 6px rgba(0, 22, 66, 0.32);
+}
+
+.group:hover .morph-glass-btn-sweep,
+.group:focus-visible .morph-glass-btn-sweep {
+  transform: translateX(115%);
+}
+
+.morph-glass-label {
+  transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.group:hover .morph-glass-label,
+.group:focus-visible .morph-glass-label {
+  transform: translateX(-4px);
+}
+
+.morph-glass-orb {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: linear-gradient(
+    145deg,
+    rgba(254, 249, 195, 0.98) 0%,
+    rgba(250, 204, 21, 0.94) 60%,
+    rgba(234, 179, 8, 0.92) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    0 4px 12px rgba(0, 25, 70, 0.28),
+    inset 0 1px 1px rgba(255, 255, 255, 0.9);
+  transition:
+    transform 260ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 260ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.group:hover .morph-glass-orb,
+.group:focus-visible .morph-glass-orb {
+  transform: scale(1.1) translateX(4px);
+  box-shadow:
+    0 0 16px rgba(250, 204, 21, 0.75),
+    0 4px 14px rgba(0, 25, 70, 0.35),
+    inset 0 1px 2px rgba(255, 255, 255, 1);
+}
+
+.morph-arrow-out {
+  transition:
+    transform 260ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 200ms ease;
+  transform: translateX(0) scale(1);
+  opacity: 1;
+}
+
+.morph-arrow-in {
+  position: absolute;
+  transition:
+    transform 280ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 220ms ease;
+  transform: translateX(-145%) scale(0.7);
+  opacity: 0;
+}
+
+.group:hover .morph-arrow-out,
+.group:focus-visible .morph-arrow-out {
+  transform: translateX(145%) scale(0.7);
+  opacity: 0;
+}
+
+.group:hover .morph-arrow-in,
+.group:focus-visible .morph-arrow-in {
+  transform: translateX(0) scale(1.06);
+  opacity: 1;
+}
+
+.morph-arrow-stem {
+  transform-origin: right center;
+  transform: scaleX(0);
+  opacity: 0;
+  transition:
+    transform 260ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 220ms ease;
+}
+
+.group:hover .morph-arrow-stem,
+.group:focus-visible .morph-arrow-stem {
+  transform: scaleX(1);
+  opacity: 1;
 }
 
 @media (prefers-reduced-motion: reduce) {

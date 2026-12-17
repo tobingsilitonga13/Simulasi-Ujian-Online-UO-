@@ -1,8 +1,8 @@
 {
   "id": "/",
-  "name": "Simulasi Ujian Online Program Studi PGSD, Pendidikan Agama Islam & Kearsipan by Mr. T",
-  "short_name": "Simulasi UO",
-  "description": "Aplikasi simulasi latihan Ujian Online (UO) mandiri Prodi PGSD (Semester 1–7), Pendidikan Agama Islam / PAI (Semester 1), dan Kearsipan (Semester 1–8) oleh Mr. T. Dapat digunakan secara offline tanpa pengumpulan data ke server.",
+  "name": "Mr. T Official Apps · Universitas Terbuka",
+  "short_name": "Mr. T Apps",
+  "description": "Platform produktivitas mahasiswa Universitas Terbuka oleh Mr. T: Simulasi Ujian Online (UO), Alat Dokumen & PDF, Pra-Cek Drillbit UT, Pembuat Modul Ajar PGSD, dan Asisten Karil & Sitasi UT.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -13,19 +13,19 @@
   "categories": ["education"],
   "icons": [
     {
-      "src": "/icons/icon-192x192.png",
+      "src": "/icons/icon-192x192.png?v=20261213",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/icon-512x512.png",
+      "src": "/icons/icon-512x512.png?v=20261213",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/icon-maskable-512x512.png",
+      "src": "/icons/icon-maskable-512x512.png?v=20261213",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

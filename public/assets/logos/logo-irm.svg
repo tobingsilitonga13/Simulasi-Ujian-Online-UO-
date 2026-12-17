@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="Logo Ikatan Remaja Masjid Taqwa Petaling Kabinet Bilal Bin Rabah">
+  <rect width="220" height="220" rx="18" fill="#E6D9B5"/>
+  <!-- Top label: KABINET -->
+  <text x="110" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-weight="600" font-size="13" letter-spacing="1.2" fill="#1A3B43">KABINET</text>
+  <!-- Upper Golden Crescent Arc -->
+  <path d="M58 106 A52 52 0 0 1 162 106 A48 44 0 0 0 58 106 Z" fill="#CEA037"/>
+  <!-- Small Gold Crescent + Star above Mosque Dome -->
+  <path d="M113 66 A10 10 0 1 0 118 82 A8 8 0 1 1 113 66 Z" fill="#CEA037"/>
+  <polygon points="113,70 114.3,73 117.5,73.2 115,75.2 115.8,78.3 113,76.5 110.2,78.3 111,75.2 108.5,73.2 111.7,73" fill="#CEA037"/>
+  <!-- Deep Teal-Navy Outer Crescent & Mosque Dome Silhouette -->
+  <path d="M55 72 A64 64 0 1 0 165 72 A57 60 0 1 1 55 72 Z" fill="#1A3B43"/>
+  <!-- Mosque Dome Silhouette + Door Arch Cutout -->
+  <path d="M110 85 C113 94 134 99 135 117 C135 125 131 130 127 132 H140 V156 A64 64 0 0 1 118 164 V142 C118 134 114 130 110 126 C106 130 102 134 102 142 V164 A64 64 0 0 1 80 156 V132 H93 C89 130 85 125 85 117 C86 99 107 94 110 85 Z" fill="#1A3B43"/>
+  <!-- Bottom Typography -->
+  <text x="110" y="185" text-anchor="middle" font-family="Arial Black, sans-serif" font-weight="900" font-size="16" letter-spacing="0.4" fill="#1A3B43">BILAL BIN RABAH</text>
+  <text x="110" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-weight="600" font-size="7.4" letter-spacing="0.2" fill="#1A3B43">IKATAN REMAJA MASJID TAQWA PETALING</text>
+</svg>

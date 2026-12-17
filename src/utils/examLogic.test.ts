@@ -177,6 +177,181 @@ test('question bank integrity: all 78 exam courses have exactly 50 valid questio
   }
 });
 
+test('question bank psychometric balance: no longest-option giveaway across all 78 courses', () => {
+  const examCourses = COURSE_LIST.filter((c) => c.examWeight > 0);
+  let totalQuestions = 0;
+  let globalStrictLongest = 0;
+  let globalSumCorrectLen = 0;
+  let globalSumDistractorLen = 0;
+  let globalDistractorCount = 0;
+
+  for (const course of examCourses) {
+    const questions = QUESTION_BANK[course.code];
+    let courseLongestCount = 0;
+    let courseShortestCount = 0;
+    let courseCorrectSum = 0;
+    let courseDistractorSum = 0;
+
+    for (const q of questions) {
+      totalQuestions += 1;
+      const correctText = q.options[q.correctAnswer];
+      const cLen = correctText.length;
+      const dKeys = OPTION_KEYS.filter((k) => k !== q.correctAnswer);
+      const dLens = dKeys.map((k) => q.options[k].length);
+      const maxD = Math.max(...dLens);
+      const minD = Math.min(...dLens);
+
+      if (cLen > maxD) {
+        courseLongestCount += 1;
+        globalStrictLongest += 1;
+      }
+      if (cLen <= minD) {
+        courseShortestCount += 1;
+      }
+
+      courseCorrectSum += cLen;
+      globalSumCorrectLen += cLen;
+      const dSum = dLens.reduce((acc, n) => acc + n, 0);
+      courseDistractorSum += dSum / dLens.length;
+      globalSumDistractorLen += dSum;
+      globalDistractorCount += dLens.length;
+
+      // Ensure no broken punctuation or stripped brace artifacts across all options
+      for (const k of OPTION_KEYS) {
+        const text = q.options[k];
+        assert.equal(/,\s*,|;\s*;|\{\s*\}/.test(text), false, `${q.id}.${k} has malformed punctuation`);
+        if (!/^\s*\d+\)/.test(text)) {
+          const opens = (text.match(/\(/g) || []).length;
+          const closes = (text.match(/\)/g) || []).length;
+          assert.equal(opens, closes, `${q.id}.${k} has unbalanced parentheses: ${text}`);
+        }
+      }
+    }
+
+    assert.ok(
+      courseLongestCount >= 4 && courseLongestCount <= 15,
+      `${course.code} longest-is-correct count (${courseLongestCount}/50) should stay balanced between 4 and 15`
+    );
+    assert.ok(
+      courseShortestCount >= 4,
+      `${course.code} shortest-is-correct count (${courseShortestCount}/50) should be >= 4`
+    );
+
+    const courseRatio = courseCorrectSum / courseDistractorSum;
+    assert.ok(
+      courseRatio >= 0.8 && courseRatio <= 1.15,
+      `${course.code} avg correct/distractor length ratio (${courseRatio.toFixed(2)}) must stay balanced`
+    );
+  }
+
+  assert.equal(totalQuestions, 3900);
+  const globalLongestRate = globalStrictLongest / totalQuestions;
+  assert.ok(
+    globalLongestRate <= 0.25,
+    `Global longest-is-correct rate (${(globalLongestRate * 100).toFixed(1)}%) must be <= 25%`
+  );
+  const globalRatio =
+    globalSumCorrectLen / totalQuestions / (globalSumDistractorLen / globalDistractorCount);
+  assert.ok(
+    globalRatio >= 0.88 && globalRatio <= 1.1,
+    `Global correct/distractor length ratio (${globalRatio.toFixed(2)}) must be near 1.0`
+  );
+});
+
+test('question bank format diversity: every exam course mixes negative, multi-statement (1)-(4), matching, and causal UT formats', () => {
+  const examCourses = COURSE_LIST.filter((c) => c.examWeight > 0);
+  assert.equal(examCourses.length, 78);
+
+  for (const course of examCourses) {
+    const questions = QUESTION_BANK[course.code];
+    let negCount = 0;
+    let multiCount = 0;
+    let matchCount = 0;
+    let causalCount = 0;
+
+    for (const q of questions) {
+      const optionValues = OPTION_KEYS.map((k) => q.options[k].trim());
+      assert.equal(
+        new Set(optionValues).size,
+        5,
+        `${q.id} must have 5 distinct options`
+      );
+
+      if (/Kolom I|Column I/i.test(q.prompt)) {
+        matchCount += 1;
+      } else if (/\n\(1\)[\s\S]*\n\(2\)[\s\S]*\n\(3\)[\s\S]*\n\(4\)/.test(q.prompt)) {
+        multiCount += 1;
+      } else if (/Pernyataan:\s*[\s\S]*\nAlasan:\s*/.test(q.prompt)) {
+        causalCount += 1;
+      } else if (
+        /\b(KECUALI|TIDAK TEPAT|KELIRU|BUKAN|TIDAK TERMASUK|INCORRECT|EXCEPT)\b/i.test(q.prompt)
+      ) {
+        negCount += 1;
+      }
+    }
+
+    assert.ok(negCount >= 6, `${course.code} negative/exception items (${negCount}) must be >= 6`);
+    assert.ok(multiCount >= 5, `${course.code} numbered (1)-(4) items (${multiCount}) must be >= 5`);
+    assert.ok(matchCount >= 2, `${course.code} matching items (${matchCount}) must be >= 2`);
+    if (course.code !== 'MKDI4201' && course.code !== 'SPBI4407') {
+      assert.ok(causalCount >= 2, `${course.code} causal Pernyataan-Alasan items (${causalCount}) must be >= 2`);
+    }
+  }
+});
+
+test('question bank explanations: zero generic module-only boilerplate and substantive reasoning on every question', () => {
+  const genericBoilerplateRe =
+    /Pernyataan tersebut keliru secara konseptual|Pernyataan bernomor.*sesuai dengan kaidah materi|Pernyataan dan Alasan keduanya benar berdasarkan materi masing-masing modul|Pernyataan pertama sesuai dengan konsep materi|Pernyataan pertama mengandung kekeliruan konsep|The selected option is factually inaccurate|Statements.*accurately reflect|sesuai (?:dengan )?materi BMP|keliru atau menyimpang dari konsep BMP|sesuai dengan kaidah materi|merupakan fakta benar dari materi Modul|berdasarkan materi masing-masing modul|menurut modul|sesuai modul/i;
+
+  const examCourses = COURSE_LIST.filter((c) => c.examWeight > 0);
+  assert.equal(examCourses.length, 78);
+
+  for (const course of examCourses) {
+    const questions = QUESTION_BANK[course.code];
+    for (const q of questions) {
+      assert.equal(
+        genericBoilerplateRe.test(q.explanation),
+        false,
+        `${q.id} still uses generic boilerplate explanation: ${q.explanation}`
+      );
+      assert.ok(
+        q.explanation.trim().length >= 80,
+        `${q.id} explanation too short (${q.explanation.length} chars) to explain concepts substantively`
+      );
+    }
+  }
+});
+
+test('question bank scholar citations: every exam course integrates >= 4 expert/theory items and >= 2 reverse-citation items', () => {
+  const reverseCitationRe =
+    /merupakan\s+(?:pernyataan|pandangan|gagasan|teori|konsep|doktrin|dalil|adagium|ungkapan|prinsip|kesimpulan|rumusan|pendapat|kutipan|model|kerangka|perluasan|fungsi|asas|metode|pendekatan|klasifikasi|taksonomi|argumen|semboyan|filosofi|definisi|analisis)[\w\s,()-]*?(?:dari|menurut|oleh)|tersebut\s+(?:dikemukakan|dirumuskan|diperkenalkan|dicetuskan|dipopulerkan|digagas|disampaikan|diajukan|ditegaskan|ditawarkan|dinyatakan|dipelopori|dikembangkan|ditulis|disusun)\s+(?:[\w\s()-]+?\s+)?oleh|siapakah\s+(?:tokoh|ahli|pakar|ilmuwan|filsuf|ulama|cendekiawan)|tokoh\s+[\w\s]+\s+yang\s+(?:mengemukakan|merumuskan|memperkenalkan|mencetuskan|menyatakan|menulis)|is\s+(?:a\s+claim|the\s+view|a\s+statement|a\s+concept|a\s+principle|associated\s+with|attributed\s+to|coined\s+by|the\s+theory\s+of|the\s+concept\s+of)|which\s+(?:theorist|scholar|linguist|educator|thinker|archivist|researcher|author|philosopher)\s+(?:proposed|authored|introduced|coined|formulated|argued|stated|developed)/i;
+
+  const scholarCitationRe = new RegExp(
+    reverseCitationRe.source +
+      '|Menurut\\s+[A-Z]|pandangan\\s+[A-Z]|teori\\s+[A-Z]|gagasan\\s+[A-Z]|dikemukakan\\s+oleh|dirumuskan\\s+oleh|diperkenalkan\\s+oleh|dipelopori\\s+oleh|Weber|Durkheim|Marx|Foucault|Habermas|Castells|Goffman|Zuboff|Freire|Schellenberg|Jenkinson|Cook|Upward|Dewey|Ranganathan|Shannon|Weaver|McLuhan|Lasswell|Noelle-Neumann|Katz|Lazarsfeld|Rogers|Piaget|Vygotsky|Bruner|Ausubel|Bloom|Gagne|Bandura|Skinner|Pavlov|Krashen|Halliday|Chomsky|Al-Ghazali|Ibn\\s+Khaldun|Aristoteles|Plato|Kant|Osborne|Gaebler|Denhardt|O\'Reilly|Mintzberg|Simon|Fayol|Taylor|Drucker|Deming|Duranti|Dollar|Chambers|Kretzmann|McKnight|Putnam|Bourdieu|Bernstein|Daft|Lengel|Fisher|Ury|Bovee|Swales|Garfield|Kuhlthau|Lancaster|Layne|Finch|Falk|Muller|Feith|Fruin|Parker|Huffman|Weed|Alley|Reilly|Banks|Senge|Shepherd|Cummins|Nation|Grabe|Brown|Richards|Nunan|Alwasilah|Tarigan|Chaer|Kridalaksana|Keraf|Slameto|Sanjaya|Sudjana|Arikunto|Sugiyono|Ki\\s+Hajar|Nurcholish|Fazlur\\s+Rahman|Al-Attas|Quraish|Shihab|Hasbi|Nasution|Locke|Hobbes|Rousseau|Montesquieu|Popper|Kuhn|Kohlberg|Erikson|Gardner|Maslow|Herzberg|McGregor|Goleman|Boyer|Tyler|Taba|Stenhouse|Eisner|Thorndike|Watson|Tolman|Gestalt|Wertheimer|Selinker|Labov|Hymes|Searle|Austin|Grice|Lakoff|Saussure|Sapir|Whorf|Corder|Ellis|Byram|Swain|Long|Vandenberg|Aristotle',
+    'i'
+  );
+
+  const examCourses = COURSE_LIST.filter((c) => c.examWeight > 0);
+  assert.equal(examCourses.length, 78);
+
+  for (const course of examCourses) {
+    const questions = QUESTION_BANK[course.code];
+    const scholarCount = questions.filter((q) => scholarCitationRe.test(q.prompt)).length;
+    const reverseCount = questions.filter((q) => reverseCitationRe.test(q.prompt)).length;
+
+    assert.ok(
+      scholarCount >= 4,
+      `${course.code} scholar/expert-theory count (${scholarCount}) must be >= 4`
+    );
+    assert.ok(
+      reverseCount >= 2,
+      `${course.code} reverse-citation count (${reverseCount}) must be >= 2`
+    );
+  }
+});
+
+
 test('formatRemainingTime formats 90 minutes and boundary values accurately', () => {
   assert.equal(formatRemainingTime(EXAM_DURATION_SECONDS), '90:00');
   assert.equal(formatRemainingTime(65), '01:05');

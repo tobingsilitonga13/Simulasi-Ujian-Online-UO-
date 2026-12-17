@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { motion } from 'motion/react';
 import { Lock, ShieldCheck, Smartphone, X } from 'lucide-react';
 
 interface PrivacyPolicyModalProps {
@@ -26,10 +27,13 @@ export const PrivacyPolicyModal: React.FC<PrivacyPolicyModalProps> = ({ isOpen, 
       role="presentation"
       onClick={onClose}
     >
-      <div
+      <motion.div
         role="dialog"
         aria-modal="true"
         aria-labelledby="privacy-policy-title"
+        initial={{ opacity: 0, scale: 0.97, y: 12 }}
+        animate={{ opacity: 1, scale: 1, y: 0 }}
+        transition={{ duration: 0.22, ease: 'easeOut' }}
         className="w-full max-w-lg rounded-xl bg-white border border-slate-200 shadow-2xl overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
@@ -42,9 +46,14 @@ export const PrivacyPolicyModal: React.FC<PrivacyPolicyModalProps> = ({ isOpen, 
         >
           <div className="flex items-center gap-2.5">
             <ShieldCheck className="w-5 h-5 shrink-0" style={{ color: 'var(--theme-accent)' }} aria-hidden="true" />
-            <h2 id="privacy-policy-title" className="text-base sm:text-lg font-extrabold">
-              Kebijakan Privasi (Privacy Policy)
-            </h2>
+            <div>
+              <h2 id="privacy-policy-title" className="text-base sm:text-lg font-extrabold leading-tight">
+                Kebijakan Privasi Mr. T Official Apps
+              </h2>
+              <p className="text-[11px] text-white/80">
+                Simulasi UO · Alat Dokumen &amp; PDF · Pra-Cek Drillbit UT · Modul Ajar PGSD
+              </p>
+            </div>
           </div>
           <button
             type="button"
@@ -56,32 +65,44 @@ export const PrivacyPolicyModal: React.FC<PrivacyPolicyModalProps> = ({ isOpen, 
           </button>
         </div>
 
-        <div className="p-5 sm:p-6 space-y-4 text-sm text-slate-700 leading-relaxed max-h-[75vh] overflow-y-auto">
+        <div
+          data-lenis-prevent
+          className="p-5 sm:p-6 space-y-4 text-sm text-slate-700 leading-relaxed max-h-[75vh] overflow-y-auto"
+        >
           <div
-            className="p-3.5 rounded-lg border flex items-start gap-3"
+            className="p-4 rounded-xl border flex items-start gap-3"
             style={{
               backgroundColor: 'var(--theme-tint-bg)',
               borderColor: 'var(--theme-tint-border)',
             }}
           >
             <Smartphone className="w-5 h-5 shrink-0 mt-0.5" style={{ color: 'var(--theme-primary)' }} aria-hidden="true" />
-            <div>
+            <div className="space-y-2">
               <p className="font-bold" style={{ color: 'var(--theme-primary)' }}>
-                Data Ujian Tetap Lokal di Perangkat Anda
+                Pemrosesan Lokal untuk Keempat Sub-Aplikasi
               </p>
-              <p className="text-slate-700 mt-1">
-                Nama mahasiswa saat ujian, jawaban soal, skor simulasi, serta pilihan palet warna hanya diproses
-                dan disimpan secara lokal di perangkat Anda (memori sesi dan{' '}
-                <code className="text-xs font-mono-tabular">localStorage</code> peramban) tanpa dikirim ke server mana pun.
-              </p>
+              <ul className="space-y-1.5 text-xs sm:text-sm text-slate-700 prose-justify">
+                <li>
+                  <strong>1. Simulasi Ujian Online (UO):</strong> Nama mahasiswa, jawaban soal, skor simulasi, serta palet warna hanya disimpan secara lokal di perangkat (memori sesi &amp; <code className="text-xs font-mono-tabular">localStorage</code>) tanpa dikirim ke server mana pun.
+                </li>
+                <li>
+                  <strong>2. Alat Dokumen &amp; PDF:</strong> Seluruh berkas Word, JPG, maupun PDF yang Anda konversi, gabungkan, atau kompres diproses 100% langsung di peramban perangkat Anda tanpa diunggah ke server eksternal.
+                </li>
+                <li>
+                  <strong>3. Pra-Cek Drillbit UT:</strong> Teks atau berkas tugas (<code className="text-xs font-mono-tabular">.txt</code>/<code className="text-xs font-mono-tabular">.docx</code>) yang diperiksa skor <em>Similarity</em>, <em>AI Score</em>, sorotan stabilo, serta simulasi parafrasenya dianalisis secara lokal di perangkat. Tautan konsultasi WhatsApp hanya mengirimkan pesan yang Anda setujui sendiri saat membuka WhatsApp.
+                </li>
+                <li>
+                  <strong>4. Pembuat Modul Ajar PGSD:</strong> Identitas guru, tema/materi pembelajaran, rendering sampul full-color, isi modul <em>Deep Learning</em> Kurikulum Merdeka, serta ekspor PDF/Word/PNG diproses sepenuhnya di peramban perangkat Anda tanpa mengunggah dokumen ke server mana pun.
+                </li>
+              </ul>
             </div>
           </div>
 
-          <div className="p-3.5 rounded-lg bg-emerald-50 border border-emerald-200 flex items-start gap-3">
+          <div className="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 flex items-start gap-3">
             <Lock className="w-5 h-5 text-emerald-700 shrink-0 mt-0.5" aria-hidden="true" />
             <div>
               <p className="font-bold text-emerald-900">Sinkronisasi Real-Time Refleksi &amp; Rating Pengembang</p>
-              <p className="text-emerald-900/90 mt-1">
+              <p className="text-emerald-900/90 mt-1 text-xs sm:text-sm prose-justify">
                 Khusus isian <strong>Kolom Refleksi</strong> dan <strong>Rating untuk Pengembang</strong> yang Anda kirim
                 secara sukarela akan diteruskan ke basis data cloud Firebase Firestore beserta stempel waktu spesifik
                 pengirimannya agar dapat dipantau secara real-time oleh pengembang aplikasi (Mr. T) melalui akun pengembang terverifikasi.
@@ -90,14 +111,12 @@ export const PrivacyPolicyModal: React.FC<PrivacyPolicyModalProps> = ({ isOpen, 
           </div>
 
           <div className="space-y-2 text-xs sm:text-sm text-slate-600">
-            <p>
+            <p className="prose-justify">
               <strong className="text-slate-900">Akses Offline &amp; Penyimpanan Cache:</strong> Aplikasi menggunakan Service Worker
-              untuk menyimpan berkas tampilan dan bank soal di perangkat agar simulasi tetap dapat dijalankan
-              secara offline tanpa koneksi internet.
+              untuk menyimpan berkas tampilan, bank soal Simulasi UO, serta alat utilitas dokumen di perangkat agar tetap responsif dan dapat dipakai secara offline.
             </p>
-            <p>
-              <strong className="text-slate-900">Penafian Afiliasi:</strong> Aplikasi ini adalah simulasi latihan mandiri oleh Mr. T
-              dan tidak berafiliasi resmi dengan Universitas Terbuka maupun institusi mana pun.
+            <p className="prose-justify">
+              <strong className="text-slate-900">Penafian Afiliasi &amp; Akurasi:</strong> Platform Mr. T Official Apps (Simulasi UO, Alat Dokumen &amp; PDF, Pra-Cek Drillbit UT, dan Pembuat Modul Ajar PGSD) merupakan alat bantu produktivitas mandiri untuk mahasiswa serta calon guru SD dan tidak berafiliasi resmi dengan Universitas Terbuka maupun layanan Drillbit resmi kampus. Hasil Pra-Cek Drillbit bersifat estimasi mandiri sebelum pengunggahan tugas resmi.
             </p>
           </div>
         </div>
@@ -112,7 +131,7 @@ export const PrivacyPolicyModal: React.FC<PrivacyPolicyModalProps> = ({ isOpen, 
             Mengerti &amp; Tutup
           </button>
         </div>
-      </div>
+      </motion.div>
     </div>
   );
 };

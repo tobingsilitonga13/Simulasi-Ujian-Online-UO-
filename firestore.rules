@@ -12,6 +12,10 @@ service cloud.firestore {
       return request.resource.data;
     }
 
+    function existing() {
+      return resource.data;
+    }
+
     function isValidId(id) {
       return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
     }
@@ -23,7 +27,11 @@ service cloud.firestore {
     function isDeveloperAdmin() {
       return isSignedIn() &&
         request.auth.token.email_verified == true &&
-        request.auth.token.email == 'tobingsilitonga13@gmail.com';
+        request.auth.token.email is string &&
+        request.auth.token.email.lower() in [
+          'tobingsilitonga13@gmail.com',
+          'ecampusuttobingsilitonga@gmail.com'
+        ];
     }
 
     function isValidReflection(data) {
@@ -95,6 +103,314 @@ service cloud.firestore {
         data.createdAt == request.time;
     }
 
+    function isValidPortalStudioConfig(data) {
+      return data.keys().hasAll([
+          'appName',
+          'appSubtitle',
+          'appLogoUrl',
+          'announcementEnabled',
+          'announcementText',
+          'announcementCountdownEnabled',
+          'announcementCountdownLabel',
+          'announcementCountdownTargetAt',
+          'marqueeWelcomeText',
+          'marqueeSubText',
+          'appOrder',
+          'disabledIds',
+          'updatedByUid',
+          'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'appName',
+          'appSubtitle',
+          'appLogoUrl',
+          'announcementEnabled',
+          'announcementText',
+          'announcementCountdownEnabled',
+          'announcementCountdownLabel',
+          'announcementCountdownTargetAt',
+          'marqueeWelcomeText',
+          'marqueeSubText',
+          'appOrder',
+          'disabledIds',
+          'updatedByUid',
+          'updatedAt'
+        ]) &&
+        data.appName is string &&
+        data.appName.size() <= 60 &&
+        data.appSubtitle is string &&
+        data.appSubtitle.size() <= 80 &&
+        data.appLogoUrl is string &&
+        data.appLogoUrl.size() <= 120000 &&
+        (
+          data.appLogoUrl == '' ||
+          data.appLogoUrl.matches('^https?://.+') ||
+          data.appLogoUrl.matches('^data:image/(png|jpeg|jpg|webp);base64,[A-Za-z0-9+/=]+$')
+        ) &&
+        data.announcementEnabled is bool &&
+        data.announcementText is string &&
+        data.announcementText.size() <= 300 &&
+        data.announcementCountdownEnabled is bool &&
+        data.announcementCountdownLabel is string &&
+        data.announcementCountdownLabel.size() <= 60 &&
+        data.announcementCountdownTargetAt is string &&
+        data.announcementCountdownTargetAt.size() <= 40 &&
+        (
+          data.announcementCountdownTargetAt == '' ||
+          data.announcementCountdownTargetAt.matches('^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,3})?Z$')
+        ) &&
+        data.marqueeWelcomeText is string &&
+        data.marqueeWelcomeText.size() <= 300 &&
+        data.marqueeSubText is string &&
+        data.marqueeSubText.size() <= 300 &&
+        data.appOrder is list &&
+        data.appOrder.size() >= 1 &&
+        data.appOrder.size() <= 10 &&
+        data.appOrder[0] is string &&
+        data.appOrder.hasOnly(['simulasi', 'dokumen', 'drillbit', 'modul', 'karil', 'privasi']) &&
+        data.disabledIds is list &&
+        data.disabledIds.size() <= 40 &&
+        (data.disabledIds.size() == 0 || data.disabledIds[0] is string) &&
+        data.updatedByUid is string &&
+        data.updatedByUid == request.auth.uid &&
+        data.updatedAt is timestamp &&
+        data.updatedAt == request.time;
+    }
+
+    function isValidDeveloperFeature(data) {
+      return data.keys().hasAll([
+          'title',
+          'shortLabel',
+          'badgeText',
+          'category',
+          'description',
+          'actionType',
+          'actionValue',
+          'contentBody',
+          'accentColor',
+          'enabled',
+          'sortOrder',
+          'updatedByUid',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'title',
+          'shortLabel',
+          'badgeText',
+          'category',
+          'description',
+          'actionType',
+          'actionValue',
+          'contentBody',
+          'accentColor',
+          'enabled',
+          'sortOrder',
+          'updatedByUid',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.title is string &&
+        data.title.size() >= 2 &&
+        data.title.size() <= 80 &&
+        data.shortLabel is string &&
+        data.shortLabel.size() >= 2 &&
+        data.shortLabel.size() <= 16 &&
+        data.badgeText is string &&
+        data.badgeText.size() <= 40 &&
+        data.category is string &&
+        data.category in ['sub-app', 'tool', 'panduan', 'tautan'] &&
+        data.description is string &&
+        data.description.size() >= 5 &&
+        data.description.size() <= 400 &&
+        data.actionType is string &&
+        data.actionType in ['guide-panel', 'internal-shortcut', 'external-link'] &&
+        data.actionValue is string &&
+        data.actionValue.size() <= 500 &&
+        (data.actionType != 'external-link' || data.actionValue.matches('^https?://.+')) &&
+        data.contentBody is string &&
+        data.contentBody.size() <= 4000 &&
+        data.accentColor is string &&
+        data.accentColor in ['blue', 'emerald', 'amber', 'indigo', 'rose'] &&
+        data.enabled is bool &&
+        data.sortOrder is int &&
+        data.sortOrder >= 0 &&
+        data.sortOrder <= 999 &&
+        data.updatedByUid is string &&
+        data.updatedByUid == request.auth.uid &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidBarOverride(data) {
+      return data.keys().hasAll([
+          'shortLabel',
+          'title',
+          'badgeText',
+          'subtitle',
+          'isPublic',
+          'updatedByUid',
+          'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'shortLabel',
+          'title',
+          'badgeText',
+          'subtitle',
+          'isPublic',
+          'updatedByUid',
+          'updatedAt'
+        ]) &&
+        data.shortLabel is string &&
+        data.shortLabel.size() >= 1 &&
+        data.shortLabel.size() <= 20 &&
+        data.title is string &&
+        data.title.size() >= 2 &&
+        data.title.size() <= 80 &&
+        data.badgeText is string &&
+        data.badgeText.size() <= 40 &&
+        data.subtitle is string &&
+        data.subtitle.size() <= 300 &&
+        data.isPublic is bool &&
+        data.isPublic == true &&
+        data.updatedByUid is string &&
+        data.updatedByUid == request.auth.uid &&
+        data.updatedAt is timestamp &&
+        data.updatedAt == request.time;
+    }
+
+    function isValidVisitorLog(data) {
+      return data.keys().hasAll([
+          'visitorKey',
+          'displayName',
+          'appSection',
+          'eventType',
+          'deviceType',
+          'browserName',
+          'osName',
+          'screenSize',
+          'referrerHost',
+          'visitorType',
+          'visitedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'visitorKey',
+          'displayName',
+          'appSection',
+          'eventType',
+          'deviceType',
+          'deviceBrand',
+          'browserName',
+          'osName',
+          'screenSize',
+          'referrerHost',
+          'visitorType',
+          'visitedAt'
+        ]) &&
+        data.visitorKey is string &&
+        data.visitorKey.size() >= 4 &&
+        data.visitorKey.size() <= 32 &&
+        data.visitorKey.matches('^[a-zA-Z0-9_\\-]+$') &&
+        data.displayName is string &&
+        data.displayName.size() <= 80 &&
+        data.appSection is string &&
+        data.appSection.size() >= 2 &&
+        data.appSection.size() <= 80 &&
+        data.eventType is string &&
+        data.eventType in ['visit', 'feature', 'exam'] &&
+        data.deviceType is string &&
+        data.deviceType in ['Desktop', 'Mobile', 'Tablet'] &&
+        (!('deviceBrand' in data) || (
+          data.deviceBrand is string &&
+          data.deviceBrand.size() >= 1 &&
+          data.deviceBrand.size() <= 80
+        )) &&
+        data.browserName is string &&
+        data.browserName.size() >= 1 &&
+        data.browserName.size() <= 40 &&
+        data.osName is string &&
+        data.osName.size() >= 1 &&
+        data.osName.size() <= 40 &&
+        data.screenSize is string &&
+        data.screenSize.size() >= 3 &&
+        data.screenSize.size() <= 24 &&
+        data.referrerHost is string &&
+        data.referrerHost.size() >= 1 &&
+        data.referrerHost.size() <= 120 &&
+        data.visitorType is string &&
+        data.visitorType in ['pengunjung', 'pengembang'] &&
+        (data.visitorType != 'pengembang' || isDeveloperAdmin()) &&
+        data.visitedAt is timestamp &&
+        data.visitedAt == request.time;
+    }
+
+    function isValidInitialCheckin(data) {
+      return data.keys().hasAll([
+          'visitorKey',
+          'studentName',
+          'mood',
+          'promptMessage',
+          'reflectionAnswer',
+          'deviceBrand',
+          'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'visitorKey',
+          'studentName',
+          'mood',
+          'promptMessage',
+          'reflectionAnswer',
+          'deviceBrand',
+          'createdAt'
+        ]) &&
+        data.visitorKey is string &&
+        data.visitorKey.size() >= 4 &&
+        data.visitorKey.size() <= 32 &&
+        data.visitorKey.matches('^[a-zA-Z0-9_\\-]+$') &&
+        data.studentName is string &&
+        data.studentName.size() >= 2 &&
+        data.studentName.size() <= 80 &&
+        data.mood is string &&
+        data.mood in ['bersyukur', 'bahagia', 'semangat', 'sedih', 'bingung', 'ragu', 'lelah'] &&
+        data.promptMessage is string &&
+        data.promptMessage.size() >= 5 &&
+        data.promptMessage.size() <= 350 &&
+        data.reflectionAnswer is string &&
+        data.reflectionAnswer.size() >= 3 &&
+        data.reflectionAnswer.size() <= 600 &&
+        data.deviceBrand is string &&
+        data.deviceBrand.size() >= 1 &&
+        data.deviceBrand.size() <= 80 &&
+        data.createdAt is timestamp &&
+        data.createdAt == request.time;
+    }
+
+    function isValidBirthdayWish(data) {
+      return data.keys().hasAll([
+          'senderName',
+          'wishMessage',
+          'birthdayYear',
+          'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'senderName',
+          'wishMessage',
+          'birthdayYear',
+          'createdAt'
+        ]) &&
+        data.senderName is string &&
+        data.senderName.size() >= 2 &&
+        data.senderName.size() <= 80 &&
+        data.wishMessage is string &&
+        data.wishMessage.size() >= 5 &&
+        data.wishMessage.size() <= 600 &&
+        data.birthdayYear is int &&
+        data.birthdayYear >= 2024 &&
+        data.birthdayYear <= 2100 &&
+        data.createdAt is timestamp &&
+        data.createdAt == request.time;
+    }
+
     // Participant Self-Reflections: participants can submit validated entries; only the developer can read/delete in real time
     match /reflections/{reflectionId} {
       allow get: if isDeveloperAdmin() && isValidId(reflectionId);
@@ -111,6 +427,124 @@ service cloud.firestore {
       allow create: if isValidId(ratingId) && isValidDeveloperRating(incoming());
       allow update: if false;
       allow delete: if isDeveloperAdmin() && isValidId(ratingId);
+    }
+
+    // Global Portal Studio Config: readable as single public config doc; only developer admin can create/update/delete
+    match /app_config/{configId} {
+      allow get: if isValidId(configId) && configId == 'portal_studio';
+      allow list: if false;
+      allow create: if isDeveloperAdmin() &&
+        isValidId(configId) &&
+        configId == 'portal_studio' &&
+        isValidPortalStudioConfig(incoming());
+      allow update: if isDeveloperAdmin() &&
+        isValidId(configId) &&
+        configId == 'portal_studio' &&
+        isValidPortalStudioConfig(incoming()) &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'appName',
+          'appSubtitle',
+          'appLogoUrl',
+          'announcementEnabled',
+          'announcementText',
+          'announcementCountdownEnabled',
+          'announcementCountdownLabel',
+          'announcementCountdownTargetAt',
+          'marqueeWelcomeText',
+          'marqueeSubText',
+          'appOrder',
+          'disabledIds',
+          'updatedByUid',
+          'updatedAt'
+        ]);
+      allow delete: if isDeveloperAdmin() && isValidId(configId) && configId == 'portal_studio';
+    }
+
+    // Custom Developer Features: enabled features are readable by visitors; full CRUD and hidden drafts restricted to developer admin
+    match /developer_features/{featureId} {
+      allow get: if isValidId(featureId) && (resource.data.enabled == true || isDeveloperAdmin());
+      allow list: if resource.data.enabled == true || isDeveloperAdmin();
+      allow create: if isDeveloperAdmin() &&
+        isValidId(featureId) &&
+        isValidDeveloperFeature(incoming()) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+      allow update: if isDeveloperAdmin() &&
+        isValidId(featureId) &&
+        isValidDeveloperFeature(incoming()) &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'title',
+          'shortLabel',
+          'badgeText',
+          'category',
+          'description',
+          'actionType',
+          'actionValue',
+          'contentBody',
+          'accentColor',
+          'enabled',
+          'sortOrder',
+          'updatedByUid',
+          'updatedAt'
+        ]);
+      allow delete: if isDeveloperAdmin() && isValidId(featureId);
+    }
+
+    // Built-in Launcher Bar Customizations: public bar label overrides; only developer admin can mutate
+    match /portal_bar_overrides/{barId} {
+      allow get: if isValidId(barId) &&
+        barId in ['simulasi', 'dokumen', 'drillbit', 'modul', 'karil', 'privasi'] &&
+        (resource.data.isPublic == true || isDeveloperAdmin());
+      allow list: if resource.data.isPublic == true || isDeveloperAdmin();
+      allow create: if isDeveloperAdmin() &&
+        isValidId(barId) &&
+        barId in ['simulasi', 'dokumen', 'drillbit', 'modul', 'karil', 'privasi'] &&
+        isValidBarOverride(incoming());
+      allow update: if isDeveloperAdmin() &&
+        isValidId(barId) &&
+        barId in ['simulasi', 'dokumen', 'drillbit', 'modul', 'karil', 'privasi'] &&
+        isValidBarOverride(incoming()) &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'shortLabel',
+          'title',
+          'badgeText',
+          'subtitle',
+          'isPublic',
+          'updatedByUid',
+          'updatedAt'
+        ]);
+      allow delete: if isDeveloperAdmin() &&
+        isValidId(barId) &&
+        barId in ['simulasi', 'dokumen', 'drillbit', 'modul', 'karil', 'privasi'];
+    }
+
+    // Visitor Traffic Logs: anyone visiting can log validated immutable visits; only developer admin can read or delete
+    match /visitor_logs/{logId} {
+      allow get: if isDeveloperAdmin() && isValidId(logId);
+      allow list: if isDeveloperAdmin();
+      allow create: if isValidId(logId) && isValidVisitorLog(incoming());
+      allow update: if false;
+      allow delete: if isDeveloperAdmin() && isValidId(logId);
+    }
+
+    // Initial Check-Ins: visitors can submit validated mood & reflection check-ins; only developer admin can monitor/delete
+    match /initial_checkins/{checkinId} {
+      allow get: if isDeveloperAdmin() && isValidId(checkinId);
+      allow list: if isDeveloperAdmin();
+      allow create: if isValidId(checkinId) && isValidInitialCheckin(incoming());
+      allow update: if false;
+      allow delete: if isDeveloperAdmin() && isValidId(checkinId);
+    }
+
+    // Developer May 13 Birthday Wishes: students/visitors can submit validated birthday wishes & prayers; only developer admin can read/delete
+    match /birthday_wishes/{wishId} {
+      allow get: if isDeveloperAdmin() && isValidId(wishId);
+      allow list: if isDeveloperAdmin();
+      allow create: if isValidId(wishId) && isValidBirthdayWish(incoming());
+      allow update: if false;
+      allow delete: if isDeveloperAdmin() && isValidId(wishId);
     }
   }
 }

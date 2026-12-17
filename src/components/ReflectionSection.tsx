@@ -1,5 +1,8 @@
 import React, { useEffect, useState } from 'react';
-import { BookMarked, CheckCircle2, NotebookPen, Trash2 } from 'lucide-react';
+import { motion } from 'motion/react';
+import { BookMarked, CheckCircle2, Trash2 } from 'lucide-react';
+import notesWriteAnim from '../assets/lottie/notesWrite.json';
+import { LottieIllustration } from './LottieIllustration';
 import {
   createReflectionEntry,
   deleteReflectionEntry,
@@ -117,10 +120,15 @@ export const ReflectionSection: React.FC<ReflectionSectionProps> = ({
   };
 
   return (
-    <section
+    <motion.section
+      initial={{ opacity: 0, y: 12 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 'some' }}
+      transition={{ duration: 0.26, ease: [0.16, 1, 0.3, 1] }}
+      whileHover={{ y: -2, transition: { duration: 0.16 } }}
       data-testid="reflection-section"
       aria-labelledby="reflection-heading"
-      className="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm flex flex-col"
+      className="bg-gradient-to-br from-[#F0FDFA] via-[#E6FAF5] to-[#E6F1FF] rounded-xl border border-teal-200/90 overflow-hidden shadow-sm flex flex-col"
     >
       <div
         className="h-1.5 w-full"
@@ -130,20 +138,19 @@ export const ReflectionSection: React.FC<ReflectionSectionProps> = ({
         <div className="flex items-start justify-between gap-3">
           <div className="flex items-start gap-3">
             <div
-              className="w-10 h-10 rounded-lg flex items-center justify-center shrink-0 border"
+              className="w-11 h-11 rounded-lg flex items-center justify-center shrink-0 border"
               style={{
                 backgroundColor: 'var(--theme-tint-bg)',
                 borderColor: 'var(--theme-tint-border)',
-                color: 'var(--theme-secondary)',
               }}
             >
-              <NotebookPen className="w-5 h-5" aria-hidden="true" />
+              <LottieIllustration animationData={notesWriteAnim} className="w-10 h-10" />
             </div>
             <div>
               <h2 id="reflection-heading" className="text-lg sm:text-xl font-extrabold text-slate-900">
                 Kolom Refleksi Peserta Ujian
               </h2>
-              <p className="text-xs sm:text-sm text-slate-600 mt-0.5">
+              <p className="text-xs sm:text-sm text-slate-600 mt-0.5 leading-relaxed prose-justify">
                 Catat evaluasi diri, materi/modul yang masih sulit, serta target belajar berikutnya.
               </p>
             </div>
@@ -169,7 +176,7 @@ export const ReflectionSection: React.FC<ReflectionSectionProps> = ({
                   if (errorMsg) setErrorMsg(null);
                 }}
                 placeholder="Nama lengkap peserta"
-                className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 bg-slate-50 focus:bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-600/25 focus:border-teal-700"
+                className="w-full px-3.5 py-2.5 rounded-lg border border-teal-200/90 bg-white/95 focus:bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-600/25 focus:border-teal-700"
               />
             </div>
 
@@ -184,7 +191,7 @@ export const ReflectionSection: React.FC<ReflectionSectionProps> = ({
                 value={courseLabel}
                 onChange={(e) => setCourseLabel(e.target.value)}
                 placeholder="Contoh: FSAR4101 · Modul 4"
-                className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 bg-slate-50 focus:bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-600/25 focus:border-teal-700"
+                className="w-full px-3.5 py-2.5 rounded-lg border border-teal-200/90 bg-white/95 focus:bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-600/25 focus:border-teal-700"
               />
             </div>
           </div>
@@ -279,12 +286,12 @@ export const ReflectionSection: React.FC<ReflectionSectionProps> = ({
         </form>
 
         {/* Saved Reflections List */}
-        <div className="pt-4 border-t border-slate-100 space-y-2.5">
+        <div className="pt-4 border-t border-teal-200/60 space-y-2.5">
           <p className="text-xs font-bold text-slate-700">
             Riwayat Refleksi Tersimpan
           </p>
           {entries.length === 0 ? (
-            <p className="text-xs text-slate-500 py-3 px-3.5 rounded-lg bg-slate-50 border border-slate-200">
+            <p className="text-xs text-slate-600 py-3 px-3.5 rounded-lg bg-white/70 border border-teal-200/70 leading-relaxed prose-justify">
               Belum ada catatan refleksi. Isi formulir di atas setelah latihan atau ujian untuk memantau perkembangan belajar Anda.
             </p>
           ) : (
@@ -292,7 +299,7 @@ export const ReflectionSection: React.FC<ReflectionSectionProps> = ({
               {entries.map((item) => (
                 <article
                   key={item.id}
-                  className="p-3.5 rounded-lg bg-slate-50 border border-slate-200 space-y-1.5"
+                  className="p-3.5 rounded-lg bg-white/75 border border-teal-200/70 space-y-1.5"
                 >
                   <div className="flex items-start justify-between gap-2">
                     <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs">
@@ -325,11 +332,11 @@ export const ReflectionSection: React.FC<ReflectionSectionProps> = ({
                       <Trash2 className="w-3.5 h-3.5" aria-hidden="true" />
                     </button>
                   </div>
-                  <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                  <p className="text-xs sm:text-sm text-slate-700 leading-relaxed prose-justify">
                     {item.reflectionText}
                   </p>
                   {item.nextAction && (
-                    <p className="text-xs text-slate-600">
+                    <p className="text-xs text-slate-600 leading-relaxed prose-justify">
                       <strong className="text-slate-800">Target Lanjut:</strong> {item.nextAction}
                     </p>
                   )}
@@ -339,6 +346,6 @@ export const ReflectionSection: React.FC<ReflectionSectionProps> = ({
           )}
         </div>
       </div>
-    </section>
+    </motion.section>
   );
 };

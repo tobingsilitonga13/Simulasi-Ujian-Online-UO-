@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { motion } from 'motion/react';
 import {
   ArrowLeft,
   Award,
@@ -13,6 +14,8 @@ import {
 import { EXAM_RULES } from '../data/courses';
 import { CourseCategory, CourseInfo } from '../types/exam';
 import { calculateFinalCourseGrade } from '../utils/examLogic';
+import { RoughHighlight } from './RoughHighlight';
+import appEmblemLogo from '../assets/images/logo_mr_t_resmi.webp';
 
 interface ExamPortalProps {
   course: CourseInfo;
@@ -20,6 +23,8 @@ interface ExamPortalProps {
   studentName: string;
   onStartExam: () => void;
   onBackHome: () => void;
+  logoSrc?: string;
+  brandTitle?: string;
 }
 
 const PORTAL_HEADER_BY_CATEGORY: Record<CourseCategory, { bg: string; accentText: string }> = {
@@ -35,6 +40,8 @@ export const ExamPortal: React.FC<ExamPortalProps> = ({
   studentName,
   onStartExam,
   onBackHome,
+  logoSrc,
+  brandTitle,
 }) => {
   const [practiceScore, setPracticeScore] = useState<number>(85);
   const headerTheme = PORTAL_HEADER_BY_CATEGORY[course.category];
@@ -42,7 +49,7 @@ export const ExamPortal: React.FC<ExamPortalProps> = ({
   const simulation = isPurePracticum ? calculateFinalCourseGrade(course, 0, practiceScore) : null;
 
   return (
-    <div className="min-h-screen flex flex-col text-slate-900 transition-colors" style={{ backgroundColor: 'var(--theme-page-bg)' }}>
+    <div className="min-h-screen flex flex-col text-slate-900 bg-academic-canvas transition-colors">
       {/* Header */}
       <header
         className="text-white border-b-4 transition-colors"
@@ -62,9 +69,9 @@ export const ExamPortal: React.FC<ExamPortalProps> = ({
           </button>
           <div className="inline-flex items-center gap-2.5 whitespace-nowrap">
             <img
-              src="/icons/icon-192x192.png"
-              alt="Logo Simulasi Ujian Online (UO) mandiri Universitas Terbuka"
-              className="w-7 h-7 rounded object-contain shrink-0"
+              src={logoSrc || appEmblemLogo}
+              alt={`Logo ${brandTitle || 'Mr. T Official Apps Universitas Terbuka'}`}
+              className="w-8 h-8 rounded-lg object-contain drop-shadow-sm shrink-0"
             />
             <span className="text-xs sm:text-sm font-semibold" style={{ color: 'var(--theme-accent)' }}>
               {isPurePracticum ? 'Portal Mata Kuliah Praktik' : 'Portal Ujian Online (UO)'}
@@ -75,7 +82,12 @@ export const ExamPortal: React.FC<ExamPortalProps> = ({
 
       <main className="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 py-5 sm:py-6 space-y-4">
         {/* Course & Student Identity Card */}
-        <section className="bg-white rounded-xl border border-slate-200 p-5 sm:p-6 shadow-sm">
+        <motion.section
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.24, ease: [0.16, 1, 0.3, 1] }}
+          className="bg-white rounded-xl border border-slate-200/90 p-5 sm:p-6 surface-elevated"
+        >
           <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-100">
             <div>
               <p className={`font-mono-tabular text-xs sm:text-sm font-bold ${headerTheme.accentText}`}>
@@ -159,7 +171,7 @@ export const ExamPortal: React.FC<ExamPortalProps> = ({
               </div>
             </div>
           )}
-        </section>
+        </motion.section>
 
         {isPurePracticum ? (
           <>
@@ -171,7 +183,7 @@ export const ExamPortal: React.FC<ExamPortalProps> = ({
                   <p className="font-bold text-[#92400E]">
                     Mata Kuliah Praktik Murni — Tanpa Ujian Online / UAS
                   </p>
-                  <p className="leading-relaxed">
+                  <p className="leading-relaxed prose-justify">
                     Mata kuliah <strong>{course.code} ({course.title})</strong> memiliki bobot{' '}
                     <strong>100% nilai Praktik langsung dari Tutor</strong> (0% Ujian). Tidak ada pengerjaan soal UO pilihan ganda untuk mata kuliah ini; seluruh nilai akhir ditentukan dari keterlaksanaan bimbingan dan kualitas laporan praktik Anda.
                   </p>
@@ -184,8 +196,9 @@ export const ExamPortal: React.FC<ExamPortalProps> = ({
                 </h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                   {(course.practicumRubric ?? []).map((item, idx) => (
-                    <div
+                    <motion.div
                       key={idx}
+                      whileHover={{ y: -2, transition: { duration: 0.15 } }}
                       className="p-4 rounded-lg bg-slate-50 border border-slate-200 space-y-1.5"
                     >
                       <div className="flex items-center justify-between gap-2">
@@ -194,10 +207,10 @@ export const ExamPortal: React.FC<ExamPortalProps> = ({
                           {item.weight}
                         </span>
                       </div>
-                      <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                      <p className="text-xs sm:text-sm text-slate-600 leading-relaxed prose-justify">
                         {item.description}
                       </p>
-                    </div>
+                    </motion.div>
                   ))}
                 </div>
               </div>
@@ -211,7 +224,7 @@ export const ExamPortal: React.FC<ExamPortalProps> = ({
                     <h2 className="text-base sm:text-lg font-bold text-[#002868]">
                       Simulasi Prediksi Nilai Akhir Praktik (100% Tutor)
                     </h2>
-                    <p className="text-xs sm:text-sm text-slate-600">
+                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed prose-justify">
                       Geser atau masukkan estimasi nilai bimbingan &amp; laporan praktik dari Tutor Anda (0–100).
                     </p>
                   </div>
@@ -283,7 +296,7 @@ export const ExamPortal: React.FC<ExamPortalProps> = ({
                   <span className="font-mono-tabular w-5 h-5 rounded bg-[#EFF6FF] text-[#003B8E] font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
                     {index + 1}
                   </span>
-                  <span className="leading-snug">{rule}</span>
+                  <span className="leading-relaxed prose-justify flex-1">{rule}</span>
                 </li>
               ))}
             </ol>
@@ -291,7 +304,10 @@ export const ExamPortal: React.FC<ExamPortalProps> = ({
         )}
 
         {/* Motivational Quote & Motto */}
-        <section
+        <motion.section
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.24, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
           className="text-white rounded-xl p-5 border-2 text-center space-y-1.5 shadow-sm"
           style={{
             backgroundColor: 'var(--theme-header-main)',
@@ -299,12 +315,16 @@ export const ExamPortal: React.FC<ExamPortalProps> = ({
           }}
         >
           <p className="text-base sm:text-lg font-bold text-white">
-            &ldquo;Semangat yah, semoga berhasil dan bermanfaat. ~ Mr. T&rdquo;
+            &ldquo;Semangat yah, semoga{' '}
+            <RoughHighlight type="underline" color="var(--theme-accent)" strokeWidth={2.5} delay={250}>
+              berhasil dan bermanfaat
+            </RoughHighlight>
+            . ~ Mr. T&rdquo;
           </p>
           <p className="text-sm sm:text-base font-extrabold tracking-wide" style={{ color: 'var(--theme-accent)' }}>
             Guru Hebat Indonesia Kuat
           </p>
-        </section>
+        </motion.section>
 
         {/* Action Buttons */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-1">

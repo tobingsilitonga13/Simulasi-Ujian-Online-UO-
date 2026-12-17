@@ -1,11 +1,12 @@
-const CACHE_NAME = 'simulasi-uo-v1';
+const SW_VERSION = 'dev-20261213';
+const CACHE_NAME = 'mrt-apps-' + SW_VERSION;
 
 const CORE_ASSETS = [
   '/',
   '/index.html',
   '/manifest.json',
   '/apple-touch-icon.png',
-  '/icons/icon.svg',
+  '/favicon.ico',
   '/icons/icon-192x192.png',
   '/icons/icon-512x512.png',
   '/icons/icon-maskable-512x512.png',
@@ -13,23 +14,108 @@ const CORE_ASSETS = [
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS))
+    caches.open(CACHE_NAME).then(async (cache) => {
+      await Promise.all(
+        CORE_ASSETS.map(async (assetUrl) => {
+          try {
+            const response = await fetch(
+              new Request(assetUrl, { cache: 'reload', credentials: 'same-origin' })
+            );
+            if (response && response.ok) {
+              await cache.put(assetUrl, response);
+            }
+          } catch {
+            // Abaikan sementara jika offline saat instalasi awal
+          }
+        })
+      );
+    })
   );
   self.skipWaiting();
 });
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.keys().then((keys) =>
-      Promise.all(
-        keys
-          .filter((key) => key !== CACHE_NAME)
-          .map((oldKey) => caches.delete(oldKey))
+    caches
+      .keys()
+      .then((keys) =>
+        Promise.all(
+          keys
+            .filter((key) => key !== CACHE_NAME)
+            .map((oldKey) => caches.delete(oldKey))
+        )
       )
-    )
+      .then(() => self.clients.claim())
   );
-  self.clients.claim();
 });
+
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.type === 'SKIP_WAITING') {
+    self.skipWaiting();
+  }
+});
+
+function isManifestOrIconPath(pathname) {
+  return (
+    pathname === '/manifest.json' ||
+    pathname === '/apple-touch-icon.png' ||
+    pathname === '/favicon.ico' ||
+    pathname.startsWith('/icons/')
+  );
+}
+
+async function networkFirstSameOrigin(request, url, isNavigate) {
+  try {
+    const networkRequest = new Request(url.href, {
+      cache: 'no-store',
+      credentials: 'same-origin',
+    });
+    const response = await fetch(networkRequest);
+    if (response && response.status === 200) {
+      const copy = response.clone();
+      const cache = await caches.open(CACHE_NAME);
+      await cache.put(request, copy);
+    }
+    return response;
+  } catch {
+    const cachedExact = await caches.match(request, { ignoreSearch: true });
+    if (cachedExact) return cachedExact;
+    if (isNavigate) {
+      const cachedIndex = await caches.match('/index.html', { ignoreSearch: true });
+      if (cachedIndex) return cachedIndex;
+      const cachedRoot = await caches.match('/', { ignoreSearch: true });
+      if (cachedRoot) return cachedRoot;
+    }
+    return new Response('Offline', { status: 503, statusText: 'Service Unavailable' });
+  }
+}
+
+async function cacheFirst(request) {
+  const cached = await caches.match(request);
+  if (cached) return cached;
+  const response = await fetch(request);
+  if (response && response.status === 200) {
+    const copy = response.clone();
+    const cache = await caches.open(CACHE_NAME);
+    await cache.put(request, copy);
+  }
+  return response;
+}
+
+async function staleWhileRevalidate(request) {
+  const cached = await caches.match(request);
+  const networkPromise = fetch(request)
+    .then(async (response) => {
+      if (response && response.status === 200) {
+        const copy = response.clone();
+        const cache = await caches.open(CACHE_NAME);
+        await cache.put(request, copy);
+      }
+      return response;
+    })
+    .catch(() => cached);
+  return cached || networkPromise;
+}
 
 self.addEventListener('fetch', (event) => {
   const { request } = event;
@@ -39,48 +125,36 @@ self.addEventListener('fetch', (event) => {
   if (url.protocol !== 'http:' && url.protocol !== 'https:') return;
 
   const isSameOrigin = url.origin === self.location.origin;
-  const isGoogleFont =
-    url.origin === 'https://fonts.googleapis.com' ||
-    url.origin === 'https://fonts.gstatic.com';
+  const isGoogleFontCss = url.origin === 'https://fonts.googleapis.com';
+  const isGoogleFontAsset = url.origin === 'https://fonts.gstatic.com';
 
-  if (!isSameOrigin && !isGoogleFont) return;
+  if (url.pathname.startsWith('/__/')) return;
 
-  // Navigation requests: network-first, fallback to cached app shell when offline
-  if (request.mode === 'navigate') {
-    event.respondWith(
-      fetch(request)
-        .then((response) => {
-          if (response && response.status === 200) {
-            const copy = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
-          }
-          return response;
-        })
-        .catch(async () => {
-          const cachedExact = await caches.match(request);
-          if (cachedExact) return cachedExact;
-          const cachedIndex = await caches.match('/index.html');
-          if (cachedIndex) return cachedIndex;
-          return caches.match('/');
-        })
-    );
+  if (!isSameOrigin && !isGoogleFontCss && !isGoogleFontAsset) return;
+
+  if (isGoogleFontAsset) {
+    event.respondWith(cacheFirst(request));
     return;
   }
 
-  // Static assets & fonts: cache-first / stale-while-revalidate for full offline playability
-  event.respondWith(
-    caches.match(request).then((cached) => {
-      const networkFetch = fetch(request)
-        .then((response) => {
-          if (response && response.status === 200) {
-            const copy = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
-          }
-          return response;
-        })
-        .catch(() => cached);
+  if (isGoogleFontCss) {
+    event.respondWith(staleWhileRevalidate(request));
+    return;
+  }
 
-      return cached || networkFetch;
-    })
-  );
+  const isNavigate = request.mode === 'navigate';
+
+  if (
+    isNavigate ||
+    url.pathname === '/' ||
+    url.pathname === '/index.html' ||
+    isManifestOrIconPath(url.pathname) ||
+    !url.pathname.startsWith('/assets/')
+  ) {
+    event.respondWith(networkFirstSameOrigin(request, url, isNavigate));
+    return;
+  }
+
+  // Chunk Vite (/assets/*) sudah ber-hash unik per build
+  event.respondWith(cacheFirst(request));
 });

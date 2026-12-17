@@ -1,18 +1,41 @@
 import { initializeApp } from 'firebase/app';
-import { getAuth, GoogleAuthProvider, User } from 'firebase/auth';
-import { doc, getDocFromServer, getFirestore } from 'firebase/firestore';
+import {
+  browserLocalPersistence,
+  getAuth,
+  GoogleAuthProvider,
+  setPersistence,
+  User,
+} from 'firebase/auth';
+import { doc, getDocFromServer, initializeFirestore } from 'firebase/firestore';
 import firebaseConfig from '../firebase-applet-config.json';
 
-const app = initializeApp(firebaseConfig);
-export const db = getFirestore(app, firebaseConfig.firestoreDatabaseId);
-export const auth = getAuth(app);
-export const googleProvider = new GoogleAuthProvider();
+import {
+  DEVELOPER_ADMIN_EMAILS,
+  isDeveloperEmail,
+} from './utils/developerAccess';
 
-export const DEVELOPER_ADMIN_EMAIL = 'tobingsilitonga13@gmail.com';
+const app = initializeApp(firebaseConfig);
+export const db = initializeFirestore(
+  app,
+  {
+    experimentalAutoDetectLongPolling: true,
+  },
+  firebaseConfig.firestoreDatabaseId
+);
+export const auth = getAuth(app);
+if (typeof window !== 'undefined') {
+  setPersistence(auth, browserLocalPersistence).catch(() => {
+    // Tetap gunakan persistensi bawaan bila browser membatasi localStorage
+  });
+}
+export const googleProvider = new GoogleAuthProvider();
+googleProvider.setCustomParameters({ prompt: 'select_account' });
+
+export { DEVELOPER_ADMIN_EMAILS };
 
 export function isDeveloperUser(user: User | null): boolean {
-  if (!user || !user.email) return false;
-  return user.emailVerified === true && user.email.toLowerCase() === DEVELOPER_ADMIN_EMAIL;
+  if (!user) return false;
+  return isDeveloperEmail(user.email, user.emailVerified === true);
 }
 
 export enum OperationType {
@@ -68,11 +91,25 @@ export function handleFirestoreError(
 }
 
 async function testConnection(): Promise<void> {
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+    return;
+  }
   try {
     await getDocFromServer(doc(db, 'test', 'connection'));
   } catch (error) {
     if (error instanceof Error && error.message.includes('the client is offline')) {
-      console.error('Please check your Firebase configuration.');
+      await new Promise((resolve) => setTimeout(resolve, 1800));
+      try {
+        await getDocFromServer(doc(db, 'test', 'connection'));
+      } catch (retryError) {
+        if (
+          retryError instanceof Error &&
+          retryError.message.includes('the client is offline') &&
+          (typeof navigator === 'undefined' || navigator.onLine !== false)
+        ) {
+          console.error('Please check your Firebase configuration.');
+        }
+      }
     }
   }
 }

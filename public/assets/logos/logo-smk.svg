@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="Logo Sekolah Menengah Kejuruan Negeri">
+  <!-- Top 5-Point Star -->
+  <polygon points="110,10 115,24 130,24 118,33 122,47 110,38 98,47 102,33 90,24 105,24" fill="#FACC15" stroke="#DC2626" stroke-width="2"/>
+  <!-- Left Golden Padi & Right Green-White Kapas -->
+  <path d="M72 172 C24 152 14 82 58 34" fill="none" stroke="#EAB308" stroke-width="11" stroke-linecap="round" stroke-dasharray="3 9"/>
+  <path d="M72 172 C24 152 14 82 58 34" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <path d="M148 172 C196 152 206 82 162 34" fill="none" stroke="#16A34A" stroke-width="12" stroke-linecap="round" stroke-dasharray="4 11"/>
+  <path d="M148 172 C196 152 206 82 162 34" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-dasharray="2 13"/>
+  <!-- Blue Gear Teeth Ring -->
+  <circle cx="110" cy="108" r="60" fill="none" stroke="#1D1B84" stroke-width="10" stroke-dasharray="10 6"/>
+  <circle cx="110" cy="108" r="56" fill="#1D1B84"/>
+  <!-- Cyan Globe Inside -->
+  <circle cx="110" cy="108" r="40" fill="#06B6D4"/>
+  <path d="M84 90 Q100 80 110 92 Q100 114 84 118 Z" fill="#22C55E" opacity="0.65"/>
+  <!-- Computer Monitor, CPU & Open Book -->
+  <rect x="94" y="96" width="12" height="30" rx="1.5" fill="#FEF3C7" stroke="#92400E" stroke-width="1.2"/>
+  <rect x="110" y="92" width="28" height="22" rx="2" fill="#FEF3C7" stroke="#92400E" stroke-width="1.5"/>
+  <rect x="114" y="96" width="20" height="14" fill="#FDE68A"/>
+  <polygon points="104,126 140,126 144,132 100,132" fill="#FEF3C7" stroke="#92400E" stroke-width="1"/>
+  <path d="M84 134 Q96 128 104 134 L104 144 Q95 140 84 144 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="1"/>
+  <path d="M124 134 Q112 128 104 134 L104 144 Q113 140 124 144 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="1"/>
+  <!-- Red Curved Bottom Ribbon -->
+  <path d="M44 166 Q110 190 176 166 L168 196 Q110 218 52 196 Z" fill="#DC2626" stroke="#111111" stroke-width="2"/>
+  <text x="110" y="186" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="11" fill="#FFFFFF">SMKN BANYUASIN</text>
+  <text x="110" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="7" fill="#FEF08A">CERDAS, KREATIF &amp; MANDIRI</text>
+</svg>

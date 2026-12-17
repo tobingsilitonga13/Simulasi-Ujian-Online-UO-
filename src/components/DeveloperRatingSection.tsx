@@ -1,5 +1,8 @@
 import React, { useEffect, useState } from 'react';
-import { CheckCircle2, MessageSquareHeart, Star, Trash2 } from 'lucide-react';
+import { motion } from 'motion/react';
+import { CheckCircle2, Star, Trash2 } from 'lucide-react';
+import celebrateBadgeAnim from '../assets/lottie/celebrateBadge.json';
+import { LottieIllustration } from './LottieIllustration';
 import { ProdiId } from '../types/exam';
 import {
   calculateRatingStats,
@@ -102,10 +105,15 @@ export const DeveloperRatingSection: React.FC<DeveloperRatingSectionProps> = ({
   };
 
   return (
-    <section
+    <motion.section
+      initial={{ opacity: 0, y: 12 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 'some' }}
+      transition={{ duration: 0.26, delay: 0.05, ease: [0.16, 1, 0.3, 1] }}
+      whileHover={{ y: -2, transition: { duration: 0.16 } }}
       data-testid="developer-rating-section"
       aria-labelledby="dev-rating-heading"
-      className="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm flex flex-col"
+      className="bg-gradient-to-br from-[#FFFBEB] via-[#FEF5DA] to-[#FFF0F3] rounded-xl border border-amber-200/90 overflow-hidden shadow-sm flex flex-col"
     >
       <div
         className="h-1.5 w-full"
@@ -114,14 +122,14 @@ export const DeveloperRatingSection: React.FC<DeveloperRatingSectionProps> = ({
       <div className="p-6 space-y-5 flex-1 flex flex-col">
         <div className="flex items-start justify-between gap-3">
           <div className="flex items-start gap-3">
-            <div className="w-10 h-10 rounded-lg bg-amber-50 border border-amber-200 text-amber-700 flex items-center justify-center shrink-0">
-              <MessageSquareHeart className="w-5 h-5" aria-hidden="true" />
+            <div className="w-11 h-11 rounded-lg bg-amber-50 border border-amber-200 flex items-center justify-center shrink-0">
+              <LottieIllustration animationData={celebrateBadgeAnim} className="w-10 h-10" />
             </div>
             <div>
               <h2 id="dev-rating-heading" className="text-lg sm:text-xl font-extrabold text-slate-900">
                 Rating Peserta untuk Pengembang
               </h2>
-              <p className="text-xs sm:text-sm text-slate-600 mt-0.5">
+              <p className="text-xs sm:text-sm text-slate-600 mt-0.5 leading-relaxed prose-justify">
                 Beri nilai dan saran pengembangan aplikasi Simulasi UO kepada Mr. T.
               </p>
             </div>
@@ -155,7 +163,7 @@ export const DeveloperRatingSection: React.FC<DeveloperRatingSectionProps> = ({
                   if (errorMsg) setErrorMsg(null);
                 }}
                 placeholder="Contoh: Siti Rahmawati"
-                className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 bg-slate-50 focus:bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-500/25 focus:border-amber-600"
+                className="w-full px-3.5 py-2.5 rounded-lg border border-amber-200/90 bg-white/95 focus:bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-500/25 focus:border-amber-600"
               />
             </div>
 
@@ -167,7 +175,7 @@ export const DeveloperRatingSection: React.FC<DeveloperRatingSectionProps> = ({
                 id="rating-prodi"
                 value={prodiInput}
                 onChange={(e) => setProdiInput(e.target.value as ProdiId)}
-                className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 bg-slate-50 focus:bg-white text-sm font-semibold text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-500/25 focus:border-amber-600"
+                className="w-full px-3.5 py-2.5 rounded-lg border border-amber-200/90 bg-white/95 focus:bg-white text-sm font-semibold text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-500/25 focus:border-amber-600"
               >
                 {PRODI_OPTIONS.map((opt) => (
                   <option key={opt.id} value={opt.id}>
@@ -275,12 +283,12 @@ export const DeveloperRatingSection: React.FC<DeveloperRatingSectionProps> = ({
         </form>
 
         {/* Saved Developer Ratings */}
-        <div className="pt-4 border-t border-slate-100 space-y-2.5">
+        <div className="pt-4 border-t border-amber-200/60 space-y-2.5">
           <p className="text-xs font-bold text-slate-700">
             Ulasan &amp; Rating Peserta Tersimpan
           </p>
           {ratings.length === 0 ? (
-            <p className="text-xs text-slate-500 py-3 px-3.5 rounded-lg bg-slate-50 border border-slate-200">
+            <p className="text-xs text-slate-600 py-3 px-3.5 rounded-lg bg-white/70 border border-amber-200/70 leading-relaxed prose-justify">
               Belum ada rating tersimpan. Berikan bintang dan kesan Anda untuk membantu pengembang meningkatkan simulasi ini.
             </p>
           ) : (
@@ -288,7 +296,7 @@ export const DeveloperRatingSection: React.FC<DeveloperRatingSectionProps> = ({
               {ratings.map((item) => (
                 <article
                   key={item.id}
-                  className="p-3.5 rounded-lg bg-slate-50 border border-slate-200 space-y-1.5"
+                  className="p-3.5 rounded-lg bg-white/75 border border-amber-200/70 space-y-1.5"
                 >
                   <div className="flex items-start justify-between gap-2">
                     <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs">
@@ -314,7 +322,7 @@ export const DeveloperRatingSection: React.FC<DeveloperRatingSectionProps> = ({
                     </button>
                   </div>
                   {item.feedbackText && (
-                    <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                    <p className="text-xs sm:text-sm text-slate-700 leading-relaxed prose-justify">
                       {item.feedbackText}
                     </p>
                   )}
@@ -324,6 +332,6 @@ export const DeveloperRatingSection: React.FC<DeveloperRatingSectionProps> = ({
           )}
         </div>
       </div>
-    </section>
+    </motion.section>
   );
 };

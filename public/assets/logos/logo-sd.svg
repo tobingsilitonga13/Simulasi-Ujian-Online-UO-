@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="Logo Sekolah Dasar Negeri">
+  <path d="M100 10 L185 38 L173 140 C166 176 138 198 100 212 C62 198 34 176 27 140 L15 38 Z" fill="#52120B" stroke="#111111" stroke-width="6" stroke-linejoin="round"/>
+  <!-- White school roof/building silhouette -->
+  <path d="M46 42 H154 V72 H138 V60 H62 V72 H46 Z" fill="#FFFFFF" stroke="#111111" stroke-width="2.5"/>
+  <!-- Bold Red SD -->
+  <text x="100" y="71" text-anchor="middle" font-family="Arial Black, sans-serif" font-weight="900" font-size="38" fill="#E11D24" stroke="#111111" stroke-width="2.5">SD</text>
+  <!-- Bottom Red Inner Shield -->
+  <path d="M62 114 H138 V142 C138 164 120 179 100 186 C80 179 62 164 62 142 Z" fill="#DC1E24" stroke="#FFFFFF" stroke-width="2.5"/>
+  <!-- White 5-point star with red dot -->
+  <polygon points="100,115 108,137 131,137 112,150 119,172 100,159 81,172 88,150 69,137 92,137" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <circle cx="100" cy="145" r="7" fill="#DC1E24" stroke="#111111" stroke-width="1.8"/>
+  <!-- Left Student (Boy) -->
+  <circle cx="75" cy="79" r="9.5" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <path d="M65 76 C66 68 84 68 85 76 C81 73 69 73 65 76 Z" fill="#111111"/>
+  <path d="M57 112 L62 90 H88 L93 112 Z" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <polygon points="73,90 77,90 78,108 75,112 72,108" fill="#DC1E24"/>
+  <path d="M63 102 L75 106 L87 102 L87 116 L75 120 L63 116 Z" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <!-- Right Student (Girl) -->
+  <circle cx="125" cy="79" r="9.5" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <path d="M113 84 C113 67 137 67 137 84 C133 74 117 74 113 84 Z" fill="#111111"/>
+  <path d="M107 112 L112 90 H138 L143 112 Z" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <polygon points="123,90 127,90 128,108 125,112 122,108" fill="#DC1E24"/>
+  <path d="M113 102 L125 106 L137 102 L137 116 L125 120 L113 116 Z" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <!-- Left White Padi & Right White Kapas -->
+  <path d="M52 156 C37 128 34 92 43 60" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-dasharray="1 10"/>
+  <path d="M52 156 C37 128 34 92 43 60" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M148 156 C163 128 166 92 157 60" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 12"/>
+  <path d="M148 156 C163 128 166 92 157 60" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <!-- Bottom White Ribbon -->
+  <path d="M37 148 Q68 184 100 192 Q132 184 163 148 L153 166 Q128 192 100 199 Q72 192 47 166 Z" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+</svg>

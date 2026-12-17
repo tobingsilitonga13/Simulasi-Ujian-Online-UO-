@@ -7,11 +7,11 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 1: Hakikat Strategi Pembelajaran Kontemporer",
     "prompt": "Seorang guru SD kelas V merancang pembelajaran IPA tentang peredaran darah dengan urutan ketat: menjelaskan definisi di papan tulis, menyuruh siswa menyalin catatan, lalu mengerjakan soal pilihan ganda. Ditinjau dari paradigma strategi pembelajaran kontemporer, kelemahan mendasar rancangan tersebut adalah ...",
     "options": {
-      "A": "memberikan terlalu banyak kebebasan siswa melakukan eksperimen mandiri di laboratorium",
+      "A": "memberikan terlalu banyak kebebasan siswa melakukan eksperimen mandiri di laboratorium, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
       "B": "berpusat pada transfer informasi searah dari guru sehingga kurang membangun keterlibatan aktif dan konstruksi pengetahuan siswa",
       "C": "menggunakan media papan tulis yang terlarang dipakai dalam kurikulum modern",
-      "D": "memberikan soal pilihan ganda yang selalu lebih sulit daripada proyek kelompok",
-      "E": "menghabiskan seluruh jam pelajaran untuk kegiatan refleksi metakognitif siswa"
+      "D": "memberikan soal pilihan ganda yang umumnya lebih sulit daripada proyek kelompok, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "E": "menghabiskan berbagai jam pelajaran untuk kegiatan refleksi metakognitif siswa"
     },
     "correctAnswer": "B",
     "explanation": "Pembelajaran kontemporer bergeser dari teacher-centered transmisi pasif menuju student-centered learning yang aktif, konstruktif, dan bermakna."
@@ -20,16 +20,16 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "id": "SPGK4401-02",
     "number": 2,
     "module": "Modul 1: Hakikat Strategi Pembelajaran Kontemporer",
-    "prompt": "Dalam merencanakan pembelajaran, guru terlebih dahulu menetapkan tujuan kemampuan berpikir kritis siswa, lalu memilih metode diskusi kasus, merinci langkah tanya jawab di kelas, dan menyiapkan kartu skenario. Urutan tepat penentuan komponen pendekatan, strategi, metode, dan teknik pada kasus tersebut adalah ...",
+    "prompt": "Cermati pasangan konsep pada Kolom I dan penjelasan/fungsinya pada Kolom II berikut:\n\nKolom I:\n(1) Gamifikasi yang sehat\n(2) Refleksi\n(3) Prinsip CPA (Concrete–Pictorial–Abstract)\n\nKolom II:\n(a) membantu siswa mengonsolidasikan makna pengalaman belajar dan menumbuhkan kesadaran metakognitif atas kemajuan pemahamannya\n(b) selaras dengan tahap operasional konkret Piaget yang bertumpu pada pengalaman manipulasi objek nyata\n(c) menekankan penguasaan (mastery), umpan balik cepat, dan kolaborasi\n\nPasangan konsep dan penjelasan yang paling tepat adalah ...",
     "options": {
-      "A": "teknik kartu skenario menentukan pendekatan konstruktivistik secara otomatis",
-      "B": "taktik mengajar guru di kelas selalu lebih tinggi kedudukannya daripada pendekatan filosofis",
-      "C": "metode diskusi kasus lebih luas cakupannya daripada pendekatan pembelajaran",
-      "D": "pendekatan, strategi, metode, dan teknik adalah empat istilah identik yang dapat dipertukarkan",
-      "E": "pendekatan konstruktivistik memayungi strategi belajar aktif, dijabarkan ke metode diskusi kasus, dan dioperasionalkan dengan teknik kartu skenario"
+      "A": "(1)–(a), (2)–(b), dan (3)–(c)",
+      "B": "(1)–(a), (2)–(c), dan (3)–(b)",
+      "C": "(1)–(b), (2)–(a), dan (3)–(c)",
+      "D": "(1)–(b), (2)–(c), dan (3)–(a)",
+      "E": "(1)–(c), (2)–(a), dan (3)–(b)"
     },
     "correctAnswer": "E",
-    "explanation": "Hierarki desain pembelajaran bergerak dari pandangan umum (pendekatan) -> perencanaan siasat (strategi) -> cara implementasi (metode) -> kiat spesifik (teknik/taktik)."
+    "explanation": "Pasangan yang tepat: (1) Gamifikasi yang sehat dengan (c) menekankan penguasaan (mastery), umpan balik cepat, dan kolaborasi; (2) Refleksi dengan (a) membantu siswa mengonsolidasikan makna pengalaman belajar dan menumbuhkan kesadaran metakognitif atas kemajuan pemahamannya; dan (3) Prinsip CPA (Concrete–Pictorial–Abstract) dengan (b) selaras dengan tahap operasional konkret Piaget yang bertumpu pada pengalaman manipulasi objek nyata."
   },
   {
     "id": "SPGK4401-03",
@@ -37,10 +37,10 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 2: Konstruktivisme & Belajar Bermakna",
     "prompt": "Berdasarkan teori zona perkembangan proksimal (ZPD) Vygotsky, ketika seorang siswa kelas IV belum mampu menyelesaikan soal cerita pecahan dua langkah secara mandiri tetapi berhasil menyelesaikannya dengan pertanyaan pemantik guru, langkah pedagogis lanjutan yang paling tepat adalah ...",
     "options": {
-      "A": "menggantikan seluruh soal tersebut dengan materi penjumlahan kelas I agar siswa selalu merasa mudah",
+      "A": "menggantikan berbagai soal tersebut dengan materi penjumlahan kelas I agar siswa umumnya merasa mudah",
       "B": "membiarkan siswa bekerja tanpa bantuan apa pun sejak awal agar terbiasa mandiri seketika",
-      "C": "memberikan scaffolding (bantuan bertahap) yang dikurangi perlahan seiring meningkatnya kemandirian berpikir siswa",
-      "D": "langsung menuliskan seluruh jawaban benar di papan tulis untuk disalin ke buku tugas",
+      "C": "memberikan scaffolding yang dikurangi perlahan seiring meningkatnya kemandirian berpikir siswa",
+      "D": "langsung menuliskan berbagai jawaban benar di papan tulis untuk disalin ke buku tugas",
       "E": "memberikan tugas pengayaan olimpiade tanpa mendampingi proses pemahamannya terlebih dahulu"
     },
     "correctAnswer": "C",
@@ -50,46 +50,46 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "id": "SPGK4401-04",
     "number": 4,
     "module": "Modul 2: Konstruktivisme & Belajar Bermakna",
-    "prompt": "David Ausubel membedakan belajar bermakna (meaningful learning) dan belajar hafalan (rote learning). Manakah skenario berikut yang paling menggambarkan penerapan belajar bermakna di kelas III SD?",
+    "prompt": "Manakah di antara pernyataan berikut terkait materi Strategi Pembelajaran Kontemporer di SD yang TIDAK TEPAT?",
     "options": {
-      "A": "Guru membuka pelajaran dengan pengatur awal (advance organizer) mengaitkan pengalaman siswa melihat es mencair di gelas minumnya sebelum membahas konsep perubahan wujud zat",
-      "B": "Siswa menirukan ucapan guru berulang-ulang tanpa melihat benda konkretnya",
-      "C": "Siswa menyalin seluruh rangkuman bab dari buku teks ke buku tulis dengan tulisan rapi",
-      "D": "Siswa menghafal sepuluh definisi wujud benda kata demi kata menjelang ulangan harian",
-      "E": "Guru membagikan lembar rumus massa jenis tanpa demonstrasi apa pun di kelas"
+      "A": "PjBL tidak boleh melibatkan kerja sama antarsiswa maupun presentasi produk akhir.",
+      "B": "Gamifikasi yang sehat menekankan penguasaan (mastery), umpan balik cepat, dan kolaborasi.",
+      "C": "Refleksi membantu siswa mengonsolidasikan makna pengalaman belajar dan menumbuhkan kesadaran metakognitif atas kemajuan pemahamannya.",
+      "D": "Monitoring progres secara berkala di kelas memastikan proyek benar-benar dikerjakan oleh siswa dan proses belajar konsepnya terkawal.",
+      "E": "Meskipun keduanya berbasis masalah autentik, PjBL berorientasi pada perancangan, pembuatan, dan publikasi produk atau karya nyata terstruktur."
     },
     "correctAnswer": "A",
-    "explanation": "Belajar bermakna terjadi ketika informasi baru dihubungkan secara substansial dengan struktur pengetahuan yang sudah dimiliki siswa, dibantu advance organizer."
+    "explanation": "Pilihan A keliru karena justru salah satu ciri utama Project-Based Learning (PjBL) adalah kolaborasi siswa menghasilkan artefak produk serta presentasi publik di akhir proyek. Keempat pernyataan lainnya benar karena elemen permainan dalam belajar diarahkan membangun motivasi intrinsik dan penguasaan materi, bukan mempermalukan peringkat siswa, dengan merefleksikan apa yang sudah dipahami dan yang masih keliru, siswa mengikat konsep baru ke dalam struktur ingatan jangka panjang, pemantauan bertahap mencegah proyek sekadar menjadi pajangan hasil pekerjaan orang tua serta menjaga ketepatan konsep selama pengerjaan, dan produk nyata yang dipertanggungjawabkan ke audiens membedakan PjBL dari PBL yang dapat berhenti pada rumusan rekomendasi pemecahan masalah."
   },
   {
     "id": "SPGK4401-05",
     "number": 5,
     "module": "Modul 2: Konstruktivisme & Belajar Bermakna",
-    "prompt": "Menurut tahapan perkembangan kognitif Piaget, siswa SD usia 7–11 tahun berada pada fase operasional konkret. Mengapa guru kelas III tidak disarankan langsung mengajarkan konsep pecahan senilai hanya melalui simbol abstrak 1/2 = 2/4 = 3/6 di papan tulis?",
+    "prompt": "Cermati pasangan konsep pada Kolom I dan penjelasan/fungsinya pada Kolom II berikut:\n\nKolom I:\n(1) Prinsip CPA (Concrete–Pictorial–Abstract)\n(2) Inti STEAM\n(3) Esensi Flipped Classroom\n\nKolom II:\n(a) membalik taksonomi Bloom\n(b) selaras dengan tahap operasional konkret Piaget yang bertumpu pada pengalaman manipulasi objek nyata\n(c) integrasi aktif penalaran ilmiah, perancangan rekayasa (engineering design process), estetika desain, dan pengukuran matematis\n\nPasangan konsep dan penjelasan yang paling tepat adalah ...",
     "options": {
-      "A": "Karena siswa kelas III sudah mampu berpikir hipotetis-deduktif murni tanpa alat bantu",
-      "B": "Karena anak usia SD belum memiliki kemampuan bahasa untuk membaca angka pecahan",
-      "C": "Karena seluruh materi pecahan hanya boleh diajarkan setelah siswa masuk jenjang SMP",
-      "D": "Karena logika anak pada tahap operasional konkret berkembang optimal melalui manipulasi objek nyata atau representasi visual sebelum menuju simbol abstrak",
-      "E": "Karena siswa SD harus menghafal perkalian ratusan sebelum melihat gambar pembagian benda"
+      "A": "(1)–(a), (2)–(b), dan (3)–(c)",
+      "B": "(1)–(a), (2)–(c), dan (3)–(b)",
+      "C": "(1)–(b), (2)–(a), dan (3)–(c)",
+      "D": "(1)–(b), (2)–(c), dan (3)–(a)",
+      "E": "(1)–(c), (2)–(a), dan (3)–(b)"
     },
     "correctAnswer": "D",
-    "explanation": "Prinsip CPA (Concrete–Pictorial–Abstract) selaras dengan tahap operasional konkret Piaget yang bertumpu pada pengalaman manipulasi objek nyata."
+    "explanation": "Pasangan yang tepat: (1) Prinsip CPA (Concrete–Pictorial–Abstract) dengan (b) selaras dengan tahap operasional konkret Piaget yang bertumpu pada pengalaman manipulasi objek nyata; (2) Inti STEAM dengan (c) integrasi aktif penalaran ilmiah, perancangan rekayasa (engineering design process), estetika desain, dan pengukuran matematis; dan (3) Esensi Flipped Classroom dengan (a) membalik taksonomi Bloom."
   },
   {
     "id": "SPGK4401-06",
     "number": 6,
     "module": "Modul 3: Strategi Pembelajaran Inkuiri & Discovery",
-    "prompt": "Dalam percobaan IPA tentang syarat perkecambahan biji kacang hijau, guru tidak memberitahukan hasilnya di awal, melainkan meminta siswa merumuskan dugaan, meletakkan kapas basah dan kering di tempat terang dan gelap, mengamati perubahan tiap hari, lalu menyimpulkan sendiri. Strategi utama yang diterapkan guru adalah ...",
+    "prompt": "Cermati pasangan konsep pada Kolom I dan penjelasan/fungsinya pada Kolom II berikut:\n\nKolom I:\n(1) Esensi Flipped Classroom\n(2) Gallery Walk\n(3) Gamifikasi yang sehat\n\nKolom II:\n(a) menjadi bermakna bila dilengkapi panduan telaah aktif, catatan apresiasi/pertanyaan konstruktif antar-kelompok, dan sesi klarifikasi akhir\n(b) menekankan penguasaan (mastery), umpan balik cepat, dan kolaborasi\n(c) membalik taksonomi Bloom\n\nPasangan konsep dan penjelasan yang paling tepat adalah ...",
     "options": {
-      "A": "pembelajaran ekspositori deduktif karena seluruh kesimpulan disampaikan di menit pertama",
-      "B": "pembelajaran inkuiri/penemuan terbimbing karena siswa membangun kesimpulan dari pengumpulan data dan pengujian hipotesis",
-      "C": "drill and practice karena siswa mengulang prosedur mekanis yang sudah baku jawabannya",
-      "D": "simulasi peran sosial tanpa melakukan pengamatan empiris terhadap variabel nyata",
-      "E": "ceramah bervariasi berbantuan slide teks definisi pertumbuhan tumbuhan"
+      "A": "(1)–(a), (2)–(b), dan (3)–(c)",
+      "B": "(1)–(c), (2)–(a), dan (3)–(b)",
+      "C": "(1)–(a), (2)–(c), dan (3)–(b)",
+      "D": "(1)–(b), (2)–(a), dan (3)–(c)",
+      "E": "(1)–(b), (2)–(c), dan (3)–(a)"
     },
     "correctAnswer": "B",
-    "explanation": "Pembelajaran inkuiri menuntun siswa melalui siklus merumuskan masalah, berhipotesis, eksperimen/mengumpulkan data, menganalisis, dan menyimpulkan."
+    "explanation": "Pasangan yang tepat: (1) Esensi Flipped Classroom dengan (c) membalik taksonomi Bloom; (2) Gallery Walk dengan (a) menjadi bermakna bila dilengkapi panduan telaah aktif, catatan apresiasi/pertanyaan konstruktif antar-kelompok, dan sesi klarifikasi akhir; dan (3) Gamifikasi yang sehat dengan (b) menekankan penguasaan (mastery), umpan balik cepat, dan kolaborasi."
   },
   {
     "id": "SPGK4401-07",
@@ -97,11 +97,11 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 3: Strategi Pembelajaran Inkuiri & Discovery",
     "prompt": "Saat menerapkan Guided Discovery Learning pada siswa kelas IV, sebagian kelompok gagal menemukan pola sifat magnet karena terlalu bingung menentukan langkah percobaan. Penyesuaian paling tepat bagi guru tanpa merusak esensi penemuan adalah ...",
     "options": {
-      "A": "segera menghentikan percobaan dan membacakan seluruh kesimpulan dari buku guru",
+      "A": "segera menghentikan percobaan dan membacakan berbagai kesimpulan dari buku guru, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan",
       "B": "mengganti kegiatan pengamatan magnet dengan latihan menulis tegak bersambung",
-      "C": "menukar seluruh anggota kelompok agar hanya siswa pintar yang melakukan percobaan",
-      "D": "membiarkan siswa kebingungan hingga bel pulang berbunyi sebagai bagian ujian mental",
-      "E": "memberikan pertanyaan penuntun (probing questions) serta lembar kerja terstruktur dengan petunjuk minimal untuk mengarahkan fokus pengamatan"
+      "C": "menukar berbagai anggota kelompok agar hanya siswa pintar yang melakukan percobaan, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "D": "membiarkan siswa kebingungan hingga bel pulang berbunyi sebagai bagian ujian mental, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
+      "E": "memberikan pertanyaan penuntun serta lembar kerja terstruktur dengan petunjuk minimal untuk mengarahkan fokus pengamatan"
     },
     "correctAnswer": "E",
     "explanation": "Pada siswa SD, guided discovery membutuhkan pertanyaan pemantik dan struktur panduan secukupnya agar proses eksplorasi tetap produktif."
@@ -110,16 +110,16 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "id": "SPGK4401-08",
     "number": 8,
     "module": "Modul 3: Strategi Pembelajaran Inkuiri & Discovery",
-    "prompt": "Tahap \"verification\" (pembuktian) dan \"generalization\" dalam sintaks Discovery Learning bertujuan agar siswa ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Strategi Pembelajaran Kontemporer di SD:\n(1) Pendekatan, strategi, metode, dan teknik adalah empat istilah identik yang dapat dipertukarkan.\n(2) Refleksi membantu siswa mengonsolidasikan makna pengalaman belajar dan menumbuhkan kesadaran metakognitif atas kemajuan pemahamannya.\n(3) PjBL tidak boleh melibatkan kerja sama antarsiswa maupun presentasi produk akhir.\n(4) Dalam inkuiri ilmiah, hipotesis adalah dugaan sementara yang diuji bukti.\n\nPernyataan yang BENAR dan sesuai konsep materi ditunjukkan oleh nomor ...",
     "options": {
-      "A": "berkompetisi memamerkan laporan paling tebal kepada kepala sekolah",
-      "B": "mengurangi keterlibatan berdiskusi dengan teman kelompok selama praktikum",
-      "C": "menguji kecocokan temuan data hasil pengolahan mereka terhadap hipotesis awal sebelum menarik prinsip umum yang valid",
-      "D": "menghapus seluruh catatan pengamatan yang hasilnya berbeda dari dugaan awal",
-      "E": "menghindari penggunaan bukti empiris saat menyusun simpulan pembelajaran"
+      "A": "(1) dan (2)",
+      "B": "(1) dan (3)",
+      "C": "(2) dan (4)",
+      "D": "(1), (2), dan (3)",
+      "E": "(2), (3), dan (4)"
     },
     "correctAnswer": "C",
-    "explanation": "Verification menguji hipotesis berdasarkan data temuan, sedangkan generalization merumuskan prinsip atau konsep umum yang dapat diterapkan lebih luas."
+    "explanation": "Pernyataan yang benar yaitu (2) dengan merefleksikan apa yang sudah dipahami dan yang masih keliru, siswa mengikat konsep baru ke dalam struktur ingatan jangka panjang; (4) kebenaran ilmiah tidak memaksakan hipotesis awal harus terbukti, melainkan tunduk pada hasil pengamatan dan eksperimen yang objektif. Sebaliknya, yang keliru adalah (1) keempatnya memiliki tingkat keabstrakan berbeda secara hierarkis, bergerak dari filosofi umum (pendekatan) menuju kiat pelaksanaan spesifik di kelas (teknik); (3) justru salah satu ciri utama Project-Based Learning (PjBL) adalah kolaborasi siswa menghasilkan artefak produk serta presentasi publik di akhir proyek."
   },
   {
     "id": "SPGK4401-09",
@@ -127,7 +127,7 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 4: Problem-Based Learning (PBL)",
     "prompt": "Guru memulai pembelajaran IPS-PPKn kelas V dengan memaparkan masalah nyata: \"Air selokan di belakang sekolah sering meluap dan berbau setiap hujan deras sehingga mengganggu jam istirahat.\" Karakteristik utama masalah dalam Problem-Based Learning (PBL) yang tampak pada pemicu tersebut adalah ...",
     "options": {
-      "A": "autentik, kontekstual, dan ill-structured (terbuka) sehingga mendorong investigasi multidisiplin untuk mencari alternatif solusi terbaik",
+      "A": "autentik, kontekstual, dan ill-structured sehingga mendorong investigasi multidisiplin untuk mencari alternatif solusi terbaik",
       "B": "tidak memerlukan penyelidikan lapangan maupun diskusi antarkelompok",
       "C": "terlalu abstrak sehingga terlepas dari pengalaman keseharian siswa SD",
       "D": "tertutup dan hanya memiliki satu jawaban angka eksak di halaman akhir buku paket",
@@ -140,46 +140,46 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "id": "SPGK4401-10",
     "number": 10,
     "module": "Modul 4: Problem-Based Learning (PBL)",
-    "prompt": "Dalam sintaks Problem-Based Learning, setelah kelompok siswa mempresentasikan rancangan solusi mengatasi sampah kantin, langkah penutup krusial yang sering terlewatkan guru padahal menentukan kedalaman berpikir tingkat tinggi adalah ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Strategi Pembelajaran Kontemporer di SD:\n(1) Meskipun keduanya berbasis masalah autentik, PjBL berorientasi pada perancangan, pembuatan, dan publikasi produk atau karya nyata terstruktur.\n(2) Inti STEAM adalah integrasi aktif penalaran ilmiah, perancangan rekayasa (engineering design process), estetika desain, dan pengukuran matematis.\n(3) Teknik mindfulness singkat seperti STOP melatih kesadaran diri dan regulasi emosi agar kesiapan mental belajar dan kerja sama kelompok optimal.\n(4) Pembelajaran berdiferensiasi memang mengharuskan setiap siswa memiliki ruang kelas dan guru terpisah.\n\nPernyataan yang BENAR dan sesuai konsep materi ditunjukkan oleh nomor ...",
     "options": {
-      "A": "langsung membagikan soal pilihan ganda hafalan tanpa membahas kelebihan-kekurangan solusi",
-      "B": "menutup pelajaran seketika setelah kelompok terakhir selesai berbicara",
-      "C": "menunjuk satu pemenang berdasarkan suara tepuk tangan paling meriah saja",
-      "D": "melakukan fase analisis dan evaluasi proses pemecahan masalah bersama siswa untuk merefleksikan efektivitas argumen serta langkah penyelidikan yang telah dilakukan",
-      "E": "mengabaikan masukan kelompok lain yang berbeda pendapat dengan kelompok penyaji"
+      "A": "(1) dan (2)",
+      "B": "(1) dan (3)",
+      "C": "(2) dan (4)",
+      "D": "(1), (2), dan (3)",
+      "E": "(2), (3), dan (4)"
     },
     "correctAnswer": "D",
-    "explanation": "Tahap akhir PBL adalah analisis dan evaluasi proses pemecahan masalah agar siswa meninjau ulang ketepatan strategi, bukti, dan kualitas solusinya."
+    "explanation": "Pernyataan yang benar yaitu (1) produk nyata yang dipertanggungjawabkan ke audiens membedakan PjBL dari PBL yang dapat berhenti pada rumusan rekomendasi pemecahan masalah; (2) sTEAM memadukan sains, teknologi, rekayasa, seni, dan matematika secara terpadu dalam memecahkan tantangan nyata, bukan sekadar menghias karya; (3) jeda napas sadar (Stop–Take a breath–Observe–Proceed) menenangkan sistem emosi siswa sebelum melanjutkan diskusi atau tugas. Sebaliknya, yang keliru adalah (4) diferensiasi diterapkan di kelas yang sama oleh satu guru dengan menyesuaikan variasi konten, proses, produk, atau lingkungan belajar."
   },
   {
     "id": "SPGK4401-11",
     "number": 11,
     "module": "Modul 5: Project-Based Learning (PjBL)",
-    "prompt": "Perbedaan paling prinsipil antara Problem-Based Learning (PBL) dan Project-Based Learning (PjBL) yang harus diperhatikan guru saat menyusun modul ajar di SD adalah ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Strategi Pembelajaran Kontemporer di SD:\n(1) Prinsip CPA (Concrete–Pictorial–Abstract) selaras dengan tahap operasional konkret Piaget yang bertumpu pada pengalaman manipulasi objek nyata.\n(2) PjBL tidak boleh melibatkan kerja sama antarsiswa maupun presentasi produk akhir.\n(3) Komponen \"reflection\" (refleksi) di akhir pembelajaran CTL memegang peranan penting dalam mengokohkan penguasaan konsep siswa SD karena refleksi hanya berfungsi mengisi sisa waktu 5 menit sebelum bel pulang berbunyi.\n(4) Dalam strategi pembelajaran inkuiri guru tetap menghargai temuan kelompok siswa yang ternyata menyanggah hipotesis awal mereka sendiri karena hasil percobaan yang menyanggah dugaan awal berarti alat peraga sekolah rusak.\n\nPernyataan yang TIDAK TEPAT atau keliru ditunjukkan oleh nomor ...",
     "options": {
-      "A": "PBL selalu berlangsung selama satu semester penuh sedangkan PjBL hanya sepuluh menit",
-      "B": "PjBL berfokus pada proses kolaboratif jangka terukur untuk menghasilkan produk/karya nyata bermakna (artefak/aksi) sebagai jawaban atas pertanyaan pemantik, sedangkan PBL berfokus pada investigasi pemecahan masalah analisis",
-      "C": "PjBL tidak boleh melibatkan kerja sama antarsiswa maupun presentasi produk akhir",
-      "D": "PBL melarang siswa mencari informasi dari sumber lingkungan sekitar sekolah",
-      "E": "PjBL hanya cocok untuk mata pelajaran seni rupa dan tidak dapat dipakai di IPA atau IPS"
+      "A": "(1) dan (2)",
+      "B": "(2), (3), dan (4)",
+      "C": "(1) dan (3)",
+      "D": "(2) dan (4)",
+      "E": "(1), (2), dan (3)"
     },
     "correctAnswer": "B",
-    "explanation": "Meskipun keduanya berbasis masalah autentik, PjBL berorientasi pada perancangan, pembuatan, dan publikasi produk atau karya nyata terstruktur."
+    "explanation": "Pernyataan yang keliru adalah (2) justru salah satu ciri utama Project-Based Learning (PjBL) adalah kolaborasi siswa menghasilkan artefak produk serta presentasi publik di akhir proyek; (3) refleksi berfungsi meninjau ulang pengetahuan baru, menyimpulkan keterhubungan konsep dengan pengalaman sebelumnya, dan memantau pemahaman diri (metakognisi)—bukan sekadar pengisi waktu kosong; (4) dalam metode ilmiah, data yang menolak hipotesis awal bukan tanda kegagalan atau kerusakan alat, melainkan bukti empiris berharga untuk merevisi pemahaman konsep. Sebaliknya, pernyataan yang tepat yaitu (1) siswa SD memahami simbol matematis abstrak jauh lebih kuat setelah mengeksplorasi benda konkret dan representasi gambarnya."
   },
   {
     "id": "SPGK4401-12",
     "number": 12,
     "module": "Modul 5: Project-Based Learning (PjBL)",
-    "prompt": "Seorang guru menugaskan siswa kelas VI membuat miniatur rumah hemat energi dalam 3 minggu, namun guru hanya memberi tugas di minggu pertama lalu baru memeriksa hasil jadi di minggu ketiga. Akibatnya banyak proyek dikerjakan orang tua dan siswa tidak memahami konsep listriknya. Langkah sintaks PjBL yang dilanggar guru tersebut adalah ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Strategi Pembelajaran Kontemporer di SD:\n(1) Pembelajaran inkuiri menuntun siswa melalui siklus merumuskan masalah, berhipotesis, eksperimen/mengumpulkan data, menganalisis, dan menyimpulkan.\n(2) Gallery Walk menjadi bermakna bila dilengkapi panduan telaah aktif, catatan apresiasi/pertanyaan konstruktif antar-kelompok, dan sesi klarifikasi akhir.\n(3) Pendekatan, strategi, metode, dan teknik adalah empat istilah identik yang dapat dipertukarkan.\n(4) PjBL tidak boleh melibatkan kerja sama antarsiswa maupun presentasi produk akhir.\n\nPernyataan yang BENAR dan sesuai konsep materi ditunjukkan oleh nomor ...",
     "options": {
-      "A": "penentuan pertanyaan mendasar di awal pembelajaran",
-      "B": "penayangan film dokumenter berdurasi panjang di jam pertama",
-      "C": "pemberian nilai angka akhir di buku rapor semester",
-      "D": "pemilihan warna kertas sampul laporan akhir proyek siswa",
-      "E": "memonitor keaktifan peserta didik dan kemajuan proyek secara berkala melalui rubrik progres dan bimbingan proses"
+      "A": "(1) dan (3)",
+      "B": "(2) dan (4)",
+      "C": "(1), (2), dan (3)",
+      "D": "(2), (3), dan (4)",
+      "E": "(1) dan (2)"
     },
     "correctAnswer": "E",
-    "explanation": "Monitoring progres secara berkala di kelas memastikan proyek benar-benar dikerjakan oleh siswa dan proses belajar konsepnya terkawal."
+    "explanation": "Pernyataan yang benar yaitu (1) urutan sintaks inkuiri melatih kemandirian siswa menemukan generalisasi prinsip melalui pembuktian empiris; (2) instrumen umpan balik sebaya mengubah aktivitas berjalan keliling kelas menjadi diskusi evaluasi konsep yang mendalam. Sebaliknya, yang keliru adalah (3) keempatnya memiliki tingkat keabstrakan berbeda secara hierarkis, bergerak dari filosofi umum (pendekatan) menuju kiat pelaksanaan spesifik di kelas (teknik); (4) justru salah satu ciri utama Project-Based Learning (PjBL) adalah kolaborasi siswa menghasilkan artefak produk serta presentasi publik di akhir proyek."
   },
   {
     "id": "SPGK4401-13",
@@ -187,11 +187,11 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 5: Project-Based Learning (PjBL)",
     "prompt": "Agar proyek pembuatan filter air sederhana pada pelajaran IPA kelas V memiliki nilai keterhubungan dunia nyata (real-world authenticity), tahap presentasi/publikasi hasil proyek paling tepat dirancang dalam bentuk ...",
     "options": {
-      "A": "mengumpulkan seluruh botol filter di lemari gudang guru tanpa pernah diuji coba",
-      "B": "menilai keindahan hiasan pita pada botol plastik tanpa menguji kejernihan air hasil saringan",
+      "A": "mengumpulkan berbagai botol filter di lemari gudang guru tanpa pernah diuji coba, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "B": "menilai keindahan hiasan pita pada botol plastik tanpa menguji kejernihan air hasil saringan, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
       "C": "pameran uji kinerja filter air di hadapan warga sekolah dan orang tua disertai penjelasan ilmiah peran tiap lapisan penyaring",
-      "D": "menugaskan siswa menulis esai tentang sejarah perusahaan air minum",
-      "E": "memberikan kuis pilihan ganda tanpa melihat alat penyaring yang telah dibuat"
+      "D": "menugaskan siswa menulis esai tentang sejarah perusahaan air minum, tanpa mengaitkan variabel pengamatan dengan pembuktian empiris sederhana",
+      "E": "memberikan kuis pilihan ganda tanpa melihat alat penyaring yang telah dibuat, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan"
     },
     "correctAnswer": "C",
     "explanation": "Publikasi dan uji produk autentik di hadapan audiens nyata meningkatkan akuntabilitas belajar, keterampilan komunikasi, dan kebanggaan berkarya."
@@ -202,7 +202,7 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 6: Pembelajaran Kooperatif Kontemporer",
     "prompt": "Guru membagi kelas menjadi kelompok beranggotakan 4 orang yang heterogen. Setiap anggota mendapat satu subtopik berbeda (misalnya: akar, batang, daun, bunga), lalu berkumpul dengan pemegang subtopik sama dari kelompok lain untuk mendalami materi sebelum kembali mengajarkannya kepada kelompok asal. Model kooperatif ini adalah ...",
     "options": {
-      "A": "Jigsaw dengan kelompok asal (home group) dan kelompok ahli (expert group)",
+      "A": "Jigsaw dengan kelompok asal (home group) dan kelompok ahli",
       "B": "Think-Pair-Share (TPS)",
       "C": "Student Teams Achievement Divisions (STAD)",
       "D": "Numbered Heads Together (NHT)",
@@ -217,11 +217,11 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 6: Pembelajaran Kooperatif Kontemporer",
     "prompt": "Dalam kerja kelompok biasa, sering terjadi hanya satu siswa pintar yang bekerja sedangkan anggota lain mengobrol. Bagaimana teknik Numbered Heads Together (NHT) memecahkan masalah ketimpangan partisipasi tersebut?",
     "options": {
-      "A": "Dengan memilih secara acak siswa yang duduk paling depan saja untuk menjawab",
+      "A": "Dengan memilih secara acak siswa yang duduk paling depan saja untuk menjawab, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
       "B": "Dengan membebaskan anggota kelompok menunjuk satu juru bicara tetap sepanjang semester",
-      "C": "Dengan meniadakan sesi diskusi kelompok sehingga setiap siswa mengerjakan lembar soal sendiri",
+      "C": "Dengan meniadakan sesi diskusi kelompok sehingga setiap siswa mengerjakan lembar soal sendiri, tanpa mengaitkan variabel pengamatan dengan pembuktian empiris sederhana",
       "D": "Dengan memastikan semua anggota berdiskusi menyatukan pemahaman karena guru akan memanggil nomor tertentu secara acak untuk mewakili jawaban kelompok",
-      "E": "Dengan memisahkan siswa berkemampuan tinggi ke dalam satu kelompok khusus"
+      "E": "Dengan memisahkan siswa berkemampuan tinggi ke dalam satu kelompok khusus, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa"
     },
     "correctAnswer": "D",
     "explanation": "Ketidakpastian nomor siapa yang akan dipanggil pada NHT membangun akuntabilitas individu sekaligus ketergantungan positif di seluruh anggota kelompok."
@@ -232,11 +232,11 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 6: Pembelajaran Kooperatif Kontemporer",
     "prompt": "Ketika suasana kelas setelah jam istirahat siang tampak kurang fokus dan siswa malu mengemukakan pendapat di forum besar, guru menerapkan Think-Pair-Share (TPS). Mengapa tahap \"Think\" (berpikir diam individu 1–2 menit) dan \"Pair\" (berpasangan) efektif meningkatkan partisipasi?",
     "options": {
-      "A": "Menghemat waktu pembelajaran dengan memotong seluruh sesi tanya jawab kelas",
+      "A": "Menghemat waktu pembelajaran dengan memotong berbagai sesi tanya jawab kelas, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan",
       "B": "Memberi waktu olah pikir personal tanpa tekanan dan latihan aman menguji gagasan ke satu teman sebelum berbagi ke seluruh kelas",
-      "C": "Membuat siswa yang pendiam tidak perlu menyampaikan pendapat apa pun di depan teman",
+      "C": "Membuat siswa yang pendiam tidak perlu menyampaikan pendapat apa pun di depan teman, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
       "D": "Menggantikan penilaian formatif guru dengan penilaian antarorang tua siswa",
-      "E": "Memastikan seluruh siswa memiliki jawaban kata demi kata yang persis sama"
+      "E": "Memastikan berbagai siswa memiliki jawaban kata demi kata yang persis sama"
     },
     "correctAnswer": "B",
     "explanation": "Tahap Think memberi wait-time kognitif yang adil bagi siswa reflektif, dan tahap Pair membangun rasa percaya diri melalui diskusi berpasangan."
@@ -247,11 +247,11 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 7: Pembelajaran Berdiferensiasi (Differentiated Instruction)",
     "prompt": "Di kelas IV terdapat siswa yang sudah lancar membaca dan memahami isi cerita kompleks, sebagian besar pada level sedang, dan empat siswa masih terbata-bata mengeja kalimat panjang. Penerapan diferensiasi konten dan proses yang paling adil dan tepat adalah ...",
     "options": {
-      "A": "memberikan teks bacaan yang persis sama tanpa bantuan bagi keempat siswa agar adil",
-      "B": "meminta siswa yang sudah lancar membaca berhenti belajar hingga temannya mengejar",
-      "C": "mengeluarkan empat siswa yang belum lancar membaca dari ruang kelas selama jam Bahasa Indonesia",
-      "D": "menurunkan target belajar seluruh kelas ke materi mengeja suku kata kelas I",
-      "E": "menyediakan teks bertingkat sesuai kesiapan bacaan (berbantuan gambar/kosakata kunci hingga teks pengayaan analisis) dengan pendampingan terarah sesuai kebutuhan"
+      "A": "memberikan teks bacaan yang persis sama tanpa bantuan bagi keempat siswa agar adil, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "B": "meminta siswa yang sudah lancar membaca berhenti belajar hingga temannya mengejar, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan",
+      "C": "mengeluarkan empat siswa yang belum lancar membaca dari ruang kelas selama jam Bahasa Indonesia, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
+      "D": "menurunkan target belajar berbagai kelas ke materi mengeja suku kata kelas I",
+      "E": "menyediakan teks bertingkat sesuai kesiapan bacaan dengan pendampingan terarah sesuai kebutuhan"
     },
     "correctAnswer": "E",
     "explanation": "Pembelajaran berdiferensiasi menyesuaikan konten, proses, atau produk berdasarkan kesiapan belajar (readiness), minat, dan profil belajar siswa."
@@ -262,11 +262,11 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 7: Pembelajaran Berdiferensiasi (Differentiated Instruction)",
     "prompt": "Untuk memenuhi keberagaman minat dan profil belajar siswa dalam menunjukkan pemahaman materi siklus air kelas V, bentuk diferensiasi produk yang tetap menjaga kesetaraan standar capaian konsep ilmiahnya adalah ...",
     "options": {
-      "A": "membebaskan siswa menggambar pemandangan pantai tanpa mencantumkan proses penguapan dan pengembunan",
-      "B": "mewajibkan seluruh siswa tanpa kecuali membuat makalah ketikan lima halaman",
+      "A": "membebaskan siswa menggambar pemandangan pantai tanpa mencantumkan proses penguapan dan pengembunan, guna mempercepat pencatatan rangkuman materi sains dan bilangan sebelum evaluasi akhir bab",
+      "B": "mewajibkan berbagai siswa tanpa kecuali membuat makalah ketikan lima halaman, dengan menekankan ketepatan menyalin definisi ilmiah daripada merumuskan dugaan hasil percobaan",
       "C": "mengizinkan siswa memilih membuat poster diagram beranotasi, komik ilmiah, atau rekaman penjelasan lisan dengan rubrik indikator konsep siklus air yang sama",
-      "D": "memberikan nilai sempurna otomatis bagi siswa yang memilih menggambar tanpa isi materi",
-      "E": "menentukan produk berdasarkan jenis kelamin siswa di dalam kelas"
+      "D": "memberikan nilai sempurna otomatis bagi siswa yang memilih menggambar tanpa isi materi, sesuai urutan pengerjaan soal rutin di buku teks tanpa menguji penalaran variasi masalah baru",
+      "E": "menentukan produk berdasarkan jenis kelamin siswa di dalam kelas, mengacu pada pendekatan ekspositori satu arah yang menempatkan siswa sebagai pendengar pasif di kelas"
     },
     "correctAnswer": "C",
     "explanation": "Diferensiasi produk memberikan pilihan moda ekspresi belajar dengan tetap berpegang pada kriteria penguasaan kompetensi esensial yang setara."
@@ -280,7 +280,7 @@ export const SPGK4401_QUESTIONS: Question[] = [
       "A": "memberikan kuis prasyarat singkat atau tugas pemetaan konsep 10 menit sebelum materi dimulai untuk memetakan tingkat kesiapan aktual siswa",
       "B": "mengelompokkan siswa secara permanen sepanjang tahun ajaran berdasarkan nilai rapor kelas I",
       "C": "menunggu nilai ulangan akhir semester untuk mengetahui siswa yang belum paham",
-      "D": "meminta orang tua menulis surat keterangan tingkat kecerdasan anaknya",
+      "D": "meminta orang tua menulis surat keterangan tingkat kecerdasan anaknya, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
       "E": "memberikan ujian 50 soal materi pecahan lanjutan kelas VI pada hari pertama"
     },
     "correctAnswer": "A",
@@ -290,16 +290,16 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "id": "SPGK4401-20",
     "number": 20,
     "module": "Modul 7: Pembelajaran Berdiferensiasi (Differentiated Instruction)",
-    "prompt": "Seorang guru beranggapan bahwa menerapkan pembelajaran berdiferensiasi berarti harus membuat 30 RPP individual yang berbeda untuk 30 siswa di kelasnya. Pelurusan konsep yang paling tepat adalah ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Strategi Pembelajaran Kontemporer di SD:\n(1) Exit Ticket merupakan asesmen formatif cepat (assessment for learning) yang langsung memandu perbaikan instruksional guru pada pertemuan berikutnya.\n(2) Pembelajaran berdiferensiasi memang mengharuskan setiap siswa memiliki ruang kelas dan guru terpisah.\n(3) Gamifikasi yang sehat menekankan penguasaan (mastery), umpan balik cepat, dan kolaborasi.\n(4) Komponen \"reflection\" (refleksi) di akhir pembelajaran CTL memegang peranan penting dalam mengokohkan penguasaan konsep siswa SD karena refleksi hanya berfungsi mengisi sisa waktu 5 menit sebelum bel pulang berbunyi.\n\nPernyataan yang BENAR dan sesuai konsep materi ditunjukkan oleh nomor ...",
     "options": {
-      "A": "guru cukup membuat satu rencana ajar bagi siswa tercepat lalu menyuruh lainnya menyalin",
-      "B": "diferensiasi hanya dilakukan pada kegiatan ekstrakurikuler di luar jam sekolah",
-      "C": "pembelajaran berdiferensiasi memang mengharuskan setiap siswa memiliki ruang kelas dan guru terpisah",
-      "D": "diferensiasi bukan individualisasi 1-lawan-1 yang rumit, melainkan pengelompokan fleksibel dan variasi pilihan aktivitas terkelola dalam satu alur tujuan pembelajaran bersama",
-      "E": "pengelompokan siswa di kelas berdiferensiasi harus dikunci mati berdasarkan peringkat kelas"
+      "A": "(1) dan (2)",
+      "B": "(2) dan (4)",
+      "C": "(1), (2), dan (3)",
+      "D": "(1) dan (3)",
+      "E": "(2), (3), dan (4)"
     },
     "correctAnswer": "D",
-    "explanation": "Diferensiasi kelas yang realistis menggunakan pengelompokan fleksibel (2–3 tingkat kesiapan atau pilihan minat/profil belajar) dalam satu RPP terpadu."
+    "explanation": "Pernyataan yang benar yaitu (1) jawaban singkat di akhir jam membantu guru mendeteksi miskonsepsi lebih dini sebelum materi berikutnya berjalan; (3) elemen permainan dalam belajar diarahkan membangun motivasi intrinsik dan penguasaan materi, bukan mempermalukan peringkat siswa. Sebaliknya, yang keliru adalah (2) diferensiasi diterapkan di kelas yang sama oleh satu guru dengan menyesuaikan variasi konten, proses, produk, atau lingkungan belajar; (4) refleksi berfungsi meninjau ulang pengetahuan baru, menyimpulkan keterhubungan konsep dengan pengalaman sebelumnya, dan memantau pemahaman diri (metakognisi)—bukan sekadar pengisi waktu kosong."
   },
   {
     "id": "SPGK4401-21",
@@ -308,7 +308,7 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "prompt": "Dalam komponen Contextual Teaching and Learning (CTL), ketika guru mengajak siswa kelas IV menghitung diskon harga sembako di koperasi sekolah menggunakan brosur nyata lalu berbelanja simulasi secara berkelompok, elemen CTL yang paling menonjol berpadu di dalamnya adalah ...",
     "options": {
       "A": "hafalan definisi aritmetika sosial dan hukuman bagi kelompok yang salah hitung",
-      "B": "pemodelan autentik, konstruktivisme konteks nyata, dan masyarakat belajar (learning community)",
+      "B": "pemodelan autentik, konstruktivisme konteks nyata, dan masyarakat belajar",
       "C": "latihan soal cepat tanpa konteks makna penggunaan uang di kehidupan nyata",
       "D": "kompetisi individual tertutup tanpa komunikasi antarpeserta didik",
       "E": "pembelajaran satu arah berbasis diktat teori ekonomi makro perguruan tinggi"
@@ -322,9 +322,9 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 8: Contextual Teaching and Learning (CTL) & Pembelajaran Mendalam",
     "prompt": "Konsep Pembelajaran Mendalam (Deep Learning) menekankan tiga prinsip pengalaman belajar: berkesadaran (mindful), bermakna (meaningful), dan menggembirakan (joyful). Praktik kelas berikut yang paling tidak mencerminkan pembelajaran bermakna dan berkesadaran adalah ...",
     "options": {
-      "A": "siswa diajak merefleksikan apa yang sudah dipahami dan bagian mana yang masih membingungkan di akhir sesi",
-      "B": "guru memfasilitasi dialog terbuka menghargai kesalahan sebagai pijakan perbaikan konsep",
-      "C": "siswa menyelidiki sumber boros listrik di ruang kelas sebelum merumuskan aturan hemat energi",
+      "A": "siswa diajak merefleksikan apa yang sudah dipahami dan bagian mana yang masih membingungkan di akhir sesi, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
+      "B": "guru memfasilitasi dialog terbuka menghargai kesalahan sebagai pijakan perbaikan konsep, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan",
+      "C": "siswa menyelidiki sumber boros listrik di ruang kelas sebelum merumuskan aturan hemat energi, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
       "D": "siswa membandingkan dua strategi berbeda dalam menyelesaikan masalah luas kebun sekolah",
       "E": "siswa bermain kuis cepat berhadiah permen berisi soal tebak hafalan acak yang terputus dari tujuan konsep inti dan tanpa refleksi pemahaman"
     },
@@ -335,16 +335,16 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "id": "SPGK4401-23",
     "number": 23,
     "module": "Modul 8: Contextual Teaching and Learning (CTL) & Pembelajaran Mendalam",
-    "prompt": "Mengapa komponen \"reflection\" (refleksi) di akhir pembelajaran CTL memegang peranan penting dalam mengokohkan penguasaan konsep siswa SD?",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Strategi Pembelajaran Kontemporer di SD:\n(1) Prompting memberikan petunjuk terarah sambil menghargai bagian pemikiran yang sudah tepat sehingga menjaga keamanan psikologis dan akurasi konsep.\n(2) Komponen \"reflection\" (refleksi) di akhir pembelajaran CTL memegang peranan penting dalam mengokohkan penguasaan konsep siswa SD karena refleksi hanya berfungsi mengisi sisa waktu 5 menit sebelum bel pulang berbunyi.\n(3) Monitoring progres secara berkala di kelas memastikan proyek benar-benar dikerjakan oleh siswa dan proses belajar konsepnya terkawal.\n(4) Dalam strategi pembelajaran inkuiri guru tetap menghargai temuan kelompok siswa yang ternyata menyanggah hipotesis awal mereka sendiri karena hasil percobaan yang menyanggah dugaan awal berarti alat peraga sekolah rusak.\n\nPernyataan yang TIDAK TEPAT atau keliru ditunjukkan oleh nomor ...",
     "options": {
-      "A": "Karena refleksi menggantikan seluruh kebutuhan guru menyusun penilaian sumatif akhir semester",
-      "B": "Karena refleksi hanya berfungsi mengisi sisa waktu 5 menit sebelum bel pulang berbunyi",
-      "C": "Karena refleksi mengaktifkan proses berpikir ulang untuk mengendapkan pengetahuan baru ke skema lama dan mengevaluasi cara belajar siswa sendiri",
-      "D": "Karena pada tahap refleksi siswa diminta menuliskan nama teman yang kurang aktif bekerja",
-      "E": "Karena refleksi bertujuan mengulang pembacaan seluruh bab buku paket kata demi kata"
+      "A": "(1) dan (2)",
+      "B": "(1) dan (3)",
+      "C": "(2) dan (4)",
+      "D": "(1), (2), dan (3)",
+      "E": "(2), (3), dan (4)"
     },
     "correctAnswer": "C",
-    "explanation": "Refleksi membantu siswa mengonsolidasikan makna pengalaman belajar dan menumbuhkan kesadaran metakognitif atas kemajuan pemahamannya."
+    "explanation": "Pernyataan yang keliru adalah (2) refleksi berfungsi meninjau ulang pengetahuan baru, menyimpulkan keterhubungan konsep dengan pengalaman sebelumnya, dan memantau pemahaman diri (metakognisi)—bukan sekadar pengisi waktu kosong; (4) dalam metode ilmiah, data yang menolak hipotesis awal bukan tanda kegagalan atau kerusakan alat, melainkan bukti empiris berharga untuk merevisi pemahaman konsep. Sebaliknya, pernyataan yang tepat yaitu (1) teknik prompting memancing siswa menemukan koreksi jawabannya sendiri tanpa menjatuhkan kepercayaan dirinya; (3) pemantauan bertahap mencegah proyek sekadar menjadi pajangan hasil pekerjaan orang tua serta menjaga ketepatan konsep selama pengerjaan."
   },
   {
     "id": "SPGK4401-24",
@@ -352,7 +352,7 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 9: Strategi Pengembangan HOTS, Literasi, dan Numerasi",
     "prompt": "Seorang guru membuat soal Matematika kelas V: \"Berapakah luas persegi panjang dengan panjang 12 cm dan lebar 8 cm?\". Untuk meningkatkan tuntutan kognitif soal tersebut dari tingkat mengingat/menerapkan (LOTS) menjadi level menalar/mencipta (HOTS C5–C6), modifikasi terbaik adalah ...",
     "options": {
-      "A": "menajikan kasus: \"Pak Ali memiliki pagar kawat 40 m untuk membuat kandang persegi panjang seluas mungkin bagi ternaknya; tentukan ukuran panjang dan lebar paling optimal serta buktikan alasannya!\"",
+      "A": "menajikan kasus: \"Pak Ali memiliki pagar kawat 40 m untuk membuat kandang persegi panjang seluas mungkin bagi ternaknya",
       "B": "menghapus satuan sentimeter supaya siswa menebak sendiri satuannya",
       "C": "meminta siswa menuliskan rumus luas persegi panjang sebanyak lima kali di bawah soal",
       "D": "mengganti angka 12 cm dan 8 cm menjadi bilangan ribuan agar perkaliannya lebih panjang",
@@ -367,11 +367,11 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 9: Strategi Pengembangan HOTS, Literasi, dan Numerasi",
     "prompt": "Dalam pembelajaran berbasis penguatan literasi lintas mata pelajaran, apa peran tepat strategi membaca terbimbing seperti SQ3R atau KWL Chart (Know–Want to know–Learned) pada pelajaran IPS/IPA kelas V?",
     "options": {
-      "A": "Mempercepat kecepatan membaca nyaring tanpa mempedulikan pemahaman isi bacaan",
-      "B": "Mengurangi minat siswa bertanya karena seluruh pertanyaan sudah dijawab guru di awal",
+      "A": "Mempercepat kecepatan membaca nyaring tanpa mempedulikan pemahaman isi bacaan, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
+      "B": "Mengurangi minat siswa bertanya karena berbagai pertanyaan sudah dijawab guru di awal, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan",
       "C": "Menggantikan kegiatan percobaan laboratorium dengan membaca kamus istilah ilmiah",
       "D": "Mengaktifkan pengetahuan awal siswa, menumbuhkan tujuan membaca yang ingin dicari, serta memantau pemahaman bacaan informasi secara terstruktur",
-      "E": "Membatasi diskusi kelas hanya pada kosakata sulit yang tidak dikenal siswa"
+      "E": "Membatasi diskusi kelas hanya pada kosakata sulit yang tidak dikenal siswa, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa"
     },
     "correctAnswer": "D",
     "explanation": "KWL Chart dan SQ3R membimbing strategi pemahaman bacaan informasional secara aktif sebelum, selama, dan sesudah membaca."
@@ -380,31 +380,31 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "id": "SPGK4401-26",
     "number": 26,
     "module": "Modul 9: Strategi Pengembangan HOTS, Literasi, dan Numerasi",
-    "prompt": "Manakah kegiatan belajar berikut di kelas IV SD yang paling mencerminkan penguatan numerasi kontekstual bukan sekadar berhitung mekanis?",
+    "prompt": "Cermati dua pernyataan berikut pada materi Strategi Pembelajaran Kontemporer di SD:\nPernyataan: Dalam inkuiri ilmiah, hipotesis adalah dugaan sementara yang diuji bukti.\nAlasan: Refleksi membantu siswa mengonsolidasikan makna pengalaman belajar dan menumbuhkan kesadaran metakognitif atas kemajuan pemahamannya.\n\nAnalisis hubungan kebenaran antara Pernyataan dan Alasan di atas adalah ...",
     "options": {
-      "A": "Siswa mengerjakan 50 soal penjumlahan bersusun ke bawah dengan waktu 10 menit",
-      "B": "Siswa membaca infografis jadwal kereta api dan membandingkan rute perjalanan tercepat serta biaya paling hemat untuk rencana kunjungan museum",
-      "C": "Siswa menyalin daftar tabel perkalian 1 sampai 10 pada kertas karton berwarna",
-      "D": "Siswa menghafal definisi bilangan prima dan bilangan komposit di depan kelas",
-      "E": "Siswa mewarnai gambar angka-angka besar tanpa konteks pemecahan masalah"
+      "A": "Pernyataan benar, Alasan benar, dan keduanya menunjukkan hubungan sebab-akibat",
+      "B": "Pernyataan benar, Alasan benar, tetapi keduanya tidak menunjukkan hubungan sebab-akibat",
+      "C": "Pernyataan benar dan Alasan salah",
+      "D": "Pernyataan salah dan Alasan benar",
+      "E": "Pernyataan dan Alasan keduanya salah"
     },
     "correctAnswer": "B",
-    "explanation": "Numerasi menekankan kemampuan menafsirkan informasi kuantitatif dalam berbagai representasi (tabel, jadwal, grafik) untuk mengambil keputusan nyata."
+    "explanation": "Kedua pernyataan benar secara konseptual: dalam inkuiri, hipotesis adalah dugaan tentatif yang diuji bukti empiris, dan refleksi berfungsi memantapkan makna serta metakognisi siswa. Namun keduanya membahas dua aspek berbeda sehingga tidak membentuk hubungan sebab-akibat langsung."
   },
   {
     "id": "SPGK4401-27",
     "number": 27,
     "module": "Modul 10: Pembelajaran Berbasis TIK, Flipped & Blended Learning",
-    "prompt": "Dalam menerapkan model Flipped Classroom di kelas VI (di mana siswa memiliki akses gawai di rumah), aktivitas apa yang paling tepat dipindahkan ke rumah dan apa yang difokuskan saat tatap muka di kelas?",
+    "prompt": "Cermati dua pernyataan berikut pada materi Strategi Pembelajaran Kontemporer di SD:\nPernyataan: Pendekatan, strategi, metode, dan teknik adalah empat istilah identik yang dapat dipertukarkan.\nAlasan: Inti STEAM adalah integrasi aktif penalaran ilmiah, perancangan rekayasa (engineering design process), estetika desain, dan pengukuran matematis.\n\nAnalisis hubungan kebenaran antara Pernyataan dan Alasan di atas adalah ...",
     "options": {
-      "A": "Di rumah siswa mengerjakan proyek kelompok kompleks tanpa panduan, di kelas siswa menonton video penjelasan pasif selama 70 menit",
-      "B": "Guru menghentikan seluruh interaksi tatap muka karena video daring sudah cukup menggantikan guru",
-      "C": "Baik di rumah maupun di kelas seluruh waktunya dipakai hanya untuk mengerjakan kuis daring otomatis",
-      "D": "Siswa menonton rekaman guru membacakan buku paket di rumah lalu mengulanginya persis di kelas",
-      "E": "Di rumah siswa menyimak video pengantar konsep singkat + catatan pertanyaan, sedangkan waktu kelas difokuskan pada diskusi mendalam, pemecahan masalah, dan bimbingan praktik"
+      "A": "Pernyataan benar, Alasan benar, dan keduanya menunjukkan hubungan sebab-akibat",
+      "B": "Pernyataan benar, Alasan benar, tetapi keduanya tidak menunjukkan hubungan sebab-akibat",
+      "C": "Pernyataan benar dan Alasan salah",
+      "D": "Pernyataan dan Alasan keduanya salah",
+      "E": "Pernyataan salah dan Alasan benar"
     },
     "correctAnswer": "E",
-    "explanation": "Esensi Flipped Classroom adalah membalik taksonomi Bloom: pemahaman konsep dasar (C1–C2) dipelajari mandiri sebelum kelas agar waktu tatap muka dipakai untuk C3–C6 bersama guru."
+    "explanation": "Pernyataan pertama salah karena pendekatan, strategi, metode, dan teknik memiliki kedudukan hierarkis berbeda dari level filosofis hingga praktis. Pernyataan alasan benar dalam mendefinisikan integrasi lintas disiplin pada pembelajaran STEAM."
   },
   {
     "id": "SPGK4401-28",
@@ -412,11 +412,11 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 10: Pembelajaran Berbasis TIK, Flipped & Blended Learning",
     "prompt": "Berdasarkan kerangka TPACK (Technological Pedagogical Content Knowledge), seorang guru kelas V menggunakan simulasi interaktif rangkaian listrik PhET di proyektor. Agar penggunaan teknologi tersebut benar-benar bernilai TPACK optimal bukan sekadar pajangan digital, guru harus ...",
     "options": {
-      "A": "menampilkan animasi warna-warni tanpa membiarkan siswa mengubah variabel rangkaian apa pun",
-      "B": "menyerahkan tautan aplikasi kepada siswa tanpa merumuskan pertanyaan investigasi konsep arus dan hambatan",
-      "C": "memadukan simulasi interaktif untuk memvisualisasikan aliran elektron yang tak tampak (konten) melalui metode prediksi-observasi-eksplanasi terbimbing (pedagogi)",
-      "D": "mengganti seluruh percobaan baterai dan lampu nyata di kelas selamanya dengan simulasi layar",
-      "E": "meminta siswa menilai tampilan grafis aplikasi alih-alih hukum rangkaian seri dan paralel"
+      "A": "menampilkan animasi warna-warni tanpa membiarkan siswa mengubah variabel rangkaian apa pun, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan",
+      "B": "menyerahkan tautan aplikasi kepada siswa tanpa merumuskan pertanyaan investigasi konsep arus dan hambatan, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
+      "C": "memadukan simulasi interaktif untuk memvisualisasikan aliran elektron yang tak tampak melalui metode prediksi-observasi-eksplanasi terbimbing",
+      "D": "mengalihkan sebagian besar percobaan baterai dan lampu nyata di kelas selamanya dengan simulasi layar, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "E": "meminta siswa menilai tampilan grafis aplikasi alih-alih hukum rangkaian seri dan paralel, tanpa mengaitkan variabel pengamatan dengan pembuktian empiris sederhana"
     },
     "correctAnswer": "C",
     "explanation": "TPACK efektif terjadi ketika teknologi dipilih secara tepat guna mendukung strategi pedagogis untuk menjembatani konsep konten yang sulit diamati langsung."
@@ -427,10 +427,10 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 10: Pembelajaran Berbasis TIK, Flipped & Blended Learning",
     "prompt": "Di sebuah SD yang keterbatasan akses internet dan perangkat komputernya cukup tinggi, guru ingin mengintegrasikan prinsip Blended Learning atau media digital secara bijak dan inklusif. Pilihan strategi paling realistis adalah ...",
     "options": {
-      "A": "menggunakan media digital secara luring/terpusat (misalnya video eksperimen atau simulasi offline di satu laptop/proyektor kelas) dipadukan diskusi kelompok dan lembar kerja konkret",
+      "A": "menggunakan media digital secara luring/terpusat dipadukan diskusi kelompok dan lembar kerja konkret",
       "B": "mewajibkan setiap siswa membeli tablet pribadi berkecepatan tinggi dalam satu minggu",
       "C": "membatalkan pembelajaran abad ke-21 karena tidak ada jaringan fiber optik di sekolah",
-      "D": "memberikan seluruh tugas harian lewat platform video daring berkuota besar di malam hari",
+      "D": "memberikan berbagai tugas harian lewat platform video daring berkuota besar di malam hari",
       "E": "menilai rendah siswa yang orang tuanya tidak memiliki telepon pintar pribadi"
     },
     "correctAnswer": "A",
@@ -440,16 +440,16 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "id": "SPGK4401-30",
     "number": 30,
     "module": "Modul 10: Pembelajaran Berbasis TIK, Flipped & Blended Learning",
-    "prompt": "Penggunaan gamifikasi (seperti lencana pencapaian, misi bertahap, dan kuis interaktif) dalam pembelajaran SD berisiko menurunkan motivasi intrinsik siswa apabila guru keliru merancangnya dalam bentuk ...",
+    "prompt": "Manakah di antara pernyataan berikut terkait materi Strategi Pembelajaran Kontemporer di SD yang TIDAK TEPAT?",
     "options": {
-      "A": "misi tantangan kolaboratif yang memberi umpan balik kemajuan penguasaan kompetensi masing-masing siswa",
-      "B": "narasi cerita petualangan pemecahan misteri sains yang membangkitkan rasa ingin tahu",
-      "C": "alur level tugas bertingkat sesuai kesiapan belajar yang menumbuhkan rasa tertantang",
-      "D": "papan peringkat kompetitif kaku yang terus-menerus memajang nama siswa peringkat terbawah hingga memicu rasa malu",
-      "E": "penghargaan atas usaha perbaikan diri dibandingkan hasil kerja siswa sebelumnya"
+      "A": "Dalam inkuiri ilmiah, hipotesis adalah dugaan sementara yang diuji bukti.",
+      "B": "Refleksi membantu siswa mengonsolidasikan makna pengalaman belajar dan menumbuhkan kesadaran metakognitif atas kemajuan pemahamannya.",
+      "C": "Monitoring progres secara berkala di kelas memastikan proyek benar-benar dikerjakan oleh siswa dan proses belajar konsepnya terkawal.",
+      "D": "PjBL tidak boleh melibatkan kerja sama antarsiswa maupun presentasi produk akhir.",
+      "E": "Meskipun keduanya berbasis masalah autentik, PjBL berorientasi pada perancangan, pembuatan, dan publikasi produk atau karya nyata terstruktur."
     },
     "correctAnswer": "D",
-    "explanation": "Gamifikasi yang sehat menekankan penguasaan (mastery), umpan balik cepat, dan kolaborasi; mempermalukan siswa di papan peringkat publik justru merusak motivasi."
+    "explanation": "Pilihan D keliru karena justru salah satu ciri utama Project-Based Learning (PjBL) adalah kolaborasi siswa menghasilkan artefak produk serta presentasi publik di akhir proyek. Keempat pernyataan lainnya benar karena kebenaran ilmiah tidak memaksakan hipotesis awal harus terbukti, melainkan tunduk pada hasil pengamatan dan eksperimen yang objektif, dengan merefleksikan apa yang sudah dipahami dan yang masih keliru, siswa mengikat konsep baru ke dalam struktur ingatan jangka panjang, pemantauan bertahap mencegah proyek sekadar menjadi pajangan hasil pekerjaan orang tua serta menjaga ketepatan konsep selama pengerjaan, dan produk nyata yang dipertanggungjawabkan ke audiens membedakan PjBL dari PBL yang dapat berhenti pada rumusan rekomendasi pemecahan masalah."
   },
   {
     "id": "SPGK4401-31",
@@ -457,11 +457,11 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 11: Keterampilan Bertanya, Pengelolaan Kelas & Pembelajaran Sosial Emosional",
     "prompt": "Setelah mengajukan pertanyaan tingkat tinggi \"Mengapa tanaman di pot sudut ruang gelap tumbuh lebih tinggi namun berdaun pucat?\", guru langsung menunjuk seorang siswa dalam 1 detik. Ketika siswa terdiam, guru segera menjawabnya sendiri. Menurut penelitian Mary Budd Rowe tentang \"wait time\", perubahan apa yang sebaiknya dilakukan guru?",
     "options": {
-      "A": "Mengajukan tiga pertanyaan berturut-turut tanpa jeda agar siswa berpikir lebih cepat",
+      "A": "Mengajukan tiga pertanyaan berturut-turut tanpa jeda agar siswa berpikir lebih cepat, sesuai urutan pengerjaan soal rutin di buku teks tanpa menguji penalaran variasi masalah baru",
       "B": "Memberi waktu tunggu hening 3–5 detik setelah bertanya agar siswa sempat mengolah pikiran dan merangkai argumen berkualitas sebelum menunjuk penjawab",
-      "C": "Mengganti pertanyaan terbuka dengan pertanyaan ya/tidak agar langsung dijawab serempak",
-      "D": "Mengurangi jumlah pertanyaan berpikir tingkat tinggi di dalam kelas",
-      "E": "Langsung menunjuk siswa yang sama setiap hari agar alur pelajaran berjalan lancar"
+      "C": "Mengganti pertanyaan terbuka dengan pertanyaan ya/tidak agar langsung dijawab serempak, guna mempercepat pencatatan rangkuman materi sains dan bilangan sebelum evaluasi akhir bab",
+      "D": "Mengurangi jumlah pertanyaan berpikir tingkat tinggi di dalam kelas, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "E": "Langsung menunjuk siswa yang sama setiap hari agar alur pelajaran berjalan lancar, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar"
     },
     "correctAnswer": "B",
     "explanation": "Penerapan wait time minimal 3–5 detik terbukti meningkatkan panjang, kualitas argumentasi, dan pemerataan partisipasi jawaban siswa."
@@ -470,31 +470,31 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "id": "SPGK4401-32",
     "number": 32,
     "module": "Modul 11: Keterampilan Bertanya, Pengelolaan Kelas & Pembelajaran Sosial Emosional",
-    "prompt": "Saat melakukan diskusi kelas, seorang siswa memberikan jawaban yang masih kurang tepat sebagian. Teknik bertanya lanjutan (probing/prompting) terbaik untuk membimbing siswa memperbaiki pemahamannya sendiri tanpa menjatuhkan mentalnya adalah ...",
+    "prompt": "Berikut ini merupakan pernyataan yang benar mengenai konsep Strategi Pembelajaran Kontemporer di SD, KECUALI ...",
     "options": {
-      "A": "\"Salah total! Duduk kembali dan dengarkan jawaban temanmu yang benar.\"",
-      "B": "Mengatakan \"Sudah benar sekali\" terhadap jawaban keliru agar siswa tidak bersedih",
-      "C": "\"Kenapa kamu tidak membaca buku paket di rumah sebelum menjawab?\"",
-      "D": "Mengabaikan jawaban siswa tersebut seolah tidak terdengar dan langsung menunjuk siswa lain",
-      "E": "\"Bagian awal analisismu sudah mengarah tepat, sekarang coba perhatikan lagi tabel suhu di detik ke-30; apa yang berubah di sana?\""
+      "A": "Gamifikasi yang sehat menekankan penguasaan (mastery), umpan balik cepat, dan kolaborasi.",
+      "B": "Dalam inkuiri ilmiah, hipotesis adalah dugaan sementara yang diuji bukti.",
+      "C": "Refleksi membantu siswa mengonsolidasikan makna pengalaman belajar dan menumbuhkan kesadaran metakognitif atas kemajuan pemahamannya.",
+      "D": "Monitoring progres secara berkala di kelas memastikan proyek benar-benar dikerjakan oleh siswa dan proses belajar konsepnya terkawal.",
+      "E": "Pembelajaran berdiferensiasi memang mengharuskan setiap siswa memiliki ruang kelas dan guru terpisah."
     },
     "correctAnswer": "E",
-    "explanation": "Prompting memberikan petunjuk terarah sambil menghargai bagian pemikiran yang sudah tepat sehingga menjaga keamanan psikologis dan akurasi konsep."
+    "explanation": "Pilihan E keliru karena diferensiasi diterapkan di kelas yang sama oleh satu guru dengan menyesuaikan variasi konten, proses, produk, atau lingkungan belajar. Keempat pernyataan lainnya benar karena elemen permainan dalam belajar diarahkan membangun motivasi intrinsik dan penguasaan materi, bukan mempermalukan peringkat siswa, kebenaran ilmiah tidak memaksakan hipotesis awal harus terbukti, melainkan tunduk pada hasil pengamatan dan eksperimen yang objektif, dengan merefleksikan apa yang sudah dipahami dan yang masih keliru, siswa mengikat konsep baru ke dalam struktur ingatan jangka panjang, dan pemantauan bertahap mencegah proyek sekadar menjadi pajangan hasil pekerjaan orang tua serta menjaga ketepatan konsep selama pengerjaan."
   },
   {
     "id": "SPGK4401-33",
     "number": 33,
     "module": "Modul 11: Keterampilan Bertanya, Pengelolaan Kelas & Pembelajaran Sosial Emosional",
-    "prompt": "Dalam pengintegrasian Pembelajaran Sosial Emosional (PSE/SEL) di kelas SD menurut kerangka CASEL, ketika guru menerapkan teknik \"STOP\" (Stop, Take a deep breath, Observe, Proceed) sebelum siswa bekerja dalam kelompok proyek setelah jam olahraga yang melelahkan, kompetensi PSE yang sedang dilatih adalah ...",
+    "prompt": "Dari pernyataan-pernyataan tentang Strategi Pembelajaran Kontemporer di SD berikut ini, manakah yang KELIRU atau tidak sesuai dengan prinsip BMP?",
     "options": {
-      "A": "hafalan definisi struktur sistem saraf pusat manusia",
-      "B": "penghindaran konflik dengan membatalkan seluruh tugas kelompok di kelas",
-      "C": "kesadaran diri dan pengelolaan diri (self-awareness & self-management) untuk menenangkan emosi dan memfokuskan perhatian sebelum berkolaborasi",
-      "D": "kepatuhan mekanis terhadap hukuman fisik di sekolah dasar",
-      "E": "kompetisi individual untuk menyelesaikan lembar soal tercepat"
+      "A": "Esensi Flipped Classroom adalah membalik taksonomi Bloom: pemahaman konsep dasar (C1–C2) dipelajari mandiri sebelum kelas agar waktu tatap muka dipakai untuk C3–C6 bersama guru.",
+      "B": "Hierarki desain pembelajaran bergerak dari pandangan umum (pendekatan) -> perencanaan siasat (strategi) -> cara implementasi (metode) -> kiat spesifik (teknik/taktik).",
+      "C": "Komponen \"reflection\" (refleksi) di akhir pembelajaran CTL memegang peranan penting dalam mengokohkan penguasaan konsep siswa SD karena refleksi hanya berfungsi mengisi sisa waktu 5 menit sebelum bel pulang berbunyi.",
+      "D": "Gallery Walk menjadi bermakna bila dilengkapi panduan telaah aktif, catatan apresiasi/pertanyaan konstruktif antar-kelompok, dan sesi klarifikasi akhir.",
+      "E": "Verification menguji hipotesis berdasarkan data temuan, sedangkan generalization merumuskan prinsip atau konsep umum yang dapat diterapkan lebih luas."
     },
     "correctAnswer": "C",
-    "explanation": "Teknik mindfulness singkat seperti STOP melatih kesadaran diri dan regulasi emosi agar kesiapan mental belajar dan kerja sama kelompok optimal."
+    "explanation": "Pilihan C keliru karena refleksi berfungsi meninjau ulang pengetahuan baru, menyimpulkan keterhubungan konsep dengan pengalaman sebelumnya, dan memantau pemahaman diri (metakognisi)—bukan sekadar pengisi waktu kosong. Keempat pernyataan lainnya benar karena interaksi langsung dengan guru dioptimalkan untuk analisis, pemecahan masalah, dan penciptaan karya yang lebih menantang, setiap jenjang memiliki peran masing-masing mulai dari sudut pandang filosofis hingga variasi langkah teknis di kelas, instrumen umpan balik sebaya mengubah aktivitas berjalan keliling kelas menjadi diskusi evaluasi konsep yang mendalam, dan kedua fase penutup discovery learning tersebut memastikan temuan khusus siswa teruji lalu dirumuskan menjadi kesimpulan konsep."
   },
   {
     "id": "SPGK4401-34",
@@ -504,7 +504,7 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "options": {
       "A": "memfasilitasi kontak mata, pertukaran gagasan tatap muka, serta penggunaan alat peraga bersama antaranggota kelompok",
       "B": "memudahkan siswa menyalin pekerjaan temannya tanpa berdiskusi",
-      "C": "menutup seluruh akses pandangan siswa terhadap papan tulis dan media presentasi",
+      "C": "menutup berbagai akses pandangan siswa terhadap papan tulis dan media presentasi",
       "D": "meniadakan kebutuhan guru berjalan memantau dan membimbing kelompok selama proses belajar",
       "E": "menghilangkan kebutuhan aturan kesepakatan kelas selama diskusi berlangsung"
     },
@@ -517,11 +517,11 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 11: Keterampilan Bertanya, Pengelolaan Kelas & Pembelajaran Sosial Emosional",
     "prompt": "Untuk membangun iklim kelas yang mendukung disiplin positif dan otonomi siswa sejak awal semester, langkah paling efektif dibandingkan sekadar membacakan daftar larangan sepihak dari guru adalah ...",
     "options": {
-      "A": "menetapkan poin hukuman denda uang bagi siswa yang lupa membawa penggaris",
-      "B": "memasang kamera pengawas di setiap sudut meja siswa tanpa penjelasan",
-      "C": "mengurangi seluruh aktivitas diskusi agar ruangan selalu hening tanpa suara",
+      "A": "menetapkan poin hukuman denda uang bagi siswa yang lupa membawa penggaris, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "B": "memasang kamera pengawas di setiap sudut meja siswa tanpa penjelasan, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan",
+      "C": "mengurangi berbagai aktivitas diskusi agar ruangan umumnya hening tanpa suara, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
       "D": "menyusun \"Keyakinan Kelas\" secara partisipatif bersama siswa berfokus pada nilai tanggung jawab dan saling menghormati beserta konsekuensi logisnya",
-      "E": "menyerahkan seluruh tata tertib kelas kepada ketua kelas untuk menghukum teman-temannya"
+      "E": "menyerahkan berbagai tata tertib kelas kepada ketua kelas untuk menghukum teman-temannya, guna mempercepat pencatatan rangkuman materi sains dan bilangan sebelum evaluasi akhir bab"
     },
     "correctAnswer": "D",
     "explanation": "Disiplin positif melalui keyakinan kelas partisipatif menumbuhkan tanggung jawab internal, rasa memiliki, dan keadilan konsekuensi logis."
@@ -532,11 +532,11 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 12: Perencanaan, Asesmen Formatif & Refleksi Strategi Mengajar",
     "prompt": "Dalam prinsip perancangan mundur (Backward Design / Understanding by Design) Wiggins & McTighe, urutan langkah paling tepat sebelum guru menentukan kegiatan permainan atau media ajar kelas IV adalah ...",
     "options": {
-      "A": "memilih video YouTube yang menarik -> membuat permainan kuis -> menyusun tujuan pembelajaran di akhir",
+      "A": "memilih video YouTube yang menarik -> membuat permainan kuis -> menyusun tujuan pembelajaran di akhir, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
       "B": "menetapkan tujuan pemahaman bermakna yang ingin dicapai -> merancang bukti asesmen yang menunjukkannya -> baru merancang aktivitas pembelajaran yang selaras",
-      "C": "menyalin jadwal kegiatan dari buku guru tahun lalu tanpa melihat profil siswa saat ini",
-      "D": "menetapkan bentuk soal pilihan ganda terlebih dahulu tanpa merumuskan capaian pembelajaran",
-      "E": "menentukan alat peraga yang tersedia di gudang baru kemudian mencari topik materinya"
+      "C": "menyalin jadwal kegiatan dari buku guru tahun lalu tanpa melihat profil siswa saat ini, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "D": "menetapkan bentuk soal pilihan ganda terlebih dahulu tanpa merumuskan capaian pembelajaran, tanpa mengaitkan variabel pengamatan dengan pembuktian empiris sederhana",
+      "E": "menentukan alat peraga yang tersedia di gudang baru kemudian mencari topik materinya, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan"
     },
     "correctAnswer": "B",
     "explanation": "Backward Design menjamin keselarasan konstruktif (constructive alignment) antara tujuan belajar, bukti asesmen autentik, dan pengalaman belajar."
@@ -545,31 +545,31 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "id": "SPGK4401-37",
     "number": 37,
     "module": "Modul 12: Perencanaan, Asesmen Formatif & Refleksi Strategi Mengajar",
-    "prompt": "Seorang guru menggunakan \"Exit Ticket\" berisi dua pertanyaan singkat di 3 menit terakhir pelajaran sebelum siswa pulang. Fungsi strategis paling utama dari instrumen tersebut adalah ...",
+    "prompt": "Semua pernyataan berikut sesuai dengan kajian Strategi Pembelajaran Kontemporer di SD, KECUALI ...",
     "options": {
-      "A": "menggantikan nilai ujian akhir semester pada laporan hasil belajar resmi",
-      "B": "memenuhi syarat administrasi pengisian presensi harian kepala sekolah",
-      "C": "memberikan hukuman tambahan bagi siswa yang belum menyelesaikan tugas rumah",
-      "D": "menguji kecepatan menulis tangan siswa di bawah tekanan waktu pulang sekolah",
-      "E": "mendapatkan data asesmen formatif seketika tentang pemahaman dan miskonsepsi tiap siswa untuk menyesuaikan strategi mengajar pada pertemuan esok hari"
+      "A": "Esensi Flipped Classroom adalah membalik taksonomi Bloom: pemahaman konsep dasar (C1–C2) dipelajari mandiri sebelum kelas agar waktu tatap muka dipakai untuk C3–C6 bersama guru.",
+      "B": "Hierarki desain pembelajaran bergerak dari pandangan umum (pendekatan) -> perencanaan siasat (strategi) -> cara implementasi (metode) -> kiat spesifik (teknik/taktik).",
+      "C": "Gallery Walk menjadi bermakna bila dilengkapi panduan telaah aktif, catatan apresiasi/pertanyaan konstruktif antar-kelompok, dan sesi klarifikasi akhir.",
+      "D": "Verification menguji hipotesis berdasarkan data temuan, sedangkan generalization merumuskan prinsip atau konsep umum yang dapat diterapkan lebih luas.",
+      "E": "Dalam strategi pembelajaran inkuiri guru tetap menghargai temuan kelompok siswa yang ternyata menyanggah hipotesis awal mereka sendiri karena hasil percobaan yang menyanggah dugaan awal berarti alat peraga sekolah rusak."
     },
     "correctAnswer": "E",
-    "explanation": "Exit Ticket merupakan asesmen formatif cepat (assessment for learning) yang langsung memandu perbaikan instruksional guru pada pertemuan berikutnya."
+    "explanation": "Pilihan E keliru karena dalam metode ilmiah, data yang menolak hipotesis awal bukan tanda kegagalan atau kerusakan alat, melainkan bukti empiris berharga untuk merevisi pemahaman konsep. Keempat pernyataan lainnya benar karena interaksi langsung dengan guru dioptimalkan untuk analisis, pemecahan masalah, dan penciptaan karya yang lebih menantang, setiap jenjang memiliki peran masing-masing mulai dari sudut pandang filosofis hingga variasi langkah teknis di kelas, instrumen umpan balik sebaya mengubah aktivitas berjalan keliling kelas menjadi diskusi evaluasi konsep yang mendalam, dan kedua fase penutup discovery learning tersebut memastikan temuan khusus siswa teruji lalu dirumuskan menjadi kesimpulan konsep."
   },
   {
     "id": "SPGK4401-38",
     "number": 38,
     "module": "Modul 12: Perencanaan, Asesmen Formatif & Refleksi Strategi Mengajar",
-    "prompt": "Umpan balik (feedback) guru yang ditulis di buku tugas siswa seperti \"Bagus, 80!\" jauh kurang efektif meningkatkan kualitas belajar dibandingkan umpan balik deskriptif. Contoh umpan balik formatif yang memberdayakan siswa memperbaiki karyanya adalah ...",
+    "prompt": "Manakah di antara pernyataan berikut terkait materi Strategi Pembelajaran Kontemporer di SD yang TIDAK TEPAT?",
     "options": {
-      "A": "\"Tulisanmu kurang rapi dan banyak salah, perbaiki lagi!\"",
-      "B": "\"Nilai kamu cukup baik dibandingkan rata-rata kelas hari ini.\"",
-      "C": "\"Paragraf pembukamu sudah menggambarkan tokoh dengan hidup; tambahkan dua bukti kalimat pendukung pada bagian isi agar kesimpulanmu lebih kuat.\"",
-      "D": "\"Kerjakan ulang seluruh halaman ini tiga kali sebagai latihan kedisiplinan.\"",
-      "E": "Memberikan tanda centang merah besar di seluruh halaman tanpa catatan kata apa pun"
+      "A": "Gamifikasi yang sehat menekankan penguasaan (mastery), umpan balik cepat, dan kolaborasi.",
+      "B": "Dalam inkuiri ilmiah, hipotesis adalah dugaan sementara yang diuji bukti.",
+      "C": "Pendekatan, strategi, metode, dan teknik adalah empat istilah identik yang dapat dipertukarkan.",
+      "D": "Refleksi membantu siswa mengonsolidasikan makna pengalaman belajar dan menumbuhkan kesadaran metakognitif atas kemajuan pemahamannya.",
+      "E": "Monitoring progres secara berkala di kelas memastikan proyek benar-benar dikerjakan oleh siswa dan proses belajar konsepnya terkawal."
     },
     "correctAnswer": "C",
-    "explanation": "Umpan balik efektif bersifat spesifik, tepat waktu, menghargai kekuatan yang sudah dicapai, dan memberi arah langkah perbaikan konkret (feed-forward)."
+    "explanation": "Pilihan C keliru karena keempatnya memiliki tingkat keabstrakan berbeda secara hierarkis, bergerak dari filosofi umum (pendekatan) menuju kiat pelaksanaan spesifik di kelas (teknik). Keempat pernyataan lainnya benar karena elemen permainan dalam belajar diarahkan membangun motivasi intrinsik dan penguasaan materi, bukan mempermalukan peringkat siswa, kebenaran ilmiah tidak memaksakan hipotesis awal harus terbukti, melainkan tunduk pada hasil pengamatan dan eksperimen yang objektif, dengan merefleksikan apa yang sudah dipahami dan yang masih keliru, siswa mengikat konsep baru ke dalam struktur ingatan jangka panjang, dan pemantauan bertahap mencegah proyek sekadar menjadi pajangan hasil pekerjaan orang tua serta menjaga ketepatan konsep selama pengerjaan."
   },
   {
     "id": "SPGK4401-39",
@@ -578,10 +578,10 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "prompt": "Ketika mengevaluasi keberhasilan strategi pembelajaran PjBL yang baru diterapkan, data refleksi manakah yang paling komprehensif untuk mengambil keputusan perbaikan siklus ajar berikutnya?",
     "options": {
       "A": "Kombinasi catatan observasi keterlibatan siswa saat proses, hasil rubrik produk proyek, temuan pemahaman konsep individual, serta suara refleksi siswa",
-      "B": "Hanya foto senyum siswa saat berfoto bersama hasil karya di depan kelas",
-      "C": "Jumlah biaya pembelian kertas karton warna yang dikeluarkan masing-masing kelompok",
-      "D": "Perbandingan kecepatan selesai kelompok satu dengan kelompok lainnya dalam menit",
-      "E": "Komentar singkat satu orang siswa yang mendapat nilai tertinggi di kelas"
+      "B": "Hanya foto senyum siswa saat berfoto bersama hasil karya di depan kelas, tanpa mengaitkan variabel pengamatan dengan pembuktian empiris sederhana",
+      "C": "Jumlah biaya pembelian kertas karton warna yang dikeluarkan masing-masing kelompok, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
+      "D": "Perbandingan kecepatan selesai kelompok satu dengan kelompok lainnya dalam menit, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "E": "Komentar singkat satu orang siswa yang mendapat nilai tertinggi di kelas, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan"
     },
     "correctAnswer": "A",
     "explanation": "Evaluasi strategi pembelajaran kontemporer memadukan triangulasi data proses, hasil belajar konsep/produk, dan pengalaman reflektif peserta didik."
@@ -590,16 +590,16 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "id": "SPGK4401-40",
     "number": 40,
     "module": "Modul 12: Perencanaan, Asesmen Formatif & Refleksi Strategi Mengajar",
-    "prompt": "Untuk memastikan strategi pembelajaran STEAM (Science, Technology, Engineering, Arts, Mathematics) di kelas V tidak berhenti sebagai kerajinan tangan semata saat membuat perahu tenaga karet, guru harus merancang ...",
+    "prompt": "Berikut ini merupakan pernyataan yang benar mengenai konsep Strategi Pembelajaran Kontemporer di SD, KECUALI ...",
     "options": {
-      "A": "penilaian yang hanya memuji kecantikan warna cat perahu tanpa menguji daya apungnya",
-      "B": "larangan bagi siswa menghitung luas maupun mengukur jarak tempuh perahu",
-      "C": "panduan proyek tanpa mencantumkan tujuan sains apa pun agar anak bebas berkreasi",
-      "D": "siklus rekayasa di mana siswa menguji daya dorong dan keseimbangan beban (Sains/Teknik), mengukur jarak-waktu tempuh (Matematika), mendesain bentuk (Seni), dan memperbaiki prototipe",
-      "E": "pembuatan perahu yang seluruh polanya sudah digunting dan direkatkan sebelumnya oleh guru"
+      "A": "Dalam inkuiri ilmiah, hipotesis adalah dugaan sementara yang diuji bukti.",
+      "B": "Gamifikasi yang sehat menekankan penguasaan (mastery), umpan balik cepat, dan kolaborasi.",
+      "C": "Refleksi membantu siswa mengonsolidasikan makna pengalaman belajar dan menumbuhkan kesadaran metakognitif atas kemajuan pemahamannya.",
+      "D": "PjBL tidak boleh melibatkan kerja sama antarsiswa maupun presentasi produk akhir.",
+      "E": "Monitoring progres secara berkala di kelas memastikan proyek benar-benar dikerjakan oleh siswa dan proses belajar konsepnya terkawal."
     },
     "correctAnswer": "D",
-    "explanation": "Inti STEAM adalah integrasi aktif penalaran ilmiah, perancangan rekayasa (engineering design process), estetika desain, dan pengukuran matematis."
+    "explanation": "Pilihan D keliru karena justru salah satu ciri utama Project-Based Learning (PjBL) adalah kolaborasi siswa menghasilkan artefak produk serta presentasi publik di akhir proyek. Keempat pernyataan lainnya benar karena kebenaran ilmiah tidak memaksakan hipotesis awal harus terbukti, melainkan tunduk pada hasil pengamatan dan eksperimen yang objektif, elemen permainan dalam belajar diarahkan membangun motivasi intrinsik dan penguasaan materi, bukan mempermalukan peringkat siswa, dengan merefleksikan apa yang sudah dipahami dan yang masih keliru, siswa mengikat konsep baru ke dalam struktur ingatan jangka panjang, dan pemantauan bertahap mencegah proyek sekadar menjadi pajangan hasil pekerjaan orang tua serta menjaga ketepatan konsep selama pengerjaan."
   },
   {
     "id": "SPGK4401-41",
@@ -608,7 +608,7 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "prompt": "Seorang guru SD kelas III ingin melatih keterampilan berpikir kritis dalam pelajaran PPKn tentang hak dan kewajiban di sekolah melalui PBL. Rumusan masalah pemantik paling tepat adalah ...",
     "options": {
       "A": "\"Sebutkan lima contoh hak anak di rumah dan di sekolah sesuai catatan kemarin!\"",
-      "B": "\"Antrean panjang di kantin saat istirahat sering memicu saling dorong dan siswa kelas kecil tidak kebagian waktu makan; bagaimana aturan dan alur antrean adil yang bisa kita usulkan ke sekolah?\"",
+      "B": "\"Antrean panjang di kantin saat istirahat sering memicu saling dorong dan siswa kelas kecil tidak kebagian waktu makan",
       "C": "\"Tuliskan bunyi Pasal 31 UUD 1945 beserta penjelasannya dengan rapi!\"",
       "D": "\"Siapakah nama petugas piket kebersihan sekolah pada hari Senin sampai Jumat?\"",
       "E": "\"Mengapa siswa wajib memakai seragam putih merah setiap hari Senin dan Selasa?\""
@@ -619,32 +619,32 @@ export const SPGK4401_QUESTIONS: Question[] = [
   {
     "id": "SPGK4401-42",
     "number": 42,
-    "module": "Modul 6: Pembelajaran Kooperatif Kontemporer",
-    "prompt": "Dalam model Gallery Walk (Karya Kunjung) pada pelajaran IPS kelas V tentang keragaman budaya Nusantara, langkah kritis yang wajib dirancang agar kelompok pengunjung tidak sekadar berjalan melihat-lihat tanpa belajar adalah ...",
+    "module": "Modul 3: Strategi Pembelajaran Inkuiri & Discovery",
+    "prompt": "\"Pembelajaran yang paling bermakna terjadi ketika peserta didik diberi kesempatan menyingkap konsep dan struktur materi secara aktif (discovery learning) melalui tiga moda representasi berurutan: enaktif (aksi nyata), ikonik (gambar/visual), dan simbolik (bahasa/rumus).\" Teori kognitif pembelajaran tersebut dikemukakan oleh ...",
     "options": {
-      "A": "membatasi waktu kunjungan hanya 10 detik per stan tanpa berbicara sepatah kata pun",
-      "B": "menggabungkan seluruh hasil karya ke dalam satu map tertutup milik guru",
-      "C": "meniadakan penjelasan dari penjaga stan agar suasana lorong kelas tetap senyap",
-      "D": "meminta seluruh siswa berdiri membelakangi poster saat kelompok lain mendekat",
-      "E": "membekali setiap kelompok lembar catatan umpan balik/pertanyaan kritis (misal dengan sticky notes) yang harus dituliskan pada karya kelompok lain serta ditanggapi pemilik karya"
+      "A": "Jerome S. Bruner",
+      "B": "John B. Watson",
+      "C": "Edward Lee Thorndike",
+      "D": "Burrhus Frederic Skinner",
+      "E": "Clark L. Hull"
     },
-    "correctAnswer": "E",
-    "explanation": "Gallery Walk menjadi bermakna bila dilengkapi panduan telaah aktif, catatan apresiasi/pertanyaan konstruktif antar-kelompok, dan sesi klarifikasi akhir."
+    "correctAnswer": "A",
+    "explanation": "Jerome S. Bruner menggagas model Discovery Learning beserta tiga tahap representasi kognitif (enaktif, ikonik, simbolik) dan kurikulum spiral; keempat tokoh lain merupakan pelopor aliran behavioristik klasik."
   },
   {
     "id": "SPGK4401-43",
     "number": 43,
-    "module": "Modul 3: Strategi Pembelajaran Inkuiri & Discovery",
-    "prompt": "Mengapa dalam strategi pembelajaran inkuiri guru tetap menghargai temuan kelompok siswa yang ternyata menyanggah hipotesis awal mereka sendiri?",
+    "module": "Modul 2: Konstruktivisme & Belajar Bermakna",
+    "prompt": "\"Jarak antara kemampuan pemecahan masalah anak secara mandiri dengan kemampuan potensialnya di bawah bimbingan orang dewasa atau teman sebaya yang lebih cakap disebut Zone of Proximal Development (ZPD), yang dijembatani melalui bantuan bertahap (scaffolding).\" Gagasan sosiokultural tersebut merupakan pernyataan dari ...",
     "options": {
-      "A": "Karena nilai siswa hanya ditentukan oleh keindahan warna grafik laporan pengamatan",
-      "B": "Karena setiap eksperimen di sekolah dasar memang tidak pernah membutuhkan kesimpulan ilmiah",
-      "C": "Karena kejujuran ilmiah, proses pembuktian berbasis data empiris, dan kemampuan merevisi miskonsepsi awal merupakan inti hakikat berpikir ilmiah",
-      "D": "Karena seluruh hipotesis awal siswa SD seharusnya selalu salah agar kelas lebih menarik",
-      "E": "Karena hasil percobaan yang menyanggah dugaan awal berarti alat peraga sekolah rusak"
+      "A": "Lev Semyonovich Vygotsky",
+      "B": "Wolfgang Köhler",
+      "C": "Raymond Cattell",
+      "D": "Charles Spearman",
+      "E": "Alfred Binet"
     },
-    "correctAnswer": "C",
-    "explanation": "Dalam inkuiri ilmiah, hipotesis adalah dugaan sementara yang diuji bukti; ketidaksesuaian bukti merupakan temuan berharga yang memicu rekonstruksi pemahaman."
+    "correctAnswer": "A",
+    "explanation": "Lev Vygotsky merumuskan konstruktivisme sosial dengan konsep kunci Zone of Proximal Development (ZPD), peran bahasa, serta pentingnya scaffolding dari tutor maupun teman sebaya."
   },
   {
     "id": "SPGK4401-44",
@@ -653,10 +653,10 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "prompt": "Ketika mengajarkan konsep perubahan energi di kelas IV, seorang guru memulainya dengan memperagakan kipas angin tenaga baterai, lalu meminta siswa mengamati alat rumah tangga lain dan menyebutkan alur perubahan energinya. Pendekatan komponen CTL \"Modeling\" tampak ketika guru ...",
     "options": {
       "A": "memperagakan langsung cara mengamati, mengajukan pertanyaan ilmiah, dan memetakan perubahan energi pada benda nyata agar ditiru proses berpikirnya oleh siswa",
-      "B": "menghukum siswa yang lupa membawa gunting dan lem kertas dari rumah",
-      "C": "membacakan daftar istilah fisika dari ensiklopedia selama tiga puluh menit penuh",
-      "D": "membagikan ulangan harian mendadak sebelum menjelaskan materi energi sama sekali",
-      "E": "meminta siswa menggambar wajah tokoh penemu listrik tanpa menjelaskan cara kerjanya"
+      "B": "memberikan tugas pengulangan kepada siswa yang lupa membawa gunting dan lem kertas dari rumah",
+      "C": "membacakan daftar istilah fisika dari ensiklopedia selama tiga puluh menit penuh, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "D": "membagikan ulangan harian mendadak sebelum menjelaskan materi energi sama sekali, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan",
+      "E": "meminta siswa menggambar wajah tokoh penemu listrik tanpa menjelaskan cara kerjanya, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar"
     },
     "correctAnswer": "A",
     "explanation": "Modeling dalam CTL tidak hanya memamerkan benda contoh, tetapi memperagakan proses berpikir dan keterampilan nyata agar dapat diikuti peserta didik."
@@ -667,11 +667,11 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 1: Hakikat Strategi Pembelajaran Kontemporer",
     "prompt": "Salah satu prinsip utama Universal Design for Learning (UDL) dalam strategi pembelajaran kontemporer yang ramah bagi seluruh ragam peserta didik sejak tahap perencanaan adalah menyediakan ...",
     "options": {
-      "A": "satu cara penyampaian teks monolog saja dan satu bentuk tes tertulis kaku untuk semua siswa",
-      "B": "kurikulum berbeda total dengan menurunkan standar minimal untuk semua siswa kelas reguler",
+      "A": "satu cara penyampaian teks monolog saja dan satu bentuk tes tertulis kaku untuk sebagian besar siswa, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
+      "B": "kurikulum berbeda total dengan menurunkan standar minimal untuk sebagian besar siswa kelas reguler",
       "C": "penjadwalan jam belajar terpisah malam hari bagi siswa yang lambat mencatat papan tulis",
-      "D": "berbagai cara keterlibatan (engagement), berbagai cara penyajian materi (representation), dan berbagai cara siswa mengekspresikan pemahamannya (action & expression)",
-      "E": "penghapusan seluruh kegiatan diskusi berpasangan dan kerja kelompok proyek di sekolah dasar"
+      "D": "berbagai cara keterlibatan, berbagai cara penyajian materi, dan berbagai cara siswa mengekspresikan pemahamannya",
+      "E": "pembatasan sebagian besar kegiatan diskusi berpasangan dan kerja kelompok proyek di sekolah dasar"
     },
     "correctAnswer": "D",
     "explanation": "UDL merancang fleksibilitas akses belajar sejak awal melalui tiga pilar: multiple means of engagement, representation, dan action/expression."
@@ -682,10 +682,10 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 10: Pembelajaran Berbasis TIK, Flipped & Blended Learning",
     "prompt": "Siswa kelas VI menggunakan aplikasi asisten AI generatif atau mesin pencari saat melakukan riset tugas IPS. Edukasi literasi digital kritis terpenting yang wajib dilatihkan oleh guru dalam strategi kontemporer adalah ...",
     "options": {
-      "A": "mengajarkan cara menyalin langsung seluruh jawaban dari internet tanpa membaca isinya terlebih dahulu",
-      "B": "membiasakan verifikasi silang fakta ke sumber kredibel, mengenali potensi bias/kesalahan informasi, serta menyusun argumen dengan bahasa dan analisis sendiri tanpa plagiarisme",
-      "C": "menganggap seluruh teks yang muncul di halaman pertama internet pasti seratus persen benar",
-      "D": "melarang seluruh siswa menyentuh komputer sekolah sampai lulus perguruan tinggi",
+      "A": "mengajarkan cara menyalin langsung berbagai jawaban dari internet tanpa membaca isinya terlebih dahulu",
+      "B": "membiasakan verifikasi silang fakta ke sumber kredibel, mengenali potensi bias/kesalahan informasi",
+      "C": "menganggap berbagai teks yang muncul di halaman pertama internet pasti sepenuhnya benar",
+      "D": "membatasi sebagian besar siswa menyentuh komputer sekolah sampai lulus perguruan tinggi",
       "E": "menilai tugas siswa semata berdasarkan banyaknya halaman yang dicetak dari situs daring"
     },
     "correctAnswer": "B",
@@ -697,11 +697,11 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 11: Keterampilan Bertanya, Pengelolaan Kelas & Pembelajaran Sosial Emosional",
     "prompt": "Bagaimana cara paling efektif menjaga transisi antaraktivitas kelas (misalnya dari diskusi kelompok kembali ke penjelasan klasikal) agar waktu belajar efektif tidak terbuang sia-sia di kelas SD?",
     "options": {
-      "A": "Menunggu hingga seluruh siswa lelah mengobrol sendiri selama sepuluh menit penuh",
-      "B": "Langsung menghentikan pelajaran dan memulai materi baru tanpa memberitahukan perubahan tugas",
+      "A": "Menunggu hingga berbagai siswa lelah mengobrol sendiri selama sepuluh menit penuh, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan",
+      "B": "Langsung menghentikan pelajaran dan memulai materi baru tanpa memberitahukan perubahan tugas, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
       "C": "Membentak dengan suara sangat keras setiap kali perpindahan kegiatan berlangsung",
-      "D": "Mengurangi seluruh aktivitas diskusi kelompok menjadi kerja diam individu sepanjang tahun",
-      "E": "Menggunakan isyarat transisi yang disepakati bersama (seperti tepuk ritmik atau hitung mundur visual) disertai instruksi langkah berikutnya yang singkat dan jelas sebelum siswa bergerak"
+      "D": "Mengurangi berbagai aktivitas diskusi kelompok menjadi kerja diam individu sepanjang tahun, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "E": "Menggunakan isyarat transisi yang disepakati bersama disertai instruksi langkah berikutnya yang singkat dan jelas sebelum siswa bergerak"
     },
     "correctAnswer": "E",
     "explanation": "Manajemen transisi proaktif dengan sinyal fokus konsisten dan instruksi yang jelas sebelum pergerakan menjaga momentum belajar (smoothness & momentum)."
@@ -712,11 +712,11 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "module": "Modul 9: Strategi Pengembangan HOTS, Literasi, dan Numerasi",
     "prompt": "Untuk melatih kemampuan berpikir komputasional (computational thinking) siswa SD secara unplugged (tanpa komputer) dalam pembelajaran sehari-hari, aktivitas yang paling mencerminkan aspek dekomposisi dan pengenalan pola adalah ...",
     "options": {
-      "A": "menghafal spesifikasi teknis komponen perangkat keras CPU komputer generasi awal",
-      "B": "menggambar ikon aplikasi ponsel di buku gambar menggunakan pensil warna",
-      "C": "memecah tugas besar persiapan pentas seni kelas menjadi sub-tugas kecil (kostum, latihan, panggung) dan menemukan langkah berulang yang efisien untuk jadwal latihan",
-      "D": "mengetik ulang naskah pidato panjang dari papan tulis selama dua jam pelajaran",
-      "E": "bermain gim daring balapan mobil di ponsel pribadi selama jam istirahat sekolah"
+      "A": "menghafal spesifikasi teknis komponen perangkat keras CPU komputer generasi awal, tanpa mengaitkan variabel pengamatan dengan pembuktian empiris sederhana",
+      "B": "menggambar ikon aplikasi ponsel di buku gambar menggunakan pensil warna, guna mempercepat pencatatan rangkuman materi sains dan bilangan sebelum evaluasi akhir bab",
+      "C": "memecah tugas besar persiapan pentas seni kelas menjadi sub-tugas kecil dan menemukan langkah berulang yang efisien untuk jadwal latihan",
+      "D": "mengetik ulang naskah pidato panjang dari papan tulis selama dua jam pelajaran, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "E": "bermain gim daring balapan mobil di ponsel pribadi selama jam istirahat sekolah, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan"
     },
     "correctAnswer": "C",
     "explanation": "Berpikir komputasional (dekomposisi, pengenalan pola, abstraksi, algoritma) dapat dilatihkan secara nyata pada pemecahan masalah terstruktur tanpa perangkat komputer."
@@ -728,10 +728,10 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "prompt": "Seorang guru mendapati hampir seluruh siswanya memiliki miskonsepsi bahwa \"benda berat selalu jatuh lebih cepat daripada benda ringan karena beratnya\". Strategi konseptual perubahan konsep (conceptual change) terbaik menurut perspektif konstruktivis adalah ...",
     "options": {
       "A": "memicu konflik kognitif melalui demonstrasi menjatuhkan bola basket dan bola kasti berukuran mirip dari ketinggian sama sehingga siswa melihat keduanya mendarat bersamaan sebelum mendiskusikan hambatan udara",
-      "B": "membiarkan miskonsepsi itu karena siswa SD belum perlu mengetahui gerak jatuh benda",
-      "C": "mengulangi definisi gaya tarik bumi dengan suara lebih keras di depan kelas",
-      "D": "langsung mencoret jawaban siswa dan menyuruhnya menghafal rumus percepatan gravitasi",
-      "E": "memberikan soal hitungan pembagian berat benda tanpa percobaan nyata"
+      "B": "membiarkan miskonsepsi itu karena siswa SD belum perlu mengetahui gerak jatuh benda, sesuai urutan pengerjaan soal rutin di buku teks tanpa menguji penalaran variasi masalah baru",
+      "C": "mengulangi definisi gaya tarik bumi dengan suara lebih keras di depan kelas, dengan menekankan ketepatan menyalin definisi ilmiah daripada merumuskan dugaan hasil percobaan",
+      "D": "langsung mencoret jawaban siswa dan menyuruhnya menghafal rumus percepatan gravitasi, guna mempercepat pencatatan rangkuman materi sains dan bilangan sebelum evaluasi akhir bab",
+      "E": "memberikan soal hitungan pembagian berat benda tanpa percobaan nyata, tanpa membandingkan keterkaitan antarvariabel melalui pengamatan fenomena nyata di sekitar siswa"
     },
     "correctAnswer": "A",
     "explanation": "Perubahan konseptual efektif dimulai dari memunculkan konflik kognitif melalui bukti empiris nyata yang membuat siswa mempertanyakan dan merekonstruksi konsep lamanya."
@@ -743,10 +743,10 @@ export const SPGK4401_QUESTIONS: Question[] = [
     "prompt": "Dalam memilih strategi pembelajaran yang tepat untuk satu pertemuan di kelas IV, pertimbangan profesional terpenting yang harus dipadukan oleh guru sebelum masuk kelas adalah ...",
     "options": {
       "A": "hanya mengikuti tren media sosial terbaru meskipun tidak relevan dengan tujuan materi",
-      "B": "memilih metode yang paling sedikit membutuhkan persiapan guru setiap hari",
-      "C": "menyeragamkan satu metode ceramah di semua mata pelajaran sepanjang tahun ajaran",
+      "B": "memilih metode yang paling sedikit membutuhkan persiapan guru setiap hari, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "C": "menyeragamkan satu metode ceramah di sebagian besar mata pelajaran sepanjang tahun ajaran, tanpa mengaitkan variabel pengamatan dengan pembuktian empiris sederhana",
       "D": "kesesuaian antara tujuan/karakteristik materi ajar, tingkat perkembangan serta kesiapan siswa, ketersediaan sumber belajar, dan alokasi waktu nyata",
-      "E": "mengutamakan metode yang durasinya paling singkat agar kelas cepat selesai"
+      "E": "mengutamakan metode yang durasinya paling singkat agar kelas cepat selesai, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar"
     },
     "correctAnswer": "D",
     "explanation": "Tidak ada satu strategi terbaik untuk segala kondisi; guru profesional memilih dan memadukan strategi berdasarkan keselarasan tujuan, karakteristik materi, profil siswa, serta konteks sumber daya."

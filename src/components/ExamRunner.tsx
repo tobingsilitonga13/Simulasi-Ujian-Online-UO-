@@ -83,7 +83,7 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({
   };
 
   return (
-    <div className="min-h-screen flex flex-col text-slate-900 transition-colors" style={{ backgroundColor: 'var(--theme-page-bg)' }}>
+    <div className="min-h-screen flex flex-col text-slate-900 bg-academic-canvas transition-colors">
       {/* Compact Sticky Exam Header */}
       <header
         className="sticky top-0 z-30 text-white border-b-4 shadow-sm transition-colors"
@@ -129,17 +129,24 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({
 
             <button
               type="button"
+              data-testid="finish-exam-header-btn"
               onClick={handleFinish}
-              className="px-4 py-2 rounded-lg text-xs sm:text-sm font-extrabold flex items-center gap-1.5 transition-all hover:brightness-105 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-              style={{
-                backgroundColor: 'var(--theme-accent)',
-                color: 'var(--theme-accent-text)',
-              }}
+              className="px-4 py-2 rounded-lg text-xs sm:text-sm font-extrabold flex items-center gap-1.5 bg-[#DC2626] hover:bg-[#B91C1C] text-white border border-red-400/50 shadow-xs transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
-              <Flag className="w-3.5 h-3.5" aria-hidden="true" />
+              <Flag className="w-3.5 h-3.5 text-white fill-white/90 shrink-0" aria-hidden="true" />
               <span>Selesai Ujian</span>
             </button>
           </div>
+        </div>
+        {/* Lightweight compositor-only exam progress indicator */}
+        <div className="h-1 w-full bg-black/20 overflow-hidden" aria-hidden="true">
+          <div
+            className="h-full w-full origin-left transition-transform duration-300 ease-out"
+            style={{
+              backgroundColor: 'var(--theme-accent)',
+              transform: `scaleX(${Math.max(0.02, answeredCount / questions.length)})`,
+            }}
+          />
         </div>
       </header>
 
@@ -148,7 +155,7 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({
         {/* Left: Question Stage */}
         <section
           aria-label={`Soal Nomor ${currentQuestion.number}`}
-          className="bg-white rounded-xl border border-slate-200 p-5 sm:p-8 shadow-sm"
+          className="bg-white rounded-xl border border-slate-200/90 p-5 sm:p-8 surface-elevated"
         >
           {/* Question Meta Header */}
           <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-100">
@@ -185,7 +192,7 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({
 
           {/* Question Prompt */}
           <div className="py-6">
-            <h2 className="text-lg sm:text-xl font-semibold text-slate-900 leading-relaxed">
+            <h2 className="text-lg sm:text-xl font-semibold text-slate-900 leading-relaxed whitespace-pre-line prose-justify">
               {currentQuestion.prompt}
             </h2>
           </div>
@@ -253,13 +260,13 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({
                     isAnswered ? 'cursor-default' : 'cursor-pointer'
                   } focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#003B8E]`}
                 >
-                  <div className="flex items-start gap-3.5 min-w-0">
+                  <div className="flex items-start gap-3.5 min-w-0 flex-1">
                     <span
                       className={`font-mono-tabular w-8 h-8 rounded-lg border text-sm font-bold flex items-center justify-center shrink-0 transition-colors ${badgeClass}`}
                     >
                       {optionKey}
                     </span>
-                    <span className="text-sm sm:text-base leading-relaxed pt-0.5">
+                    <span className="text-sm sm:text-base leading-relaxed pt-0.5 flex-1 prose-justify">
                       {optionText}
                     </span>
                   </div>
@@ -283,7 +290,7 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({
                   ? 'Tepat! Jawaban Anda benar.'
                   : `Kurang tepat. Kunci jawaban yang benar adalah ${currentQuestion.correctAnswer}.`}
               </p>
-              <p className="text-slate-700">{currentQuestion.explanation}</p>
+              <p className="text-slate-700 prose-justify">{currentQuestion.explanation}</p>
             </div>
           )}
 
@@ -317,14 +324,11 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({
               ) : (
                 <button
                   type="button"
+                  data-testid="finish-exam-next-btn"
                   onClick={handleFinish}
-                  className="px-6 py-3 rounded-lg font-extrabold text-sm inline-flex items-center gap-2 transition-all hover:brightness-105 cursor-pointer"
-                  style={{
-                    backgroundColor: 'var(--theme-accent)',
-                    color: 'var(--theme-accent-text)',
-                  }}
+                  className="px-6 py-3 rounded-lg font-extrabold text-sm inline-flex items-center gap-2 bg-[#DC2626] hover:bg-[#B91C1C] text-white border border-red-700/80 shadow-xs transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600"
                 >
-                  <Flag className="w-4 h-4" aria-hidden="true" />
+                  <Flag className="w-4 h-4 text-white fill-white/90 shrink-0" aria-hidden="true" />
                   <span>Selesai Ujian</span>
                 </button>
               )}
@@ -333,7 +337,7 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({
         </section>
 
         {/* Right: Question Navigator Grid & Progress */}
-        <aside className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm lg:sticky lg:top-24 space-y-5">
+        <aside className="bg-white rounded-xl border border-slate-200/90 p-5 surface-elevated lg:sticky lg:top-24 space-y-5">
           <div>
             <h3 className="text-sm font-bold" style={{ color: 'var(--theme-primary)' }}>
               Daftar Nomor Soal (1–50)
@@ -403,11 +407,11 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({
 
           <button
             type="button"
+            data-testid="finish-exam-panel-btn"
             onClick={handleFinish}
-            className="w-full py-3 px-4 rounded-lg text-white font-bold text-sm flex items-center justify-center gap-2 transition-all hover:brightness-110 cursor-pointer"
-            style={{ backgroundColor: 'var(--theme-primary)' }}
+            className="w-full py-3 px-4 rounded-lg bg-[#DC2626] hover:bg-[#B91C1C] text-white border border-red-700/80 shadow-xs font-extrabold text-sm flex items-center justify-center gap-2 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600"
           >
-            <Flag className="w-4 h-4" aria-hidden="true" />
+            <Flag className="w-4 h-4 text-white fill-white/90 shrink-0" aria-hidden="true" />
             <span>Selesai Ujian</span>
           </button>
         </aside>

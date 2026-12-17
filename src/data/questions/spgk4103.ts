@@ -5,76 +5,76 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "id": "SPGK4103-01",
     "number": 1,
     "module": "Modul 1: Titik, Garis, Bidang, dan Sudut",
-    "prompt": "Seorang siswa kelas IV menganggap sudut pada gambar dengan kaki sudut lebih panjang memiliki besar sudut yang lebih besar daripada sudut dengan kaki pendek, meskipun ukuran bukaannya sama-sama 60°. Miskonsepsi utama siswa tersebut dan cara mengatasinya secara konkret adalah ...",
+    "prompt": "Cermati pasangan konsep pada Kolom I dan penjelasan/fungsinya pada Kolom II berikut:\n\nKolom I:\n(1) Membuka bungkus kertas tabung tegak\n(2) Mengukur panjang\n(3) Segi-n beraturan\n\nKolom II:\n(a) menghitung jarak/banyaknya satuan dari titik awal ke titik akhir (17,5 − 3 = 14,5 cm), bukan sekadar membaca angka ujungnya\n(b) memiliki tepat n simetri lipat dan n simetri putar (segitiga sama sisi = 3, persegi = 4)\n(c) menunjukkan secara konkret bahwa selimut tabung merupakan persegi panjang berukuran (2πr) × t\n\nPasangan konsep dan penjelasan yang paling tepat adalah ...",
     "options": {
-      "A": "siswa lupa menghafal rumus keliling segitiga siku-siku; diatasi dengan menghafal tabel perkalian",
-      "B": "siswa mengira ukuran sudut bergantung pada panjang sisi kaki sudut; diatasi dengan menghimpitkan kedua sudut memakai kertas transparan atau busur derajat agar tampak bukaannya sama",
-      "C": "siswa keliru membedakan sudut tumpul dan sudut lurus; diatasi dengan menggambar garis sejajar",
-      "D": "siswa belum mengenal satuan sentimeter pada penggaris lurus; diatasi dengan mengukur panjang meja",
-      "E": "siswa menganggap sudut 60° termasuk sudut refleks; diatasi dengan menyalin definisi kamus matematika"
+      "A": "(1)–(a), (2)–(b), dan (3)–(c)",
+      "B": "(1)–(c), (2)–(a), dan (3)–(b)",
+      "C": "(1)–(a), (2)–(c), dan (3)–(b)",
+      "D": "(1)–(b), (2)–(a), dan (3)–(c)",
+      "E": "(1)–(b), (2)–(c), dan (3)–(a)"
     },
     "correctAnswer": "B",
-    "explanation": "Besar sudut ditentukan oleh besar putaran/bukaan antara dua sinar garis yang bersekutu titik pangkalnya, bukan oleh panjang gambar kaki sudutnya."
+    "explanation": "Pasangan yang tepat: (1) Membuka bungkus kertas tabung tegak dengan (c) menunjukkan secara konkret bahwa selimut tabung merupakan persegi panjang berukuran (2πr) × t; (2) Mengukur panjang dengan (a) menghitung jarak/banyaknya satuan dari titik awal ke titik akhir (17,5 − 3 = 14,5 cm), bukan sekadar membaca angka ujungnya; dan (3) Segi-n beraturan dengan (b) memiliki tepat n simetri lipat dan n simetri putar (segitiga sama sisi = 3, persegi = 4)."
   },
   {
     "id": "SPGK4103-02",
     "number": 2,
     "module": "Modul 1: Titik, Garis, Bidang, dan Sudut",
-    "prompt": "Dua garis lurus pada sebuah bidang datar tidak pernah berpotongan meskipun diperpanjang sampai tak terhingga, tetapi jika salah satunya digeser sedikit miring pasti akan berpotongan. Apabila garis ketiga memotong kedua garis awal secara sejajar, hubungan pasangan sudut dalam berseberangan yang terbentuk adalah ...",
+    "prompt": "Cermati pasangan konsep pada Kolom I dan penjelasan/fungsinya pada Kolom II berikut:\n\nKolom I:\n(1) Segi-n beraturan\n(2) Membuka bungkus kertas tabung tegak\n(3) Mengukur panjang\n\nKolom II:\n(a) menghitung jarak/banyaknya satuan dari titik awal ke titik akhir (17,5 − 3 = 14,5 cm), bukan sekadar membaca angka ujungnya\n(b) memiliki tepat n simetri lipat dan n simetri putar (segitiga sama sisi = 3, persegi = 4)\n(c) menunjukkan secara konkret bahwa selimut tabung merupakan persegi panjang berukuran (2πr) × t\n\nPasangan konsep dan penjelasan yang paling tepat adalah ...",
     "options": {
-      "A": "selalu berjumlah tepat 90° membentuk sudut siku-siku",
-      "B": "memiliki perbandingan tetap satu banding dua pada semua kemiringan garis transversal",
-      "C": "selalu membentuk sudut tumpul lebih dari 180°",
-      "D": "berjumlah 360° jika keduanya dijumlahkan bersama sudut pelurusnya",
-      "E": "memiliki besar sudut yang sama persis"
+      "A": "(1)–(a), (2)–(b), dan (3)–(c)",
+      "B": "(1)–(a), (2)–(c), dan (3)–(b)",
+      "C": "(1)–(b), (2)–(a), dan (3)–(c)",
+      "D": "(1)–(c), (2)–(a), dan (3)–(b)",
+      "E": "(1)–(b), (2)–(c), dan (3)–(a)"
     },
     "correctAnswer": "E",
-    "explanation": "Apabila dua garis sejajar dipotong oleh sebuah garis transversal, pasangan sudut dalam berseberangan, luar berseberangan, dan sudut sehadap selalu sama besar."
+    "explanation": "Pasangan yang tepat: (1) Segi-n beraturan dengan (b) memiliki tepat n simetri lipat dan n simetri putar (segitiga sama sisi = 3, persegi = 4); (2) Membuka bungkus kertas tabung tegak dengan (c) menunjukkan secara konkret bahwa selimut tabung merupakan persegi panjang berukuran (2πr) × t; dan (3) Mengukur panjang dengan (a) menghitung jarak/banyaknya satuan dari titik awal ke titik akhir (17,5 − 3 = 14,5 cm), bukan sekadar membaca angka ujungnya."
   },
   {
     "id": "SPGK4103-03",
     "number": 3,
-    "module": "Modul 1: Titik, Garis, Bidang, dan Sudut",
-    "prompt": "Pada pukul 03.30 tepat, guru menantang siswa kelas V menentukan jenis sudut terkecil yang dibentuk oleh jarum pendek (jam) dan jarum panjang (menit) pada jam dinding analog. Analisis perhitungan yang benar adalah ...",
+    "module": "Modul 9: Pemecahan Masalah & Pembelajaran Geometri di SD",
+    "prompt": "\"Pemahaman geometri siswa berkembang melalui lima tingkat berpikir berurutan—visualisasi, analisis sifat bangun, deduksi informal (hubungan hierarkis), deduksi formal, dan rigor—yang lebih bergantung pada pengalaman belajar daripada usia semata.\" Teori belajar geometri tersebut dikemukakan oleh ...",
     "options": {
-      "A": "tepat 90° (sudut siku-siku) karena jarum jam menunjuk angka 3 dan jarum menit di angka 6",
-      "B": "105° (sudut tumpul) karena jarak antarangka pada jam adalah 35 derajat",
-      "C": "75° (sudut lancip) karena pada pukul 03.30 jarum jam telah bergeser setengah jalan menuju angka 4 (105° dari angka 12), sedangkan jarum menit di angka 6 (180°)",
-      "D": "60° (sudut lancip) karena jarum jam tetap diam di angka 3 hingga menit ke-59",
-      "E": "180° (sudut lurus) karena kedua jarum berlawanan arah tepat segaris"
+      "A": "Pierre dan Dina van Hiele",
+      "B": "Ivan Pavlov dan Edward Thorndike",
+      "C": "Sigmund Freud dan Carl Jung",
+      "D": "Gregor Mendel dan Charles Darwin",
+      "E": "Antoine Lavoisier dan John Dalton"
     },
-    "correctAnswer": "C",
-    "explanation": "Tiap 1 jam jarum jam bergerak 30°, sehingga pada pukul 03.30 jarum jam berada pada 3,5 × 30° = 105° dan jarum menit di angka 6 = 180°; selisihnya 180° − 105° = 75° (lancip)."
+    "correctAnswer": "A",
+    "explanation": "Pasangan pendidik matematika asal Belanda Pierre dan Dina van Hiele merumuskan teori lima tahap berpikir geometri yang menjadi rujukan utama penyusunan pembelajaran bangun datar dan ruang di sekolah dasar."
   },
   {
     "id": "SPGK4103-04",
     "number": 4,
     "module": "Modul 1: Titik, Garis, Bidang, dan Sudut",
-    "prompt": "Ketika siswa SD diminta membedakan ruas garis, sinar garis, dan garis lurus, penjelasan konseptual paling akurat menggunakan benda di sekitar kelas adalah ...",
+    "prompt": "Cermati pasangan konsep pada Kolom I dan penjelasan/fungsinya pada Kolom II berikut:\n\nKolom I:\n(1) Mengukur panjang\n(2) Segi-n beraturan\n(3) Membuka bungkus kertas tabung tegak\n\nKolom II:\n(a) menunjukkan secara konkret bahwa selimut tabung merupakan persegi panjang berukuran (2πr) × t\n(b) menghitung jarak/banyaknya satuan dari titik awal ke titik akhir (17,5 − 3 = 14,5 cm), bukan sekadar membaca angka ujungnya\n(c) memiliki tepat n simetri lipat dan n simetri putar (segitiga sama sisi = 3, persegi = 4)\n\nPasangan konsep dan penjelasan yang paling tepat adalah ...",
     "options": {
-      "A": "ruas garis memiliki dua titik ujung pasti (seperti panjang tepi meja), sinar garis memiliki satu titik pangkal dan memanjang satu arah (seperti sorot senter), sedangkan garis lurus memanjang tak terbatas ke dua arah",
-      "B": "tepi penggaris kayu mewakili garis lurus yang tak terbatas kedua arahnya",
-      "C": "ketiganya memiliki panjang yang sama dan selalu dapat diukur tuntas menggunakan penggaris 30 cm",
-      "D": "sinar garis selalu melengkung mengikuti bentuk permukaan bumi yang bulat",
-      "E": "titik ujung pada ruas garis boleh digambar tanpa batas panjang"
+      "A": "(1)–(b), (2)–(c), dan (3)–(a)",
+      "B": "(1)–(a), (2)–(b), dan (3)–(c)",
+      "C": "(1)–(a), (2)–(c), dan (3)–(b)",
+      "D": "(1)–(b), (2)–(a), dan (3)–(c)",
+      "E": "(1)–(c), (2)–(a), dan (3)–(b)"
     },
     "correctAnswer": "A",
-    "explanation": "Ruas garis terbatas dua titik ujung, sinar garis berpangkal di satu titik dan tak terbatas di satu arah, dan garis memanjang tak terbatas ke dua arah."
+    "explanation": "Pasangan yang tepat: (1) Mengukur panjang dengan (b) menghitung jarak/banyaknya satuan dari titik awal ke titik akhir (17,5 − 3 = 14,5 cm), bukan sekadar membaca angka ujungnya; (2) Segi-n beraturan dengan (c) memiliki tepat n simetri lipat dan n simetri putar (segitiga sama sisi = 3, persegi = 4); dan (3) Membuka bungkus kertas tabung tegak dengan (a) menunjukkan secara konkret bahwa selimut tabung merupakan persegi panjang berukuran (2πr) × t."
   },
   {
     "id": "SPGK4103-05",
     "number": 5,
-    "module": "Modul 1: Titik, Garis, Bidang, dan Sudut",
-    "prompt": "Diketahui dua sudut saling berpelurus dengan perbandingan 2 : 7. Jika sudut yang lebih kecil dibagi dua sama besar menjadi dua sudut baru, maka besar salah satu sudut hasil pembagian tersebut adalah ...",
+    "module": "Modul 7: Bangun Ruang Sisi Datar (Kubus, Balok, Prisma, Limas)",
+    "prompt": "\"Pemahaman siswa tentang bangun datar dan bangun ruang tidak berkembang seketika dari usia semata, melainkan menempuh lima tingkat berpikir geometris berurutan—visualisasi, analisis sifat, deduksi informal, deduksi formal, dan rigor\" merupakan teori dari ...",
     "options": {
-      "A": "45° karena sudut besarnya 140°",
-      "B": "35° karena sudut kecilnya 70°",
-      "C": "10° karena dua sudut berpelurus berjumlah 90°",
-      "D": "20° karena sudut kecilnya 40°",
-      "E": "70° karena sudut berpelurus selalu sama besar"
+      "A": "Pierre dan Dina van Hiele",
+      "B": "Ivan Pavlov dan John B. Watson dalam refleks stimulus",
+      "C": "Sigmund Freud dan Carl Jung dalam psikodinamika",
+      "D": "Claude Shannon dan Warren Weaver dalam sinyal digital",
+      "E": "Max Weber dan Emile Durkheim dalam sosiologi struktur"
     },
-    "correctAnswer": "D",
-    "explanation": "Jumlah sudut berpelurus = 180°. Sudut kecil = (2/9) × 180° = 40°. Dibagi dua sama besar menghasilkan sudut 40° ÷ 2 = 20°."
+    "correctAnswer": "A",
+    "explanation": "Pierre van Hiele dan Dina van Hiele-Geldof merumuskan teori tingkat berpikir geometri bahwa anak SD berada pada tahap visualisasi hingga analisis sifat bangun sehingga eksplorasi jaring-jaring benda nyata mutlak mendahului pembuktian deduktif."
   },
   {
     "id": "SPGK4103-06",
@@ -84,9 +84,9 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "options": {
       "A": "ketiga lidi hanya dapat membentuk segitiga tumpul jika ujungnya dibengkokkan",
       "B": "melanggar pertidaksamaan segitiga karena jumlah panjang dua sisi terpendek (4 + 5 = 9 cm) lebih kecil dari sisi terpanjang (10 cm)",
-      "C": "karena semua sisi segitiga wajib memiliki panjang genap agar sudutnya berjumlah 180°",
-      "D": "karena selisih dua sisi harus selalu sama dengan nol agar terbentuk bidang datar",
-      "E": "karena panjang minimum satu sisi segitiga di sekolah dasar harus lebih dari 12 cm"
+      "C": "karena sebagian besar sisi segitiga wajib memiliki panjang genap agar sudutnya berjumlah 180°, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
+      "D": "karena selisih dua sisi harus umumnya sama dengan nol agar terbentuk bidang datar, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "E": "karena panjang minimum satu sisi segitiga di sekolah dasar harus lebih dari 12 cm, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan"
     },
     "correctAnswer": "B",
     "explanation": "Syarat pertidaksamaan segitiga menyatakan jumlah panjang dua sisi mana pun harus selalu lebih besar dari panjang sisi ketiga."
@@ -97,11 +97,11 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "module": "Modul 2: Segitiga dan Teorema Dasar",
     "prompt": "Menurut tingkat berpikir geometri Van Hiele, seorang siswa SD kelas IV menyatakan bahwa segitiga yang posisinya diputar terbalik (puncak menghadap ke bawah) bukanlah sebuah segitiga karena \"segitiga harus runcing ke atas seperti atap rumah\". Siswa ini berada pada level ...",
     "options": {
-      "A": "Level 1 (Analisis) karena telah menganalisis sifat jumlah sisi dan sudut terlepas dari orientasi",
-      "B": "Level 2 (Deduksi Informal) karena mampu mengaitkan sifat antarsudut bangun datar",
-      "C": "Level 3 (Deduksi Formal) karena menyusun pembuktian aksiomatik segitiga kongruen",
-      "D": "Level 4 (Rigor) karena membandingkan geometri Euclides dengan geometri non-Euclides",
-      "E": "Level 0 (Visualisasi/Pengenalan) karena mengenali bangun hanya berdasarkan bentuk keseluruhan dan orientasi prototipe visual"
+      "A": "Level 1 (Analisis) karena telah menganalisis sifat jumlah sisi dan sudut terlepas dari orientasi, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
+      "B": "Level 2 (Deduksi Informal) karena mampu mengaitkan sifat antarsudut bangun datar, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan",
+      "C": "Level 3 (Deduksi Formal) karena menyusun pembuktian aksiomatik segitiga kongruen, tanpa mengaitkan variabel pengamatan dengan pembuktian empiris sederhana",
+      "D": "Level 4 (Rigor) karena membandingkan geometri Euclides dengan geometri non-Euclides, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "E": "Level 0 karena mengenali bangun hanya berdasarkan bentuk keseluruhan dan orientasi prototipe visual"
     },
     "correctAnswer": "E",
     "explanation": "Pada Level 0 Van Hiele (Visualisasi), anak menilai bangun geometri berdasarkan penampakan utuh dan posisi gambar standar, belum sifat geometrisnya."
@@ -112,11 +112,11 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "module": "Modul 2: Segitiga dan Teorema Dasar",
     "prompt": "Guru ingin membimbing siswa kelas V menemukan sendiri bahwa jumlah besar ketiga sudut dalam sembarang segitiga adalah 180° melalui kegiatan penemuan terbimbing. Aktivitas manipulatif paling tepat adalah ...",
     "options": {
-      "A": "meminta siswa menyalin kalimat \"Jumlah sudut segitiga 180°\" dari papan tulis",
-      "B": "menunjukkan satu gambar segitiga sama sisi di layar tanpa aktivitas pengukuran atau peragaan siswa",
+      "A": "meminta siswa menyalin kalimat \"Jumlah sudut segitiga 180°\" dari papan tulis, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan",
+      "B": "menunjukkan satu gambar segitiga sama sisi di layar tanpa aktivitas pengukuran atau peragaan siswa, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
       "C": "meminta siswa menggambar berbagai jenis segitiga di kertas, menggunting ketiga pojok sudutnya, lalu menempelkannya berimpitan pada satu garis lurus untuk melihat sudut lurus 180°",
-      "D": "memberikan 30 soal hitungan aljabar sudut sebelum siswa mengenal bentuk segitiga",
-      "E": "meminta siswa mengukur keliling luar segitiga dengan benang kasur"
+      "D": "memberikan 30 soal hitungan aljabar sudut sebelum siswa mengenal bentuk segitiga, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "E": "meminta siswa mengukur keliling luar segitiga dengan benang kasur, guna mempercepat pencatatan rangkuman materi sains dan bilangan sebelum evaluasi akhir bab"
     },
     "correctAnswer": "C",
     "explanation": "Menyobek dan merapatkan ketiga titik sudut segitiga pada sebuah garis lurus memberikan bukti konkret visual bahwa ketiganya membentuk sudut lurus (180°)."
@@ -128,7 +128,7 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "prompt": "Pada sebuah taman berbentuk segitiga siku-siku, dua sisi penyikunya berukuran 6 m dan 8 m. Jika di sepanjang seluruh tepi taman (keliling) akan ditanami bunga dengan jarak antarbibit tepat 2 m, banyak bibit bunga yang diperlukan adalah ...",
     "options": {
       "A": "12 bibit karena sisi miringnya berukuran 10 m sehingga keliling taman 24 m",
-      "B": "7 bibit karena keliling taman hanya dihitung dari kedua sisi penyiku 14 m",
+      "B": "7 bibit karena keliling taman hanya dihitung dari kedua sisi penyiku 14 m, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
       "C": "24 bibit karena luas taman adalah 24 m² dibagi jarak 1 m",
       "D": "10 bibit karena sisi miringnya berukuran 6 m sehingga keliling 20 m",
       "E": "14 bibit karena sisi miring segitiga siku-siku adalah 14 m"
@@ -144,9 +144,9 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "options": {
       "A": "segitiga siku-siku karena salah satu sudutnya tepat 90°",
       "B": "segitiga sama sisi karena ketiga sudutnya berukuran 60°",
-      "C": "segitiga tumpul sama kaki karena ada dua sudut yang berukuran lebih dari 90°",
+      "C": "segitiga tumpul sama kaki karena ada dua sudut yang berukuran lebih dari 90°, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
       "D": "segitiga lancip sembarang karena ketiga sudutnya kurang dari 90° dan besarnya berbeda-beda (58°, 57°, 65°)",
-      "E": "segitiga sama kaki karena terdapat dua sudut yang tepat sama besar"
+      "E": "segitiga sama kaki karena terdapat dua sudut yang tepat sama besar, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa"
     },
     "correctAnswer": "D",
     "explanation": "(2x + 10) + (3x − 15) + 65 = 180 → 5x + 60 = 180 → x = 24. Maka ∠A = 58°, ∠B = 57°, ∠C = 65°; semua lancip (< 90°) dan tidak sama sehingga lancip sembarang."
@@ -155,16 +155,16 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "id": "SPGK4103-11",
     "number": 11,
     "module": "Modul 3: Segiempat dan Hubungan Hierarkis Bangun Datar",
-    "prompt": "Seorang siswa menyatakan bahwa \"Persegi bukan termasuk persegi panjang karena panjang semua sisi persegi sama panjang\". Kekeliruan siswa tersebut terjadi karena ia belum memahami definisi inklusif bangun segiempat, yaitu ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Geometri dan Pengukuran Dasar di SD:\n(1) Membuka bungkus kertas tabung tegak menunjukkan secara konkret bahwa selimut tabung merupakan persegi panjang berukuran (2πr) × t.\n(2) Mengukur panjang adalah menghitung jarak/banyaknya satuan dari titik awal ke titik akhir (17,5 − 3 = 14,5 cm), bukan sekadar membaca angka ujungnya.\n(3) Menumpuk kubus satuan (layer demi layer) membangun makna konseptual bahwa volume adalah ukuran isi tiga dimensi sebelum menyimbolkannya menjadi rumus.\n(4) Ketika siswa SD diminta membedakan ruas garis, sinar garis, dan garis lurus, penjelasan konseptual paling akurat menggunakan benda di sekitar kelas adalah sinar garis umumnya melengkung mengikuti bentuk permukaan bumi yang bulat.\n\nPernyataan yang BENAR dan sesuai konsep materi ditunjukkan oleh nomor ...",
     "options": {
-      "A": "persegi panjang memiliki tiga sudut siku-siku dan satu sudut lancip",
-      "B": "persegi adalah kasus khusus persegi panjang yang keempat sisinya kebetulan sama panjang karena tetap memiliki empat sudut siku-siku dan sisi berhadapan sejajar sama panjang",
-      "C": "semua trapesium sembarang pasti termasuk persegi jika memiliki garis tinggi",
-      "D": "layang-layang dan persegi panjang memiliki panjang seluruh sisi yang sama persis",
-      "E": "persegi tidak memiliki dua pasang sisi sejajar seperti halnya jajargenjang"
+      "A": "(1) dan (2)",
+      "B": "(1), (2), dan (3)",
+      "C": "(1) dan (3)",
+      "D": "(2) dan (4)",
+      "E": "(2), (3), dan (4)"
     },
     "correctAnswer": "B",
-    "explanation": "Dalam klasifikasi hierarkis segiempat, setiap persegi memenuhi seluruh syarat persegi panjang, belah ketupat, dan jajargenjang."
+    "explanation": "Pernyataan yang benar yaitu (1) lebar selimut tabung sama dengan tinggi tabung t, sedangkan panjangnya melilit tepat sepanjang keliling alas lingkaran 2πr sehingga luasnya = 2πr × t; (2) prinsip iterasi satuan panjang menekankan interval jarak antar titik pangkal dan ujung, sehingga awal pengukuran tidak harus dimulai dari angka nol; (3) pengalaman menghitung kubus dalam satu lapis lalu mengalikan dengan jumlah tumpukan menanamkan pemahaman asal rumus p × l × t. Sebaliknya, yang keliru adalah (4) dalam geometri Euklides datar, sinar garis bersifat lurus tak melengkung—pangkalnya tetap di satu titik dan memanjang lurus tak terbatas ke satu arah saja."
   },
   {
     "id": "SPGK4103-12",
@@ -172,11 +172,11 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "module": "Modul 3: Segiempat dan Hubungan Hierarkis Bangun Datar",
     "prompt": "Sebuah kebun berbentuk belah ketupat memiliki keliling 68 m dan salah satu diagonalnya sepanjang 16 m. Berapakah luas kebun tersebut?",
     "options": {
-      "A": "136 m² karena panjang diagonal keduanya sama-sama 16 m",
-      "B": "120 m² karena hasil kali kedua diagonal langsung dibagi empat",
-      "C": "272 m² karena sisi dikalikan langsung dengan salah satu diagonalnya",
-      "D": "544 m² karena keliling dikalikan setengah dari diagonal pertama",
-      "E": "240 m² karena sisi belah ketupat 17 m sehingga setengah diagonal lainnya 15 m (diagonal kedua 30 m)"
+      "A": "136 m² karena panjang diagonal keduanya sama-sama 16 m, tanpa mengaitkan variabel pengamatan dengan pembuktian empiris sederhana",
+      "B": "120 m² karena hasil kali kedua diagonal langsung dibagi empat, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan",
+      "C": "272 m² karena sisi dikalikan langsung dengan salah satu diagonalnya, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
+      "D": "544 m² karena keliling dikalikan setengah dari diagonal pertama, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "E": "240 m² karena sisi belah ketupat 17 m sehingga setengah diagonal lainnya 15 m"
     },
     "correctAnswer": "E",
     "explanation": "Sisi = 68 ÷ 4 = 17 m. Setengah d1 = 8 m, maka setengah d2 = √(17² − 8²) = √225 = 15 m, sehingga d2 = 30 m. Luas = ½ × 16 × 30 = 240 m²."
@@ -200,16 +200,16 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "id": "SPGK4103-14",
     "number": 14,
     "module": "Modul 3: Segiempat dan Hubungan Hierarkis Bangun Datar",
-    "prompt": "Untuk membantu siswa kelas V memahami rumus luas jajargenjang (alas × tinggi) tanpa sekadar menghafal, langkah peragaan manipulatif terbaik menggunakan karton adalah ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Geometri dan Pengukuran Dasar di SD:\n(1) Jika diketahui sebuah segiempat memiliki sepasang sisi sejajar, kedua diagonalnya berpotongan tidak tegak lurus namun sama panjang, serta kedua sudut alasnya sama besar, bangun yang dimaksud adalah layang-layang siku-siku.\n(2) Ruas garis terbatas dua titik ujung, sinar garis berpangkal di satu titik dan tak terbatas di satu arah, dan garis memanjang tak terbatas ke dua arah.\n(3) Segi-n beraturan memiliki tepat n simetri lipat dan n simetri putar (segitiga sama sisi = 3, persegi = 4).\n(4) Melakukan rotasi mental dan pelipatan imajinatif pada jaring-jaring sebelum verifikasi fisik mengembangkan secara langsung kecerdasan visual-spasial siswa.\n\nPernyataan yang BENAR dan sesuai konsep materi ditunjukkan oleh nomor ...",
     "options": {
-      "A": "memotong bagian segitiga siku-siku di salah satu ujung jajargenjang menurut garis tingginya lalu menggesernya ke sisi seberang hingga terbentuk persegi panjang berluas sama",
-      "B": "melipat jajargenjang menjadi empat persegi kecil lalu menjumlahkan panjang semua sisinya",
-      "C": "mengalikan panjang alas dengan sisi miring luar karena tampak lebih mudah diukur",
-      "D": "menggambar garis lengkung di sekitar jajargenjang menyerupai lingkaran",
-      "E": "menulis rumus luas jajargenjang sebanyak dua puluh kali di buku catatan"
+      "A": "(2), (3), dan (4)",
+      "B": "(1) dan (2)",
+      "C": "(1) dan (3)",
+      "D": "(2) dan (4)",
+      "E": "(1), (2), dan (3)"
     },
     "correctAnswer": "A",
-    "explanation": "Transformasi gunting-geser mengubah jajargenjang menjadi persegi panjang dengan panjang = alas dan lebar = tinggi sehingga konsep kekekalan luas mudah dipahami."
+    "explanation": "Pernyataan yang benar yaitu (2) perbedaan ketiga objek dasar geometri ini terletak pada keberadaan titik batas ujung pada arah perpanjangannya; (3) kesamaan seluruh panjang sisi dan besar sudut pada segi-n beraturan menjamin jumlah sumbu lipat dan tingkat putarannya tepat sebanyak n; (4) membayangkan lipatan jaring-jaring melatih orientasi ruang mental siswa sebelum dibuktikan dengan lipatan kertas sebenarnya. Sebaliknya, yang keliru adalah (1) bangun dengan tepat sepasang sisi sejajar, sudut alas sama besar, serta dua diagonal sama panjang dan tidak saling tegak lurus adalah trapesium sama kaki, bukan layang-layang."
   },
   {
     "id": "SPGK4103-15",
@@ -230,16 +230,16 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "id": "SPGK4103-16",
     "number": 16,
     "module": "Modul 4: Lingkaran dan Pengukurannya",
-    "prompt": "Mengapa dalam pembelajaran di SD siswa sebaiknya menemukan sendiri nilai pendekatan pi (π ≈ 3,14 atau 22/7) dengan mengukur keliling dan diameter beberapa benda bulat (tutup toples, koin, piring) menggunakan benang daripada langsung diberi tahu gurunya?",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Geometri dan Pengukuran Dasar di SD:\n(1) Penggaris yang patah tidak dapat dipakai sama sekali untuk mengukur panjang benda apa pun.\n(2) Tabung tidak memiliki selimut melainkan hanya tutup atas dan alas bawah.\n(3) Melakukan rotasi mental dan pelipatan imajinatif pada jaring-jaring sebelum verifikasi fisik mengembangkan secara langsung kecerdasan visual-spasial siswa.\n(4) Besar sudut ditentukan oleh besar putaran/bukaan antara dua sinar garis yang bersekutu titik pangkalnya, bukan oleh panjang gambar kaki sudutnya.\n\nPernyataan yang TIDAK TEPAT atau keliru ditunjukkan oleh nomor ...",
     "options": {
-      "A": "Agar siswa mengetahui bahwa ukuran diameter lingkaran selalu lebih besar daripada kelilingnya",
-      "B": "Agar siswa memahami secara bermakna bahwa π adalah perbandingan tetap antara keliling dan diameter setiap lingkaran berapa pun ukurannya",
-      "C": "Agar siswa dapat mengubah nilai π menjadi angka bilangan bulat tepat pada setiap soal",
-      "D": "Karena benda nyata seperti tutup toples tidak memiliki titik pusat lingkaran",
-      "E": "Karena penggunaan benang tidak pernah menghasilkan selisih kesalahan pengukuran sedikit pun"
+      "A": "(1) dan (3)",
+      "B": "(1) dan (2)",
+      "C": "(2) dan (4)",
+      "D": "(1), (2), dan (3)",
+      "E": "(2), (3), dan (4)"
     },
     "correctAnswer": "B",
-    "explanation": "Eksperimen mengukur K/d berbagai ukuran benda lingkaran membangun pemahaman rasional bahwa π bukan angka ajaib melainkan rasio konstan keliling terhadap diameter."
+    "explanation": "Pernyataan yang keliru adalah (1) penggaris yang ujung nolnya patah tetap dapat digunakan mengukur panjang dengan memanfaatkan selisih pembacaan titik akhir dikurangi titik awal skala yang dipilih; (2) tabung tersusun atas dua bidang lingkaran sejajar (alas dan tutup) serta satu bidang sisi lengkung yang menyelimutinya. Sebaliknya, pernyataan yang tepat yaitu (3) membayangkan lipatan jaring-jaring melatih orientasi ruang mental siswa sebelum dibuktikan dengan lipatan kertas sebenarnya; (4) memperpanjang kaki sudut tidak mengubah kemiringan atau besar derajat bukaan antarsinar garis."
   },
   {
     "id": "SPGK4103-17",
@@ -247,10 +247,10 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "module": "Modul 4: Lingkaran dan Pengukurannya",
     "prompt": "Sebuah taman bundar berdiameter 28 m akan dikelilingi jalan setapak selebar 3,5 m tepat di bagian luar tepi taman. Luas jalan setapak yang akan dipasangi paving tersebut adalah ... (π = 22/7)",
     "options": {
-      "A": "154 m² karena jari-jari luar ditambah jari-jari dalam langsung dikalikan dengan π",
-      "B": "616 m² karena dihitung sebagai luas seluruh lingkaran taman bagian dalam saja",
-      "C": "38,5 m² karena dihitung hanya menggunakan lebar jalan 3,5 m sebagai jari-jari",
-      "D": "962,5 m² karena tidak dikurangi luas taman rumput di bagian tengahnya",
+      "A": "154 m² karena jari-jari luar ditambah jari-jari dalam langsung dikalikan dengan π, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
+      "B": "616 m² karena dihitung sebagai luas berbagai lingkaran taman bagian dalam saja, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "C": "38,5 m² karena dihitung hanya menggunakan lebar jalan 3,5 m sebagai jari-jari, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan",
+      "D": "962,5 m² karena tidak dikurangi luas taman rumput di bagian tengahnya, tanpa mengaitkan variabel pengamatan dengan pembuktian empiris sederhana",
       "E": "346,5 m² diperoleh dari selisih luas lingkaran berjari-jari 17,5 m dengan luas taman berjari-jari 14 m"
     },
     "correctAnswer": "E",
@@ -265,7 +265,7 @@ export const SPGK4103_QUESTIONS: Question[] = [
       "A": "180 kali karena keliling roda lebih besar membuat jumlah putaran makin banyak",
       "B": "120 kali karena ukuran jari-jari tidak memengaruhi jumlah putaran roda pada lintasan lurus",
       "C": "80 kali karena jarak tempuh sama berbanding terbalik dengan panjang keliling atau jari-jari roda",
-      "D": "60 kali karena putaran roda besar selalu tepat setengah dari putaran roda kecil",
+      "D": "60 kali karena putaran roda besar umumnya tepat setengah dari putaran roda kecil",
       "E": "240 kali karena luas roda berbanding lurus kuadrat dengan jumlah putaran"
     },
     "correctAnswer": "C",
@@ -275,16 +275,16 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "id": "SPGK4103-19",
     "number": 19,
     "module": "Modul 4: Lingkaran dan Pengukurannya",
-    "prompt": "Untuk menurunkan rumus luas lingkaran L = πr² secara visual bagi siswa kelas VI, guru memotong lingkaran menjadi 16 juring sama besar lalu menyusunnya selang-seling hingga menyerupai persegi panjang. Panjang dan lebar bangun susunan tersebut berturut-turut mendekati ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Geometri dan Pengukuran Dasar di SD:\n(1) Apabila dua garis sejajar dipotong oleh sebuah garis transversal, pasangan sudut dalam berseberangan, luar berseberangan, dan sudut sehadap selalu sama besar.\n(2) Kubus satuan membuat ukuran panjang sisi balok tidak perlu diukur dengan penggaris.\n(3) Teorema Euler untuk polihedron cembung menyatakan S + T − R = 2 (untuk kubus: 6 + 8 − 12 = 2).\n(4) Ketika siswa SD diminta membedakan ruas garis, sinar garis, dan garis lurus, penjelasan konseptual paling akurat menggunakan benda di sekitar kelas adalah sinar garis umumnya melengkung mengikuti bentuk permukaan bumi yang bulat.\n\nPernyataan yang BENAR dan sesuai konsep materi ditunjukkan oleh nomor ...",
     "options": {
-      "A": "setengah keliling lingkaran (πr) sebagai panjang dan jari-jari (r) sebagai lebar",
-      "B": "keliling penuh lingkaran (2πr) sebagai panjang dan diameter (2r) sebagai lebar",
-      "C": "diameter lingkaran (2r) sebagai panjang dan seperempat keliling sebagai lebar",
-      "D": "jari-jari lingkaran (r) sebagai panjang dan diameter (2r) sebagai lebar",
-      "E": "setengah jari-jari sebagai panjang dan dua kali keliling sebagai lebar"
+      "A": "(1) dan (3)",
+      "B": "(1) dan (2)",
+      "C": "(2) dan (4)",
+      "D": "(1), (2), dan (3)",
+      "E": "(2), (3), dan (4)"
     },
     "correctAnswer": "A",
-    "explanation": "Separuh busur juring membentuk sisi atas dan separuh lainnya membentuk sisi bawah sehingga panjang = ½ × 2πr = πr dan tinggi/lebar = r, menghasilkan L = πr × r = πr²."
+    "explanation": "Pernyataan yang benar yaitu (1) kesejajaran kedua garis mempertahankan besar sudut yang terbentuk pada perpotongan garis transversal di kedua titik; (3) setiap bangun ruang sisi datar cembung memenuhi relasi invarian jumlah sisi ditambah titik sudut dikurangi rusuk selalu sama dengan dua. Sebaliknya, yang keliru adalah (2) kubus satuan adalah alat peraga konkret untuk memahami arti volume tiga dimensi sebelum beralih ke rumus baku, bukan pengganti alat ukur panjang penggaris; (4) dalam geometri Euklides datar, sinar garis bersifat lurus tak melengkung—pangkalnya tetap di satu titik dan memanjang lurus tak terbatas ke satu arah saja."
   },
   {
     "id": "SPGK4103-20",
@@ -293,8 +293,8 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "prompt": "Sebuah loyang pizza berjari-jari 21 cm dipotong menjadi 6 bagian juring identik. Jika satu potongan diberikan kepada Andi, maka panjang busur pinggiran kulit pizza pada potongan Andi adalah ... (π = 22/7)",
     "options": {
       "A": "11 cm karena keliling dibagi dua belas bagian",
-      "B": "44 cm karena panjang busur dihitung untuk dua potongan sekaligus",
-      "C": "231 cm karena menggunakan rumus luas juring bukan panjang busur",
+      "B": "44 cm karena panjang busur dihitung untuk dua potongan sekaligus, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
+      "C": "231 cm karena menggunakan rumus luas juring bukan panjang busur, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
       "D": "22 cm karena sudut pusat tiap potongan 60° merupakan 1/6 dari keliling 132 cm",
       "E": "66 cm karena dihitung sebagai setengah lingkaran penuh"
     },
@@ -307,11 +307,11 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "module": "Modul 5: Pengukuran Panjang, Luas, Waktu, dan Satuan Baku",
     "prompt": "Sebelum mengenalkan penggaris sentimeter kepada siswa kelas I SD, mengapa guru dianjurkan meminta siswa mengukur panjang meja memakai jengkal tangan dan batang pensil terlebih dahulu?",
     "options": {
-      "A": "Karena penggaris plastik tidak akurat digunakan untuk mengukur benda berbentuk persegi panjang",
+      "A": "Karena penggaris plastik tidak akurat digunakan untuk mengukur benda berbentuk persegi panjang, guna mempercepat pencatatan rangkuman materi sains dan bilangan sebelum evaluasi akhir bab",
       "B": "Agar siswa mengalami langsung bahwa satuan tidak baku menghasilkan angka berbeda antarorang sehingga menyadari pentingnya satuan pengukuran baku yang disepakati bersama",
-      "C": "Karena satuan jengkal lebih presisi secara internasional daripada sentimeter dan meter",
-      "D": "Agar siswa menghafal tangga konversi kilometer hingga milimeter pada minggu pertama kelas I",
-      "E": "Karena pengukuran benda nyata di kelas tidak memerlukan perbandingan panjang"
+      "C": "Karena satuan jengkal lebih presisi secara internasional daripada sentimeter dan meter, mengacu pada pendekatan ekspositori satu arah yang menempatkan siswa sebagai pendengar pasif di kelas",
+      "D": "Agar siswa menghafal tangga konversi kilometer hingga milimeter pada minggu pertama kelas I, sesuai urutan pengerjaan soal rutin di buku teks tanpa menguji penalaran variasi masalah baru",
+      "E": "Karena pengukuran benda nyata di kelas tidak memerlukan perbandingan panjang, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar"
     },
     "correctAnswer": "B",
     "explanation": "Penggunaan satuan tak baku membangun konsep dasar pengukuran (iterasi satuan) dan memicu kebutuhan kognitif terhadap satuan baku."
@@ -320,16 +320,16 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "id": "SPGK4103-22",
     "number": 22,
     "module": "Modul 5: Pengukuran Panjang, Luas, Waktu, dan Satuan Baku",
-    "prompt": "Saat mengukur panjang pensil dengan penggaris yang ujung angka 0-nya sudah patah, seorang siswa menempatkan pangkal pensil tepat di garis angka 3 cm dan ujung runcingnya terbaca di garis 17,5 cm, lalu langsung menjawab panjang pensil 17,5 cm. Kesalahan prosedural dan perbaikan pemahaman yang benar adalah ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Geometri dan Pengukuran Dasar di SD:\n(1) Penggaris yang patah tidak dapat dipakai sama sekali untuk mengukur panjang benda apa pun.\n(2) Dalam klasifikasi hierarkis segiempat, setiap persegi memenuhi seluruh syarat persegi panjang, belah ketupat, dan jajargenjang.\n(3) Jika diketahui sebuah segiempat memiliki sepasang sisi sejajar, kedua diagonalnya berpotongan tidak tegak lurus namun sama panjang, serta kedua sudut alasnya sama besar, bangun yang dimaksud adalah layang-layang siku-siku.\n(4) Jajargenjang umum tidak memiliki simetri lipat (0 sumbu simetri) karena lipatan tidak menutup tepat berimpit, meskipun memiliki simetri putar tingkat 2.\n\nPernyataan yang BENAR dan sesuai konsep materi ditunjukkan oleh nomor ...",
     "options": {
-      "A": "ujung runcing pensil tidak termasuk bagian panjang yang boleh diukur siswa",
-      "B": "siswa seharusnya menambahkan kedua angka sehingga panjang pensil menjadi 20,5 cm",
-      "C": "penggaris yang patah tidak dapat dipakai sama sekali untuk mengukur panjang benda apa pun",
-      "D": "panjang pensil sebenarnya adalah 17 cm dengan mengabaikan setengah sentimeter",
-      "E": "siswa membaca posisi koordinat akhir bukan banyaknya satuan interval; panjang sebenarnya adalah selisih 17,5 − 3 = 14,5 cm"
+      "A": "(1) dan (2)",
+      "B": "(1) dan (3)",
+      "C": "(1), (2), dan (3)",
+      "D": "(2), (3), dan (4)",
+      "E": "(2) dan (4)"
     },
     "correctAnswer": "E",
-    "explanation": "Mengukur panjang adalah menghitung jarak/banyaknya satuan dari titik awal ke titik akhir (17,5 − 3 = 14,5 cm), bukan sekadar membaca angka ujungnya."
+    "explanation": "Pernyataan yang benar yaitu (2) persegi memiliki dua pasang sisi sejajar, empat sudut siku-siku, dan empat sisi sama panjang sehingga otomatis tergolong ketiganya; (4) saat dilipat sepanjang diagonalnya, kedua sisi jajargenjang umum tidak saling menutup tepat, namun berimpit kembali ketika diputar 180°. Sebaliknya, yang keliru adalah (1) penggaris yang ujung nolnya patah tetap dapat digunakan mengukur panjang dengan memanfaatkan selisih pembacaan titik akhir dikurangi titik awal skala yang dipilih; (3) bangun dengan tepat sepasang sisi sejajar, sudut alas sama besar, serta dua diagonal sama panjang dan tidak saling tegak lurus adalah trapesium sama kaki, bukan layang-layang."
   },
   {
     "id": "SPGK4103-23",
@@ -350,16 +350,16 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "id": "SPGK4103-24",
     "number": 24,
     "module": "Modul 5: Pengukuran Panjang, Luas, Waktu, dan Satuan Baku",
-    "prompt": "Banyak siswa kelas IV keliru menjawab 1 m² = 100 cm² karena meniru konversi panjang 1 m = 100 cm. Media konkret paling efektif untuk membuktikan bahwa 1 m² = 10.000 cm² adalah ...",
+    "prompt": "Cermati dua pernyataan berikut pada materi Geometri dan Pengukuran Dasar di SD:\nPernyataan: Membuka bungkus kertas tabung tegak menunjukkan secara konkret bahwa selimut tabung merupakan persegi panjang berukuran (2πr) × t.\nAlasan: Mengukur panjang adalah menghitung jarak/banyaknya satuan dari titik awal ke titik akhir (17,5 − 3 = 14,5 cm), bukan sekadar membaca angka ujungnya.\n\nAnalisis hubungan kebenaran antara Pernyataan dan Alasan di atas adalah ...",
     "options": {
-      "A": "mengajak siswa menyusun ubin kertas berukuran 10 cm × 10 cm di dalam bingkai persegi 1 m × 1 m agar tampak dibutuhkan 10 × 10 = 100 petak (masing-masing 100 cm²)",
-      "B": "meminta siswa menyalin ulang tangga konversi satuan luas dengan tulisan warna-warni",
-      "C": "menjelaskan bahwa angka nol harus selalu ditambahkan sebanyak empat buah tanpa gambar",
-      "D": "menggunakan timbangan duduk untuk membandingkan berat kertas satu meter dengan satu sentimeter",
-      "E": "mengukur keliling ruang kelas menggunakan langkah kaki siswa"
+      "A": "Pernyataan benar, Alasan benar, tetapi keduanya tidak menunjukkan hubungan sebab-akibat",
+      "B": "Pernyataan benar, Alasan benar, dan keduanya menunjukkan hubungan sebab-akibat",
+      "C": "Pernyataan benar dan Alasan salah",
+      "D": "Pernyataan salah dan Alasan benar",
+      "E": "Pernyataan dan Alasan keduanya salah"
     },
     "correctAnswer": "A",
-    "explanation": "Visualisasi kisi dua dimensi (100 cm × 100 cm) memperlihatkan secara konkret mengapa setiap satu tingkat tangga satuan luas bernilai faktor 100."
+    "explanation": "Pernyataan pertama tepat karena selimut tabung yang dibuka menjadi persegi panjang berdimensi keliling alas (2πr) kali tinggi (t). Pernyataan alasan juga benar sebab pengukuran panjang menghitung selisih jarak satuan dari pangkal ke ujung benda. Namun kedua konsep tabung dan penggaris tersebut tidak memiliki hubungan sebab-akibat."
   },
   {
     "id": "SPGK4103-25",
@@ -367,9 +367,9 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "module": "Modul 5: Pengukuran Panjang, Luas, Waktu, dan Satuan Baku",
     "prompt": "Sebuah aula sekolah berukuran panjang 12 m dan lebar 8 m akan dipasangi ubin keramik persegi berukuran sisi 40 cm × 40 cm. Banyak ubin minimal yang harus dibeli sekolah adalah ...",
     "options": {
-      "A": "60 buah ubin karena lupa menyamakan satuan meter ke sentimeter",
+      "A": "60 buah ubin karena lupa menyamakan satuan meter ke sentimeter, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
       "B": "240 buah ubin karena luas aula 96 m² dibagi sisi ubin 0,4 m",
-      "C": "1.200 buah ubin karena panjang dan lebar aula dikalikan dua kali",
+      "C": "1.200 buah ubin karena panjang dan lebar aula dikalikan dua kali, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
       "D": "600 buah ubin karena luas aula 960.000 cm² dibagi luas satu ubin 1.600 cm²",
       "E": "480 buah ubin karena ukuran ubin dianggap 50 cm × 40 cm"
     },
@@ -380,16 +380,16 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "id": "SPGK4103-26",
     "number": 26,
     "module": "Modul 6: Simetri, Pencerminan, dan Pengubinan (Teselasi)",
-    "prompt": "Guru memberikan potongan bangun datar jajargenjang bukan persegi panjang kepada siswa untuk diuji banyaknya sumbu simetri lipatnya. Siswa menjawab ada dua sumbu simetri lipat (sepanjang kedua diagonalnya). Cara membuktikan kekeliruan jawaban siswa secara langsung adalah ...",
+    "prompt": "Cermati dua pernyataan berikut pada materi Geometri dan Pengukuran Dasar di SD:\nPernyataan: Tabung tidak memiliki selimut melainkan hanya tutup atas dan alas bawah.\nAlasan: Ruas garis terbatas dua titik ujung, sinar garis berpangkal di satu titik dan tak terbatas di satu arah, dan garis memanjang tak terbatas ke dua arah.\n\nAnalisis hubungan kebenaran antara Pernyataan dan Alasan di atas adalah ...",
     "options": {
-      "A": "memotong jajargenjang menjadi dua segitiga lalu membuang salah satu bagiannya",
-      "B": "meminta siswa melipat karton jajargenjang tepat di sepanjang diagonalnya dan mengamati bahwa kedua belahan ujungnya tidak saling menutupi berimpit",
-      "C": "membenarkan jawaban siswa karena semua segiempat pasti memiliki minimal dua simetri lipat",
-      "D": "membandingkan luas jajargenjang dengan luas lingkaran di papan tulis",
-      "E": "mengukur panjang sudut siku-siku pada keempat pojok jajargenjang"
+      "A": "Pernyataan benar, Alasan benar, dan keduanya menunjukkan hubungan sebab-akibat",
+      "B": "Pernyataan salah dan Alasan benar",
+      "C": "Pernyataan benar, Alasan benar, tetapi keduanya tidak menunjukkan hubungan sebab-akibat",
+      "D": "Pernyataan benar dan Alasan salah",
+      "E": "Pernyataan dan Alasan keduanya salah"
     },
     "correctAnswer": "B",
-    "explanation": "Jajargenjang umum tidak memiliki simetri lipat (0 sumbu simetri) karena lipatan tidak menutup tepat berimpit, meskipun memiliki simetri putar tingkat 2."
+    "explanation": "Pernyataan pertama keliru karena selain tutup dan alas lingkaran, tabung memiliki selimut lengkung yang menyambungkan keduanya. Pernyataan alasan benar dalam membedakan definisi ruas garis, sinar garis, dan garis lurus."
   },
   {
     "id": "SPGK4103-27",
@@ -397,10 +397,10 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "module": "Modul 6: Simetri, Pencerminan, dan Pengubinan (Teselasi)",
     "prompt": "Mengapa pengubinan (teselasi) lantai datar menggunakan ubin berbentuk segitiga sama sisi, persegi, dan segi enam beraturan dapat tertutup rapat tanpa celah, sedangkan segi lima beraturan meninggalkan celah kosong?",
     "options": {
-      "A": "Karena jumlah sudut luar segi enam beraturan adalah 540° bukan 360°",
-      "B": "Karena segi lima beraturan memiliki panjang sisi yang selalu berubah-ubah saat dicetak",
-      "C": "Karena seluruh sudut dalam segi lima beraturan berukuran lebih kecil dari 60°",
-      "D": "Karena bangun beraturan bersisi ganjil di atas tiga tidak pernah dapat digambar di bidang datar",
+      "A": "Karena jumlah sudut luar segi enam beraturan adalah 540° bukan 360°, dengan menekankan ketepatan menyalin definisi ilmiah daripada merumuskan dugaan hasil percobaan",
+      "B": "Karena segi lima beraturan memiliki panjang sisi yang umumnya berubah-ubah saat dicetak, guna mempercepat pencatatan rangkuman materi sains dan bilangan sebelum evaluasi akhir bab",
+      "C": "Karena berbagai sudut dalam segi lima beraturan berukuran lebih kecil dari 60°, sesuai urutan pengerjaan soal rutin di buku teks tanpa menguji penalaran variasi masalah baru",
+      "D": "Karena bangun beraturan bersisi ganjil di atas tiga jarang dapat digambar di bidang datar, tanpa mengaitkan variabel pengamatan dengan pembuktian empiris sederhana",
       "E": "Karena besar sudut dalam segitiga (60°), persegi (90°), dan segi enam beraturan (120°) merupakan faktor pembagi habis dari 360° pada satu titik pertemuan"
     },
     "correctAnswer": "E",
@@ -414,7 +414,7 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "options": {
       "A": "(−3, −9) karena translasi ke atas mengurangi nilai ordinat y sebesar empat",
       "B": "(3, 9) karena tanda negatif pada absis dan ordinat berubah menjadi positif seluruhnya",
-      "C": "(−3, −1) karena pencerminan terhadap sumbu Y mengubah x menjadi −3 lalu y ditambah 4 menjadi −1",
+      "C": "karena pencerminan terhadap sumbu Y mengubah x menjadi −3 lalu y ditambah 4 menjadi −1",
       "D": "(1, 5) karena pencerminan terhadap sumbu Y mengubah tanda ordinat y",
       "E": "(7, −5) karena translasi ditambahkan ke sumbu X bukan sumbu Y"
     },
@@ -429,7 +429,7 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "options": {
       "A": "150 cm² karena perbandingan luas dua bangun sebangun adalah kuadrat dari perbandingan sisinya (4 : 25)",
       "B": "60 cm² karena luas bangun dikalikan langsung dengan faktor skala 5/2",
-      "C": "300 cm² karena perbandingan luas dianggap pangkat tiga dari perbandingan sisi",
+      "C": "300 cm² karena perbandingan luas dianggap pangkat tiga dari perbandingan sisi, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
       "D": "120 cm² karena selisih sisi dikalikan luas bangun awal",
       "E": "48 cm² karena kedua bangun sebangun dianggap memiliki luas yang tetap sama"
     },
@@ -440,31 +440,31 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "id": "SPGK4103-30",
     "number": 30,
     "module": "Modul 6: Simetri, Pencerminan, dan Pengubinan (Teselasi)",
-    "prompt": "Manakah pasangan pernyataan tentang jumlah simetri lipat dan simetri putar bangun datar berikut yang seluruhnya tepat?",
+    "prompt": "Manakah di antara pernyataan berikut terkait materi Geometri dan Pengukuran Dasar di SD yang TIDAK TEPAT?",
     "options": {
-      "A": "trapesium sama kaki memiliki 2 simetri lipat dan 2 simetri putar",
-      "B": "persegi panjang memiliki 4 simetri lipat dan 2 simetri putar; belah ketupat memiliki 4 simetri lipat",
-      "C": "segitiga sama kaki memiliki 3 simetri lipat dan 3 simetri putar; layang-layang memiliki 2 simetri lipat",
-      "D": "persegi memiliki 4 simetri lipat dan 4 simetri putar; segitiga sama sisi memiliki 3 simetri lipat dan 3 simetri putar",
-      "E": "lingkaran hanya memiliki 4 simetri lipat dan 4 simetri putar"
+      "A": "Teorema Euler untuk polihedron cembung menyatakan S + T − R = 2 (untuk kubus: 6 + 8 − 12 = 2).",
+      "B": "Dalam klasifikasi hierarkis segiempat, setiap persegi memenuhi seluruh syarat persegi panjang, belah ketupat, dan jajargenjang.",
+      "C": "Membuka bungkus kertas tabung tegak menunjukkan secara konkret bahwa selimut tabung merupakan persegi panjang berukuran (2πr) × t.",
+      "D": "Kubus satuan membuat ukuran panjang sisi balok tidak perlu diukur dengan penggaris.",
+      "E": "Berbeda dengan segiempat yang sudutnya bisa berubah meski panjang sisinya tetap, segitiga bersifat kaku (rigid) sesuai dalil kongruensi SSS."
     },
     "correctAnswer": "D",
-    "explanation": "Segi-n beraturan memiliki tepat n simetri lipat dan n simetri putar (segitiga sama sisi = 3, persegi = 4)."
+    "explanation": "Pilihan D keliru karena kubus satuan adalah alat peraga konkret untuk memahami arti volume tiga dimensi sebelum beralih ke rumus baku, bukan pengganti alat ukur panjang penggaris. Keempat pernyataan lainnya benar karena setiap bangun ruang sisi datar cembung memenuhi relasi invarian jumlah sisi ditambah titik sudut dikurangi rusuk selalu sama dengan dua, persegi memiliki dua pasang sisi sejajar, empat sudut siku-siku, dan empat sisi sama panjang sehingga otomatis tergolong ketiganya, lebar selimut tabung sama dengan tinggi tabung t, sedangkan panjangnya melilit tepat sepanjang keliling alas lingkaran 2πr sehingga luasnya = 2πr × t, dan begitu panjang ketiga sisi segitiga ditentukan, bentuk dan besar ketiga sudutnya terkunci tunggal dan tidak dapat bergeser tanpa merusak sisi."
   },
   {
     "id": "SPGK4103-31",
     "number": 31,
     "module": "Modul 7: Bangun Ruang Sisi Datar (Kubus, Balok, Prisma, Limas)",
-    "prompt": "Siswa kelas V diminta menyelidiki jaring-jaring kubus dengan memotong kotak kardus kubus tanpa tutup. Jika sebuah kubus memiliki 6 sisi, 12 rusuk, dan 8 titik sudut, hubungan numerik yang memenuhi Rumus Euler pada bangun ruang sisi datar tertutup adalah ...",
+    "prompt": "Berikut ini merupakan pernyataan yang benar mengenai konsep Geometri dan Pengukuran Dasar di SD, KECUALI ...",
     "options": {
-      "A": "jumlah sisi + rusuk − titik sudut = 2",
-      "B": "jumlah sisi + titik sudut − rusuk = 2 (yaitu 6 + 8 − 12 = 2)",
-      "C": "jumlah rusuk − sisi − titik sudut = 2",
-      "D": "jumlah sisi × titik sudut ÷ rusuk = 2",
-      "E": "jumlah titik sudut − sisi + rusuk = 2"
+      "A": "Separuh busur juring membentuk sisi atas dan separuh lainnya membentuk sisi bawah sehingga panjang = ½ × 2πr = πr dan tinggi/lebar = r, menghasilkan L = πr × r = πr².",
+      "B": "Ketika siswa SD diminta membedakan ruas garis, sinar garis, dan garis lurus, penjelasan konseptual paling akurat menggunakan benda di sekitar kelas adalah sinar garis umumnya melengkung mengikuti bentuk permukaan bumi yang bulat.",
+      "C": "Eksperimen mengukur K/d berbagai ukuran benda lingkaran membangun pemahaman rasional bahwa π bukan angka ajaib melainkan rasio konstan keliling terhadap diameter.",
+      "D": "Transformasi gunting-geser mengubah jajargenjang menjadi persegi panjang dengan panjang = alas dan lebar = tinggi sehingga konsep kekekalan luas mudah dipahami.",
+      "E": "Apabila dua garis sejajar dipotong oleh sebuah garis transversal, pasangan sudut dalam berseberangan, luar berseberangan, dan sudut sehadap selalu sama besar."
     },
     "correctAnswer": "B",
-    "explanation": "Teorema Euler untuk polihedron cembung menyatakan S + T − R = 2 (untuk kubus: 6 + 8 − 12 = 2)."
+    "explanation": "Pilihan B keliru karena dalam geometri Euklides datar, sinar garis bersifat lurus tak melengkung—pangkalnya tetap di satu titik dan memanjang lurus tak terbatas ke satu arah saja. Keempat pernyataan lainnya benar karena penataan juring-juring lingkaran berselang-seling membentuk pendekatan persegi panjang yang langsung menjelaskan asal rumus luas lingkaran, mengukur langsung tutup kaleng atau koin berdiameter berbeda menunjukkan hasil bagi keliling dengan diameter selalu berkisar 3,14, memindahkan segitiga siku-siku ujung ke ujung lain menjaga total luasan daerah bangun tetap sama meski bentuk tepinya berubah tegak lurus, dan kesejajaran kedua garis mempertahankan besar sudut yang terbentuk pada perpotongan garis transversal di kedua titik."
   },
   {
     "id": "SPGK4103-32",
@@ -476,7 +476,7 @@ export const SPGK4103_QUESTIONS: Question[] = [
       "B": "2 kerangka kubus utuh karena total kawat balok hanya 90 cm",
       "C": "3 kerangka kubus utuh karena setiap kubus hanya memerlukan 4 rusuk",
       "D": "tidak bisa membuat kerangka kubus sama sekali karena kawat kurang 40 cm",
-      "E": "1 kerangka kubus utuh (memakai 120 cm dari sisa kawat 120 cm)"
+      "E": "1 kerangka kubus utuh"
     },
     "correctAnswer": "E",
     "explanation": "Kawat 1 balok = 4(20 + 15 + 10) = 180 cm. Sisa kawat = 300 − 180 = 120 cm. Kawat 1 kubus = 12 × 10 = 120 cm, sehingga cukup tepat untuk 1 kerangka kubus."
@@ -488,7 +488,7 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "prompt": "Sebuah bak mandi berbentuk balok berukuran dalam panjang 1,2 m, lebar 80 cm, dan tinggi 75 cm berisi air hingga tiga perempat bagian. Volume air yang berada di dalam bak mandi tersebut adalah ...",
     "options": {
       "A": "180 liter karena baru terisi seperempat bagian dasar bak",
-      "B": "720 liter karena seluruh bak terisi penuh sampai bibir atas",
+      "B": "720 liter karena berbagai bak terisi penuh sampai bibir atas",
       "C": "540 liter karena volume penuh bak adalah 720 liter",
       "D": "54 liter karena keliru membagi 10.000 cm³ saat mengonversi ke liter",
       "E": "5.400 liter karena volume penuh dianggap 7.200 dm³"
@@ -503,10 +503,10 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "prompt": "Mengapa volume sebuah limas dengan luas alas dan tinggi yang persis sama dengan sebuah prisma adalah sepertiga dari volume prisma tersebut? Pembuktian eksperimental paling tepat untuk siswa SD kelas VI adalah ...",
     "options": {
       "A": "menuangkan pasir halus menggunakan wadah limas sampai penuh ke dalam wadah prisma yang memiliki alas dan tinggi identik, dan siswa mengamati wadah prisma penuh tepat setelah tiga kali tuangan",
-      "B": "memotong sisi tegak prisma menjadi dua segitiga tanpa mengukur tingginya",
-      "C": "menimbang kedua wadah plastik kosong menggunakan timbangan digital",
-      "D": "mengukur keliling alas keduanya lalu membagi tiga dengan penggaris",
-      "E": "menghafal angka pecahan 1/3 dari buku catatan tanpa alat peraga"
+      "B": "memotong sisi tegak prisma menjadi dua segitiga tanpa mengukur tingginya, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar, sekaligus dilaksanakan sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "C": "menimbang kedua wadah plastik kosong menggunakan timbangan digital, guna mempercepat pencatatan rangkuman materi sains dan bilangan sebelum evaluasi akhir bab",
+      "D": "mengukur keliling alas keduanya lalu membagi tiga dengan penggaris, sesuai urutan pengerjaan soal rutin di buku teks tanpa menguji penalaran variasi masalah baru",
+      "E": "menghafal angka pecahan 1/3 dari buku catatan tanpa alat peraga, dengan menekankan ketepatan menyalin definisi ilmiah daripada merumuskan dugaan hasil percobaan"
     },
     "correctAnswer": "A",
     "explanation": "Percobaan penakaran pasir/beras antara wadah prisma dan limas beralas dan bertinggi sama membuktikan secara empiris rasio volume 1 : 3."
@@ -517,9 +517,9 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "module": "Modul 7: Bangun Ruang Sisi Datar (Kubus, Balok, Prisma, Limas)",
     "prompt": "Sebuah prisma tegak memiliki alas berbentuk segitiga siku-siku dengan panjang sisi penyiku 9 cm dan 12 cm serta tinggi prisma 20 cm. Luas seluruh permukaan prisma tersebut adalah ...",
     "options": {
-      "A": "540 cm² karena hanya menghitung salah satu persegi panjang selimut prisma",
+      "A": "540 cm² karena hanya menghitung salah satu persegi panjang selimut prisma, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
       "B": "1.080 cm² karena mengalikan setengah alas dengan tinggi prisma",
-      "C": "720 cm² karena lupa menjumlahkan dua sisi alas dan tutup segitiganya",
+      "C": "720 cm² karena lupa menjumlahkan dua sisi alas dan tutup segitiganya, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
       "D": "828 cm² karena 2 × luas alas (108 cm²) ditambah luas selubung keliling alas × tinggi (720 cm²)",
       "E": "936 cm² karena sisi miring segitiga alas dianggap 21 cm"
     },
@@ -530,16 +530,16 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "id": "SPGK4103-36",
     "number": 36,
     "module": "Modul 8: Bangun Ruang Sisi Lengkung (Tabung, Kerucut, Bola)",
-    "prompt": "Pada pelajaran tentang jaring-jaring tabung di kelas VI, seorang siswa mengira selimut tabung jika dibuka berbentuk jajargenjang miring. Penjelasan paling tepat beserta pembuktiannya adalah ...",
+    "prompt": "Dari pernyataan-pernyataan tentang Geometri dan Pengukuran Dasar di SD berikut ini, manakah yang KELIRU atau tidak sesuai dengan prinsip BMP?",
     "options": {
-      "A": "selimut tabung selalu berbentuk setengah lingkaran dengan jari-jari sama dengan tinggi kaleng",
-      "B": "jika kaleng tabung tegak dibalut kertas lalu dipotong lurus mengikuti tingginya, kertas terbuka menjadi persegi panjang dengan panjang sama dengan keliling alas (2πr) dan lebar sama dengan tinggi tabung (t)",
-      "C": "selimut tabung berbentuk trapesium sama kaki karena bagian atas lebih sempit",
-      "D": "tabung tidak memiliki selimut melainkan hanya tutup atas dan alas bawah",
-      "E": "keliling alas tabung lebih pendek daripada diameter tutupnya"
+      "A": "Teorema Euler untuk polihedron cembung menyatakan S + T − R = 2 (untuk kubus: 6 + 8 − 12 = 2).",
+      "B": "Tabung tidak memiliki selimut melainkan hanya tutup atas dan alas bawah.",
+      "C": "Segi-n beraturan memiliki tepat n simetri lipat dan n simetri putar (segitiga sama sisi = 3, persegi = 4).",
+      "D": "Dalam klasifikasi hierarkis segiempat, setiap persegi memenuhi seluruh syarat persegi panjang, belah ketupat, dan jajargenjang.",
+      "E": "Berbeda dengan segiempat yang sudutnya bisa berubah meski panjang sisinya tetap, segitiga bersifat kaku (rigid) sesuai dalil kongruensi SSS."
     },
     "correctAnswer": "B",
-    "explanation": "Membuka bungkus kertas tabung tegak menunjukkan secara konkret bahwa selimut tabung merupakan persegi panjang berukuran (2πr) × t."
+    "explanation": "Pilihan B keliru karena tabung tersusun atas dua bidang lingkaran sejajar (alas dan tutup) serta satu bidang sisi lengkung yang menyelimutinya. Keempat pernyataan lainnya benar karena setiap bangun ruang sisi datar cembung memenuhi relasi invarian jumlah sisi ditambah titik sudut dikurangi rusuk selalu sama dengan dua, kesamaan seluruh panjang sisi dan besar sudut pada segi-n beraturan menjamin jumlah sumbu lipat dan tingkat putarannya tepat sebanyak n, persegi memiliki dua pasang sisi sejajar, empat sudut siku-siku, dan empat sisi sama panjang sehingga otomatis tergolong ketiganya, dan begitu panjang ketiga sisi segitiga ditentukan, bentuk dan besar ketiga sudutnya terkunci tunggal dan tidak dapat bergeser tanpa merusak sisi."
   },
   {
     "id": "SPGK4103-37",
@@ -547,10 +547,10 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "module": "Modul 8: Bangun Ruang Sisi Lengkung (Tabung, Kerucut, Bola)",
     "prompt": "Sebuah drum minyak berbentuk tabung berjari-jari 35 cm dan tinggi 100 cm penuh terisi minyak. Minyak tersebut dituangkan ke dalam botol-botol kecil masing-masing berkapasitas 0,5 liter. Banyak botol yang terisi penuh adalah ... (π = 22/7)",
     "options": {
-      "A": "77 botol karena kesalahan mengonversi liter ke desimeter kubik",
-      "B": "385 botol karena satu botol dianggap berkapasitas 1 liter penuh",
-      "C": "192 botol karena keliru memakai luas selimut tabung sebagai volume",
-      "D": "1.540 botol karena diameter digunakan langsung menggantikan jari-jari",
+      "A": "77 botol karena kesalahan mengonversi liter ke desimeter kubik, tanpa mengaitkan variabel pengamatan dengan pembuktian empiris sederhana",
+      "B": "385 botol karena satu botol dianggap berkapasitas 1 liter penuh, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan",
+      "C": "192 botol karena keliru memakai luas selimut tabung sebagai volume, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "D": "1.540 botol karena diameter digunakan langsung menggantikan jari-jari, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
       "E": "770 botol karena volume drum 385.000 cm³ = 385 liter dibagi 0,5 liter"
     },
     "correctAnswer": "E",
@@ -578,10 +578,10 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "prompt": "Sebuah setengah bola pejal (padat) berjari-jari 10 cm akan dicat seluruh permukaannya termasuk bagian penampang datar di atasnya. Luas total permukaan yang dicat adalah ... (π = 3,14)",
     "options": {
       "A": "942 cm² karena terdiri atas luas lengkung setengah bola (2πr²) ditambah luas penampang lingkaran datar (πr²) sehingga menjadi 3πr²",
-      "B": "628 cm² karena hanya menghitung sisi lengkung luarnya saja tanpa alas datar",
-      "C": "1.256 cm² karena menggunakan rumus luas permukaan satu bola utuh",
+      "B": "628 cm² karena hanya menghitung sisi lengkung luarnya saja tanpa alas datar, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
+      "C": "1.256 cm² karena menggunakan rumus luas permukaan satu bola utuh, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
       "D": "314 cm² karena hanya menghitung bagian tutup lingkaran atasnya",
-      "E": "471 cm² karena membagi tiga luas permukaan satu bola penuh"
+      "E": "471 cm² karena membagi tiga luas permukaan satu bola penuh, dengan memprioritaskan hasil hitungan cepat tanpa verifikasi satuan"
     },
     "correctAnswer": "A",
     "explanation": "Setengah bola pejal memiliki luas selimut lengkung 2πr² plus luas lingkaran penampang πr² = 3πr² = 3 × 3,14 × 100 = 942 cm²."
@@ -593,8 +593,8 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "prompt": "Sebuah bola dimasukkan tepat menyentuh seluruh dinding, alas, dan tutup sebuah tabung (tinggi tabung sama dengan diameter bola). Perbandingan volume bola terhadap volume tabung tersebut menurut penemuan Archimedes adalah ...",
     "options": {
       "A": "1 : 2 karena tinggi tabung tepat dua kali jari-jari bola",
-      "B": "1 : 3 karena bola hanya mengisi sepertiga ruang tabung seperti kerucut",
-      "C": "3 : 4 karena tabung memiliki sudut tegak lurus di empat sisinya",
+      "B": "1 : 3 karena bola hanya mengisi sepertiga ruang tabung seperti kerucut, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
+      "C": "3 : 4 karena tabung memiliki sudut tegak lurus di empat sisinya, sesuai urutan langkah prosedural mekanis pada lembar kerja siswa",
       "D": "2 : 3 karena volume bola (4/3 πr³) dibandingkan dengan volume tabung (2πr³)",
       "E": "4 : 5 karena selisih keliling alas dan tinggi bola"
     },
@@ -626,7 +626,7 @@ export const SPGK4103_QUESTIONS: Question[] = [
       "B": "membandingkan dua persegi berukuran sama-sama 4 cm × 4 cm di posisi berbeda",
       "C": "mengukur berat dua buku tulis menggunakan penggaris sepanjang 30 cm",
       "D": "menggambar sebuah segitiga dengan panjang ketiga sisinya tidak diketahui",
-      "E": "membandingkan persegi 5 cm × 5 cm (keliling 20 cm, luas 25 cm²) dengan persegi panjang 9 cm × 1 cm (keliling tetap 20 cm, tetapi luas hanya 9 cm²)"
+      "E": "membandingkan persegi 5 cm × 5 cm dengan persegi panjang 9 cm × 1 cm"
     },
     "correctAnswer": "E",
     "explanation": "Counterexample konkret dengan keliling identik (20 cm) namun luas berbeda jauh (25 cm² vs 9 cm²) meluruskan miskonsepsi hubungan keliling dan luas."
@@ -653,7 +653,7 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "prompt": "Dalam soal pemecahan masalah, sebuah bak kubus berusuk 60 cm terisi penuh air. Jika air dialirkan melalui keran dengan debit 1,5 liter/menit, waktu yang diperlukan untuk mengosongkan separuh isi bak tersebut adalah ...",
     "options": {
       "A": "72 menit karena separuh volume bak adalah 108 liter dibagi debit 1,5 liter/menit",
-      "B": "144 menit karena menghitung waktu untuk mengosongkan seluruh isi bak sampai habis",
+      "B": "144 menit karena menghitung waktu untuk mengosongkan berbagai isi bak sampai habis, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
       "C": "36 menit karena menganggap satu rusuk kubus bernilai 30 cm",
       "D": "120 menit karena mengalikan rusuk dengan dua menit per sentimeter",
       "E": "18 menit karena menganggap volume kubus adalah luas sisi dikali setengah tinggi"
@@ -665,31 +665,31 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "id": "SPGK4103-45",
     "number": 45,
     "module": "Modul 9: Pemecahan Masalah & Pembelajaran Geometri di SD",
-    "prompt": "Saat mengajarkan konsep volume bangun ruang di kelas V, penggunaan kubus satuan (unit cubes) jauh lebih dianjurkan sebelum memperkenalkan rumus V = p × l × t karena ...",
+    "prompt": "Semua pernyataan berikut sesuai dengan kajian Geometri dan Pengukuran Dasar di SD, KECUALI ...",
     "options": {
-      "A": "siswa kelas V belum mengenal operasi perkalian bilangan asli",
-      "B": "kubus satuan hanya digunakan untuk menghitung luas permukaan luar benda",
-      "C": "rumus p × l × t tidak berlaku pada bangun balok yang memiliki tinggi lebih dari panjangnya",
-      "D": "membantu siswa memahami makna volume sebagai banyaknya satuan kubik pengisi ruang secara penuh, bukan sekadar menghafal perkalian tiga bilangan",
-      "E": "kubus satuan membuat ukuran panjang sisi balok tidak perlu diukur dengan penggaris"
+      "A": "Teorema Euler untuk polihedron cembung menyatakan S + T − R = 2 (untuk kubus: 6 + 8 − 12 = 2).",
+      "B": "Segi-n beraturan memiliki tepat n simetri lipat dan n simetri putar (segitiga sama sisi = 3, persegi = 4).",
+      "C": "Dalam klasifikasi hierarkis segiempat, setiap persegi memenuhi seluruh syarat persegi panjang, belah ketupat, dan jajargenjang.",
+      "D": "Kubus satuan membuat ukuran panjang sisi balok tidak perlu diukur dengan penggaris.",
+      "E": "Membuka bungkus kertas tabung tegak menunjukkan secara konkret bahwa selimut tabung merupakan persegi panjang berukuran (2πr) × t."
     },
     "correctAnswer": "D",
-    "explanation": "Menumpuk kubus satuan (layer demi layer) membangun makna konseptual bahwa volume adalah ukuran isi tiga dimensi sebelum menyimbolkannya menjadi rumus."
+    "explanation": "Pilihan D keliru karena kubus satuan adalah alat peraga konkret untuk memahami arti volume tiga dimensi sebelum beralih ke rumus baku, bukan pengganti alat ukur panjang penggaris. Keempat pernyataan lainnya benar karena setiap bangun ruang sisi datar cembung memenuhi relasi invarian jumlah sisi ditambah titik sudut dikurangi rusuk selalu sama dengan dua, kesamaan seluruh panjang sisi dan besar sudut pada segi-n beraturan menjamin jumlah sumbu lipat dan tingkat putarannya tepat sebanyak n, persegi memiliki dua pasang sisi sejajar, empat sudut siku-siku, dan empat sisi sama panjang sehingga otomatis tergolong ketiganya, dan lebar selimut tabung sama dengan tinggi tabung t, sedangkan panjangnya melilit tepat sepanjang keliling alas lingkaran 2πr sehingga luasnya = 2πr × t."
   },
   {
     "id": "SPGK4103-46",
     "number": 46,
     "module": "Modul 2: Segitiga dan Teorema Dasar",
-    "prompt": "Seorang tukang kayu memasang sebatang papan miring sebagai penyangga diagonal pada bingkai pintu berbentuk persegi panjang agar bingkai tidak mudah goyah bergeser menjadi jajargenjang. Prinsip geometri yang mendasari kekuatan penyangga tersebut adalah ...",
+    "prompt": "Manakah di antara pernyataan berikut terkait materi Geometri dan Pengukuran Dasar di SD yang TIDAK TEPAT?",
     "options": {
-      "A": "sifat kelenturan segiempat yang dapat ditekuk membentuk berbagai besar sudut sekaligus",
-      "B": "sifat ketegaran segitiga (rigidity of triangles): jika panjang ketiga sisinya tetap, sudut dan bentuk segitiga tidak dapat berubah tanpa mematahkan sisinya",
-      "C": "sifat simetri putar lingkaran yang mampu berputar bebas di segala arah",
-      "D": "hukum perubahan keliling menjadi luas apabila sudut siku-siku diperbesar",
-      "E": "sifat garis sejajar yang selalu berpotongan jika diberi beban vertikal"
+      "A": "Separuh busur juring membentuk sisi atas dan separuh lainnya membentuk sisi bawah sehingga panjang = ½ × 2πr = πr dan tinggi/lebar = r, menghasilkan L = πr × r = πr².",
+      "B": "Jika diketahui sebuah segiempat memiliki sepasang sisi sejajar, kedua diagonalnya berpotongan tidak tegak lurus namun sama panjang, serta kedua sudut alasnya sama besar, bangun yang dimaksud adalah layang-layang siku-siku.",
+      "C": "Eksperimen mengukur K/d berbagai ukuran benda lingkaran membangun pemahaman rasional bahwa π bukan angka ajaib melainkan rasio konstan keliling terhadap diameter.",
+      "D": "Transformasi gunting-geser mengubah jajargenjang menjadi persegi panjang dengan panjang = alas dan lebar = tinggi sehingga konsep kekekalan luas mudah dipahami.",
+      "E": "Apabila dua garis sejajar dipotong oleh sebuah garis transversal, pasangan sudut dalam berseberangan, luar berseberangan, dan sudut sehadap selalu sama besar."
     },
     "correctAnswer": "B",
-    "explanation": "Berbeda dengan segiempat yang sudutnya bisa berubah meski panjang sisinya tetap, segitiga bersifat kaku (rigid) sesuai dalil kongruensi SSS."
+    "explanation": "Pilihan B keliru karena bangun dengan tepat sepasang sisi sejajar, sudut alas sama besar, serta dua diagonal sama panjang dan tidak saling tegak lurus adalah trapesium sama kaki, bukan layang-layang. Keempat pernyataan lainnya benar karena penataan juring-juring lingkaran berselang-seling membentuk pendekatan persegi panjang yang langsung menjelaskan asal rumus luas lingkaran, mengukur langsung tutup kaleng atau koin berdiameter berbeda menunjukkan hasil bagi keliling dengan diameter selalu berkisar 3,14, memindahkan segitiga siku-siku ujung ke ujung lain menjaga total luasan daerah bangun tetap sama meski bentuk tepinya berubah tegak lurus, dan kesejajaran kedua garis mempertahankan besar sudut yang terbentuk pada perpotongan garis transversal di kedua titik."
   },
   {
     "id": "SPGK4103-47",
@@ -714,7 +714,7 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "options": {
       "A": "384 m² karena ikut menghitung luas alas persegi 144 m² yang menempel di tanah",
       "B": "192 m² karena menggunakan tinggi tugu 8 m langsung sebagai tinggi sisi miring segitiga",
-      "C": "240 m² karena tinggi segitiga sisi tegak adalah 10 m sehingga 4 × (½ × 12 × 10)",
+      "C": "240 m² karena tinggi segitiga sisi tegak adalah 10 m sehingga 4 ×",
       "D": "120 m² karena hanya menghitung luas dua sisi segitiga yang tampak dari depan",
       "E": "480 m² karena lupa mengalikan ½ pada rumus luas segitiga sisi tegak"
     },
@@ -728,7 +728,7 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "prompt": "Dalam menentukan apakah sebuah pola huruf kapital memiliki simetri putar tingkat 2 (sama persis bila diputar 180°) tetapi tidak memiliki simetri lipat sama sekali, huruf yang paling tepat dijadikan contoh di kelas adalah ...",
     "options": {
       "A": "huruf S atau Z karena bentuknya kembali sama saat diputar 180°, namun tidak punya garis lipat simetris",
-      "B": "huruf A karena memiliki satu sumbu simetri vertikal dan tidak berubah bentuk bila dilipat",
+      "B": "huruf A karena memiliki satu sumbu simetri vertikal dan tidak berubah bentuk bila dilipat, berdasarkan hafalan rumus jadi tanpa penelusuran konsep dasar",
       "C": "huruf H dan X karena memiliki dua sumbu simetri lipat tegak lurus",
       "D": "huruf E karena memiliki satu sumbu simetri lipat mendatar",
       "E": "huruf M karena memantul simetris di kanan dan kiri garis tengah tegak"
@@ -740,15 +740,15 @@ export const SPGK4103_QUESTIONS: Question[] = [
     "id": "SPGK4103-50",
     "number": 50,
     "module": "Modul 9: Pemecahan Masalah & Pembelajaran Geometri di SD",
-    "prompt": "Untuk melatih kemampuan spasial (spatial visualization) siswa kelas VI pada materi bangun ruang, aktivitas paling menantang dan bermakna yang dapat dirancang guru adalah ...",
+    "prompt": "Berikut ini merupakan pernyataan yang benar mengenai konsep Geometri dan Pengukuran Dasar di SD, KECUALI ...",
     "options": {
-      "A": "melarang siswa menyentuh alat peraga kotak kardus selama jam pelajaran berlangsung",
-      "B": "membacakan definisi panjang, lebar, dan tinggi balok dari buku paket secara berulang",
-      "C": "memberikan 40 soal hitungan volume kubus yang hanya mengganti angka panjang rusuknya saja",
-      "D": "menunjukkan beberapa gambar jaring-jaring yang salah dan benar lalu meminta siswa memprediksi secara mental gambar mana yang bisa dilipat menjadi kubus tertutup sebelum mengujinya dengan lipatan kertas",
-      "E": "meminta siswa menghafal daftar banyaknya rusuk tanpa melihat bentuk bangun ruang"
+      "A": "Teorema Euler untuk polihedron cembung menyatakan S + T − R = 2 (untuk kubus: 6 + 8 − 12 = 2).",
+      "B": "Segi-n beraturan memiliki tepat n simetri lipat dan n simetri putar (segitiga sama sisi = 3, persegi = 4).",
+      "C": "Dalam klasifikasi hierarkis segiempat, setiap persegi memenuhi seluruh syarat persegi panjang, belah ketupat, dan jajargenjang.",
+      "D": "Penggaris yang patah tidak dapat dipakai sama sekali untuk mengukur panjang benda apa pun.",
+      "E": "Membuka bungkus kertas tabung tegak menunjukkan secara konkret bahwa selimut tabung merupakan persegi panjang berukuran (2πr) × t."
     },
     "correctAnswer": "D",
-    "explanation": "Melakukan rotasi mental dan pelipatan imajinatif pada jaring-jaring sebelum verifikasi fisik mengembangkan secara langsung kecerdasan visual-spasial siswa."
+    "explanation": "Pilihan D keliru karena penggaris yang ujung nolnya patah tetap dapat digunakan mengukur panjang dengan memanfaatkan selisih pembacaan titik akhir dikurangi titik awal skala yang dipilih. Keempat pernyataan lainnya benar karena setiap bangun ruang sisi datar cembung memenuhi relasi invarian jumlah sisi ditambah titik sudut dikurangi rusuk selalu sama dengan dua, kesamaan seluruh panjang sisi dan besar sudut pada segi-n beraturan menjamin jumlah sumbu lipat dan tingkat putarannya tepat sebanyak n, persegi memiliki dua pasang sisi sejajar, empat sudut siku-siku, dan empat sisi sama panjang sehingga otomatis tergolong ketiganya, dan lebar selimut tabung sama dengan tinggi tabung t, sedangkan panjangnya melilit tepat sepanjang keliling alas lingkaran 2πr sehingga luasnya = 2πr × t."
   }
 ];

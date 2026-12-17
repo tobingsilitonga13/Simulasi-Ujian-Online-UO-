@@ -5,31 +5,31 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "id": "FSIK4107-01",
     "number": 1,
     "module": "Modul 1: Ruang Lingkup Psikologi Komunikasi",
-    "prompt": "Seorang guru SD menghadapi wali murid yang emosional saat mengambil rapor, bukan karena materi nilai semata melainkan karena nada bicara guru terdengar menghakimi. Ditinjau dari ruang lingkup psikologi komunikasi, fokus analisis utama kasus tersebut adalah ...",
+    "prompt": "Cermati pasangan konsep pada Kolom I dan penjelasan/fungsinya pada Kolom II berikut:\n\nKolom I:\n(1) Jaringan all-channel\n(2) Penetrasi sosial\n(3) Skema\n\nKolom II:\n(a) menggambarkan perkembangan keakraban hubungan melalui bertambahnya ragam topik (breadth) dan kedalaman keterbukaan diri (depth)\n(b) struktur kognitif hasil pengalaman terdahulu yang memudahkan individu mengasimilasi informasi baru yang relevan\n(c) memungkinkan partisipasi setara, umpan balik cepat, dan kolaborasi gagasan yang lebih unggul untuk pemecahan masalah kompleks\n\nPasangan konsep dan penjelasan yang paling tepat adalah ...",
     "options": {
-      "A": "kecepatan jaringan internet sekolah dalam mengirimkan laporan hasil belajar digital",
-      "B": "proses internalisasi makna, emosi, dan respons psikologis yang memengaruhi penerimaan pesan",
-      "C": "jumlah kata baku sesuai PUEBI yang digunakan pada formulir laporan akademik",
-      "D": "luas ruang kelas tempat berlangsungnya pertemuan antara guru dan wali murid",
-      "E": "anggaran operasional komite sekolah untuk mencetak buku rapor semesteran"
+      "A": "(1)–(a), (2)–(b), dan (3)–(c)",
+      "B": "(1)–(c), (2)–(a), dan (3)–(b)",
+      "C": "(1)–(a), (2)–(c), dan (3)–(b)",
+      "D": "(1)–(b), (2)–(a), dan (3)–(c)",
+      "E": "(1)–(b), (2)–(c), dan (3)–(a)"
     },
     "correctAnswer": "B",
-    "explanation": "Psikologi komunikasi menelaah bagaimana faktor kejiwaan (emosi, persepsi, dan sikap) dalam diri komunikator dan komunikan memengaruhi pemaknaan dan reaksi terhadap pesan."
+    "explanation": "Pasangan yang tepat: (1) Jaringan all-channel dengan (c) memungkinkan partisipasi setara, umpan balik cepat, dan kolaborasi gagasan yang lebih unggul untuk pemecahan masalah kompleks; (2) Penetrasi sosial dengan (a) menggambarkan perkembangan keakraban hubungan melalui bertambahnya ragam topik (breadth) dan kedalaman keterbukaan diri (depth); dan (3) Skema dengan (b) struktur kognitif hasil pengalaman terdahulu yang memudahkan individu mengasimilasi informasi baru yang relevan."
   },
   {
     "id": "FSIK4107-02",
     "number": 2,
     "module": "Modul 1: Ruang Lingkup Psikologi Komunikasi",
-    "prompt": "Dalam kajian psikologi komunikasi, komunikasi dinyatakan efektif apabila pesan yang disampaikan mampu menimbulkan kesamaan makna sekaligus perubahan perilaku atau sikap komunikan. Manakah skenario di sekolah berikut yang paling mencerminkan efektivitas komunikasi tersebut?",
+    "prompt": "Cermati pasangan konsep pada Kolom I dan penjelasan/fungsinya pada Kolom II berikut:\n\nKolom I:\n(1) Skema\n(2) Berpikir divergen\n(3) Spiral of Silence\n\nKolom II:\n(a) menjelaskan bahwa orang yang merasa pendapatnya minoritas cenderung memilih diam demi menghindari pengucilan sosial\n(b) struktur kognitif hasil pengalaman terdahulu yang memudahkan individu mengasimilasi informasi baru yang relevan\n(c) proses berpikir kreatif yang mengeksplorasi beragam kemungkinan solusi dari satu titik persoalan terbuka\n\nPasangan konsep dan penjelasan yang paling tepat adalah ...",
     "options": {
-      "A": "Kepala sekolah menempelkan poster tata tertib berukuran besar tanpa diskusi lanjutan",
-      "B": "Guru membacakan pengumuman upacara selama lima menit sementara siswa tetap berbincang",
-      "C": "Sekolah membagikan brosur kegiatan ekstrakurikuler di gerbang tanpa memantau tingkat partisipasi",
-      "D": "Orang tua menerima pesan siaran WhatsApp sekolah dan hanya membalas dengan tanda baca singkat",
-      "E": "Setelah dialog empatik bersama guru, siswa yang sering terlambat menyusun jadwal bangun pagi dan konsisten datang tepat waktu"
+      "A": "(1)–(a), (2)–(b), dan (3)–(c)",
+      "B": "(1)–(a), (2)–(c), dan (3)–(b)",
+      "C": "(1)–(b), (2)–(a), dan (3)–(c)",
+      "D": "(1)–(c), (2)–(a), dan (3)–(b)",
+      "E": "(1)–(b), (2)–(c), dan (3)–(a)"
     },
     "correctAnswer": "E",
-    "explanation": "Efektivitas komunikasi dalam perspektif psikologis ditandai oleh tercapainya pemahaman bersama, kesenangan psikologis, hubungan yang membaik, serta tindakan nyata."
+    "explanation": "Pasangan yang tepat: (1) Skema dengan (b) struktur kognitif hasil pengalaman terdahulu yang memudahkan individu mengasimilasi informasi baru yang relevan; (2) Berpikir divergen dengan (c) proses berpikir kreatif yang mengeksplorasi beragam kemungkinan solusi dari satu titik persoalan terbuka; dan (3) Spiral of Silence dengan (a) menjelaskan bahwa orang yang merasa pendapatnya minoritas cenderung memilih diam demi menghindari pengucilan sosial."
   },
   {
     "id": "FSIK4107-03",
@@ -37,11 +37,11 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "module": "Modul 1: Ruang Lingkup Psikologi Komunikasi",
     "prompt": "Pendekatan mekanistis sering keliru menyamakan manusia dengan mesin pengirim-penerima sinyal yang pasif. Mengapa pendekatan psikologi komunikasi menolak pandangan tersebut?",
     "options": {
-      "A": "Karena komunikasi manusia hanya terjadi secara tatap muka tanpa bantuan media",
-      "B": "Karena setiap pesan selalu bersifat objektif dan bermakna tunggal bagi semua penerima",
+      "A": "Karena komunikasi manusia hanya terjadi secara tatap muka tanpa bantuan media, berdasarkan pendekatan tekstual tanpa dialog kontekstual",
+      "B": "Karena setiap pesan umumnya bersifat objektif dan bermakna tunggal bagi sebagian besar penerima, sesuai pola penyampaian satu arah dalam kajian formal",
       "C": "Karena manusia menafsirkan stimulus secara aktif berdasarkan pengalaman, kebutuhan, dan struktur kognitifnya",
-      "D": "Karena teknologi informasi telah menghapus kebutuhan terhadap bahasa nonverbal dalam dialog",
-      "E": "Karena pesan verbal tidak pernah dipengaruhi oleh konteks budaya maupun status sosial"
+      "D": "Karena teknologi informasi telah menghapus kebutuhan terhadap bahasa nonverbal dalam dialog, dengan mengutamakan keseragaman pemahaman secara formal",
+      "E": "Karena pesan verbal jarang dipengaruhi oleh konteks budaya maupun status sosial, untuk mempertahankan keteraturan penyampaian pesan resmi"
     },
     "correctAnswer": "C",
     "explanation": "Dalam psikologi komunikasi, manusia bukanlah penerima pasif melainkan pengolah informasi aktif yang memaknai pesan melalui saringan pengalaman dan kondisi psikologisnya."
@@ -53,7 +53,7 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "prompt": "Ketika dua guru mendiskusikan kebijakan asesmen baru, guru A menyimpulkan kebijakan itu membebani administrasi sedangkan guru B melihatnya sebagai peluang perbaikan mutu. Perbedaan reaksi ini paling tepat dijelaskan melalui konsep ...",
     "options": {
       "A": "frame of reference dan field of experience yang berbeda pada tiap individu",
-      "B": "kapasitas memori jangka pendek yang sama pada semua orang dewasa",
+      "B": "kapasitas memori jangka pendek yang sama pada sebagian besar orang dewasa",
       "C": "keseragaman alat indra manusia dalam menangkap gelombang suara",
       "D": "hukum akustik ruangan yang mengurangi kejernihan bunyi vokal",
       "E": "struktur tata bahasa formal yang digunakan dalam dokumen surat edaran"
@@ -65,16 +65,16 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "id": "FSIK4107-05",
     "number": 5,
     "module": "Modul 1: Ruang Lingkup Psikologi Komunikasi",
-    "prompt": "Sebuah kampanye sekolah sehat menekankan slogan \"Cinta Diri, Pilih Jajanan Bergizi\" disertai testimoni siswa yang lebih bugar saat berolahraga. Menurut fungsi psikologis komunikasi, pesan ini terutama bertujuan membangkitkan ...",
+    "prompt": "Cermati pasangan konsep pada Kolom I dan penjelasan/fungsinya pada Kolom II berikut:\n\nKolom I:\n(1) Spiral of Silence\n(2) Agenda Setting\n(3) Jaringan all-channel\n\nKolom II:\n(a) menjelaskan bahwa penonjolan isu oleh media membentuk persepsi khalayak tentang topik apa yang dianggap paling penting\n(b) memungkinkan partisipasi setara, umpan balik cepat, dan kolaborasi gagasan yang lebih unggul untuk pemecahan masalah kompleks\n(c) menjelaskan bahwa orang yang merasa pendapatnya minoritas cenderung memilih diam demi menghindari pengucilan sosial\n\nPasangan konsep dan penjelasan yang paling tepat adalah ...",
     "options": {
-      "A": "kepatuhan mekanis melalui ancaman sanksi administratif yang kaku",
-      "B": "ketergantungan siswa terhadap pengawasan petugas kantin setiap waktu",
-      "C": "kebingungan kognitif agar siswa mengabaikan informasi gizi dari pihak luar",
-      "D": "sikap afektif dan dorongan motivasional intrinsik agar siswa mengubah kebiasaan secara sadar",
-      "E": "penolakan kolektif terhadap seluruh program pembiasaan sekolah dasar"
+      "A": "(1)–(a), (2)–(b), dan (3)–(c)",
+      "B": "(1)–(a), (2)–(c), dan (3)–(b)",
+      "C": "(1)–(b), (2)–(a), dan (3)–(c)",
+      "D": "(1)–(c), (2)–(a), dan (3)–(b)",
+      "E": "(1)–(b), (2)–(c), dan (3)–(a)"
     },
     "correctAnswer": "D",
-    "explanation": "Komunikasi persuasif yang menyentuh nilai diri dan manfaat nyata menumbuhkan afeksi positif serta motivasi internal untuk bertindak."
+    "explanation": "Pasangan yang tepat: (1) Spiral of Silence dengan (c) menjelaskan bahwa orang yang merasa pendapatnya minoritas cenderung memilih diam demi menghindari pengucilan sosial; (2) Agenda Setting dengan (a) menjelaskan bahwa penonjolan isu oleh media membentuk persepsi khalayak tentang topik apa yang dianggap paling penting; dan (3) Jaringan all-channel dengan (b) memungkinkan partisipasi setara, umpan balik cepat, dan kolaborasi gagasan yang lebih unggul untuk pemecahan masalah kompleks."
   },
   {
     "id": "FSIK4107-06",
@@ -82,11 +82,11 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "module": "Modul 2: Karakteristik Manusia Komunikan",
     "prompt": "Dalam perspektif psikoanalisis Freud, seorang siswa yang merasa kesal ditegur guru di depan kelas justru membanting kotak pensilnya saat pulang ke rumah. Mekanisme pertahanan ego yang ditunjukkan siswa tersebut adalah ...",
     "options": {
-      "A": "sublimasi karena menyalurkan kemarahan ke dalam karya seni yang bermanfaat",
+      "A": "sublimasi karena menyalurkan kemarahan ke dalam karya seni yang bermanfaat, dengan mengutamakan keseragaman pemahaman secara formal",
       "B": "displacement karena mengalihkan luapan emosi dari figur berwenang ke objek yang lebih aman",
       "C": "rasionalisasi karena membuat alasan logis untuk membenarkan keterlambatan",
       "D": "proyeksi karena menuduh teman sekelasnya memiliki sifat pemarah",
-      "E": "kompensasi karena berusaha menonjolkan prestasi olahraga untuk menutupi nilai rendah"
+      "E": "kompensasi karena berusaha menonjolkan prestasi olahraga untuk menutupi nilai rendah, sesuai pola penyampaian satu arah dalam kajian formal"
     },
     "correctAnswer": "B",
     "explanation": "Displacement terjadi ketika dorongan agresi atau emosi diarahkan kepada objek pengganti yang dianggap tidak membahayakan diri individu."
@@ -95,31 +95,31 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "id": "FSIK4107-07",
     "number": 7,
     "module": "Modul 2: Karakteristik Manusia Komunikan",
-    "prompt": "Teori belajar sosial (social learning) menyatakan bahwa perilaku komunikan tidak semata dibentuk oleh penguatan langsung, melainkan juga oleh pengamatan terhadap model. Implikasi paling tepat bagi guru dalam membangun budaya komunikasi santun di kelas adalah ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Psikologi Komunikasi:\n(1) Kebingungan kognitif agar siswa mengabaikan informasi gizi dari pihak luar.\n(2) Penetrasi sosial menggambarkan perkembangan keakraban hubungan melalui bertambahnya ragam topik (breadth) dan kedalaman keterbukaan diri (depth).\n(3) Menurut pendekatan psikologi humanistik, seorang siswa enggan berbicara atau bertanya dalam diskusi kelas meskipun ia sebenarnya menguasai materi karena otak manusia tidak mampu menyimpan informasi verbal dan visual secara bersamaan.\n(4) Dalam hierarki kebutuhan Maslow dan perspektif humanistik, terciptanya rasa aman psikologis menjadi prasyarat bagi seseorang untuk mengekspresikan potensi dirinya.\n\nPernyataan yang BENAR dan sesuai konsep materi ditunjukkan oleh nomor ...",
     "options": {
-      "A": "membagikan lembar aturan sopan santun untuk dihafal siswa sebelum ujian akhir",
-      "B": "memberikan teguran keras setiap kali siswa lupa mengucapkan kata permisi",
-      "C": "mengurangi sesi diskusi kelompok agar potensi perbedaan pendapat tidak muncul",
-      "D": "menyerahkan pembinaan etika komunikasi sepenuhnya kepada orang tua di rumah",
-      "E": "secara konsisten mencontohkan tutur kata empatik, mendengarkan aktif, dan menghargai pendapat siswa saat berinteraksi"
+      "A": "(1) dan (2)",
+      "B": "(1) dan (3)",
+      "C": "(1), (2), dan (3)",
+      "D": "(2), (3), dan (4)",
+      "E": "(2) dan (4)"
     },
     "correctAnswer": "E",
-    "explanation": "Pemodelan (observational learning) menuntut figur otoritas menunjukkan perilaku komunikasi nyata yang dapat ditiru dan diinternalisasi oleh peserta didik."
+    "explanation": "Pernyataan yang benar yaitu (2) keakraban antarindividu tumbuh ketika jumlah topik yang dibahas meluas (breadth) dan tingkat keterbukaan personal makin dalam (depth); (4) tanpa rasa aman dari ejekan atau ancaman, individu cenderung menahan diri dan belum berani mengaktualisasikan gagasan. Sebaliknya, yang keliru adalah (1) efek pesan psikologis yang sehat bukan menciptakan kebingungan kognitif, melainkan meningkatkan pemahaman dan kesadaran perilaku sehat; (3) dual Coding Theory justru membuktikan otak mampu memproses jalur verbal dan visual sekaligus; keengganan berbicara dalam perspektif humanistik berakar pada rasa tidak aman atau takut dipermalukan."
   },
   {
     "id": "FSIK4107-08",
     "number": 8,
     "module": "Modul 2: Karakteristik Manusia Komunikan",
-    "prompt": "Menurut pendekatan psikologi humanistik, mengapa seorang siswa enggan berbicara atau bertanya dalam diskusi kelas meskipun ia sebenarnya menguasai materi?",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Psikologi Komunikasi:\n(1) Kontradiksi terjadi saat pesan nonverbal berlawanan dengan pesan verbal; audiens umumnya lebih mempercayai petunjuk nonverbal yang spontan.\n(2) Komunikasi persuasif yang menyentuh nilai diri dan manfaat nyata menumbuhkan afeksi positif serta motivasi internal untuk bertindak.\n(3) Jaringan all-channel memungkinkan partisipasi setara, umpan balik cepat, dan kolaborasi gagasan yang lebih unggul untuk pemecahan masalah kompleks.\n(4) Menurut pendekatan psikologi humanistik, seorang siswa enggan berbicara atau bertanya dalam diskusi kelas meskipun ia sebenarnya menguasai materi karena otak manusia tidak mampu menyimpan informasi verbal dan visual secara bersamaan.\n\nPernyataan yang BENAR dan sesuai konsep materi ditunjukkan oleh nomor ...",
     "options": {
-      "A": "Karena kapasitas paru-paru siswa sekolah dasar belum cukup untuk berbicara lantang",
-      "B": "Karena pendekatan humanistik menganggap manusia hanya digerakkan oleh insting biologis dasar",
-      "C": "Karena kebutuhan akan rasa aman (safety needs) dan penghargaan diri terancam oleh risiko diejek atau disalahkan",
-      "D": "Karena seluruh materi pelajaran eksakta tidak memerlukan interaksi sosial sama sekali",
-      "E": "Karena otak manusia tidak mampu menyimpan informasi verbal dan visual secara bersamaan"
+      "A": "(1) dan (2)",
+      "B": "(1) dan (3)",
+      "C": "(1), (2), dan (3)",
+      "D": "(2) dan (4)",
+      "E": "(2), (3), dan (4)"
     },
     "correctAnswer": "C",
-    "explanation": "Dalam hierarki kebutuhan Maslow dan perspektif humanistik, terciptanya rasa aman psikologis menjadi prasyarat bagi seseorang untuk mengekspresikan potensi dirinya."
+    "explanation": "Pernyataan yang benar yaitu (1) ekspresi wajah, nada suara, dan postur tubuh sulit direkayasa sepenuhnya sehingga pendengar menjadikannya rujukan keaslian maksud komunikator; (2) pesan yang relevan dengan nilai personal pendengar membangkitkan keterlibatan batin dan dorongan tindakan sukarela; (3) pada jaringan semua saluran (all-channel), setiap anggota berkomunikasi langsung satu sama lain tanpa terpusat pada satu simpul. Sebaliknya, yang keliru adalah (4) dual Coding Theory justru membuktikan otak mampu memproses jalur verbal dan visual sekaligus; keengganan berbicara dalam perspektif humanistik berakar pada rasa tidak aman atau takut dipermalukan."
   },
   {
     "id": "FSIK4107-09",
@@ -129,7 +129,7 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "options": {
       "A": "disonansi kognitif karena adanya ketidakselarasan antara pengetahuan dan perilaku nyata",
       "B": "adaptasi sensorik akibat kelelahan penglihatan di ruang kelas",
-      "C": "amnesia selektif terhadap seluruh teori pedagogik yang pernah dipelajari",
+      "C": "amnesia selektif terhadap berbagai teori pedagogik yang pernah dipelajari",
       "D": "katarsis emosional setelah menyampaikan materi pelajaran secara tuntas",
       "E": "kondisioning klasik antara bunyi bel sekolah dan motivasi mengajar"
     },
@@ -140,31 +140,31 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "id": "FSIK4107-10",
     "number": 10,
     "module": "Modul 2: Karakteristik Manusia Komunikan",
-    "prompt": "Seorang pembicara seminar pendidikan menggunakan analogi permainan tradisional yang akrab bagi peserta guru daerah agar konsep kurikulum baru mudah dipahami. Upaya ini selaras dengan prinsip komunikan kognitif yaitu ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Psikologi Komunikasi:\n(1) Jaringan all-channel memungkinkan partisipasi setara, umpan balik cepat, dan kolaborasi gagasan yang lebih unggul untuk pemecahan masalah kompleks.\n(2) Jarak kekuasaan formal yang melarang orang tua menyampaikan keluhan pribadi.\n(3) Public Persona karena merupakan citra resmi yang dibuat untuk acara seremonial sekolah.\n(4) Segera membubarkan kelompok karena menganggap konflik berarti kegagalan permanen.\n\nPernyataan yang TIDAK TEPAT atau keliru ditunjukkan oleh nomor ...",
     "options": {
-      "A": "menghindari penggunaan contoh konkret agar diskusi tetap bersifat abstrak",
-      "B": "menggantikan proses berpikir kritis dengan pengulangan stimulus mekanis tanpa makna",
-      "C": "memicu represi psikologis agar peserta melupakan pengalaman mengajar sebelumnya",
-      "D": "mengaktifkan skema (schema) pengetahuan lama untuk mengaitkan dan memaknai informasi baru",
-      "E": "membatasi peran peserta hanya sebagai pencatat pasif tanpa refleksi"
+      "A": "(1) dan (2)",
+      "B": "(1) dan (3)",
+      "C": "(2) dan (4)",
+      "D": "(2), (3), dan (4)",
+      "E": "(1), (2), dan (3)"
     },
     "correctAnswer": "D",
-    "explanation": "Skema merupakan struktur kognitif hasil pengalaman terdahulu yang memudahkan individu mengasimilasi informasi baru yang relevan."
+    "explanation": "Pernyataan yang keliru adalah (2) komunikasi sekolah yang humanis memperkecil jarak psikologis agar orang tua nyaman berdialog tentang perkembangan anaknya; (3) citra seremonial bukan konsep perilaku nonverbal yang membahas pesan spontan berlawanan dengan ucapan lisan; (4) dalam dinamika kelompok (seperti fase storming Tuckman), konflik ide bersifat wajar dan justru dapat memperkaya solusi bila dikelola konstruktif. Sebaliknya, pernyataan yang tepat yaitu (1) pada jaringan semua saluran (all-channel), setiap anggota berkomunikasi langsung satu sama lain tanpa terpusat pada satu simpul."
   },
   {
     "id": "FSIK4107-11",
     "number": 11,
     "module": "Modul 3: Sistem Komunikasi Intrapersonal (Sensasi & Persepsi)",
-    "prompt": "Saat rapat sekolah berlangsung di dekat lapangan yang ramai, seorang guru tetap mampu menangkap suara kepala sekolah dengan jelas sambil mengabaikan sorak siswa di luar. Fenomena psikologis ini menunjukkan kerja ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Psikologi Komunikasi:\n(1) Berpikir divergen merupakan proses berpikir kreatif yang mengeksplorasi beragam kemungkinan solusi dari satu titik persoalan terbuka.\n(2) Teori interferensi dan konsolidasi menjelaskan bahwa latihan berjeda menekan gangguan antarmateri dan memperkuat jejak ingatan jangka panjang.\n(3) Jalur mekanistis melalui ujian tertulis wajib setiap akhir minggu.\n(4) Hambatan semantik karena makna kata tidak dapat diukur dengan angka pasti.\n\nPernyataan yang BENAR dan sesuai konsep materi ditunjukkan oleh nomor ...",
     "options": {
-      "A": "kebutaan inatensional terhadap informasi visual di papan tulis",
-      "B": "perhatian selektif (selective attention) yang menyaring stimulus relevan dari kebisingan latar",
-      "C": "gangguan persepsi akibat kelelahan saraf pendengaran secara permanen",
-      "D": "penurunan ambang sensasi sehingga semua bunyi terdengar dengan intensitas sama",
-      "E": "halusinasi auditorik yang dipicu oleh kecemasan menghadapi evaluasi kinerja"
+      "A": "(1) dan (3)",
+      "B": "(1) dan (2)",
+      "C": "(2) dan (4)",
+      "D": "(1), (2), dan (3)",
+      "E": "(2), (3), dan (4)"
     },
     "correctAnswer": "B",
-    "explanation": "Perhatian selektif memungkinkan individu memfokuskan kesadaran pada stimulus yang dianggap penting atau bermakna sambil menyaring stimulus lain."
+    "explanation": "Pernyataan yang benar yaitu (1) guilford mendefinisikan berpikir divergen sebagai kemampuan menjangkau banyak alternatif ide baru, tidak terpaku pada satu jawaban tunggal; (2) jeda belajar (spaced practice) memberi waktu bagi proses konsolidasi sinaptik di otak sehingga ingatan tidak saling tumpang tindih. Sebaliknya, yang keliru adalah (3) elaboration Likelihood Model membedakan jalur pemrosesan sentral (argumen mendalam) dan jalur perifer (petunjuk permukaan), bukan ujian mekanistis mingguan; (4) keraguan membalas pesan secara rasional akibat tekanan atau ketakutan penolakan lebih berkaitan dengan kecemasan komunikasi atau penghindaran sosial, bukan semata hambatan semantik kata."
   },
   {
     "id": "FSIK4107-12",
@@ -172,11 +172,11 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "module": "Modul 3: Sistem Komunikasi Intrapersonal (Sensasi & Persepsi)",
     "prompt": "Dalam penyusunan media presentasi pembelajaran, guru mengelompokkan ikon materi yang saling berkaitan dalam kotak bingkai berdekatan. Penerapan hukum persepsi Gestalt yang tepat pada tindakan guru tersebut adalah ...",
     "options": {
-      "A": "prinsip repetisi pasif dengan menuliskan seluruh paragraf buku teks di layar",
-      "B": "prinsip penutupan (closure) dengan menghapus sebagian besar huruf pada kata kunci",
-      "C": "prinsip kontras ekstrem menggunakan lima warna mencolok pada setiap kalimat",
+      "A": "prinsip repetisi pasif dengan menuliskan berbagai paragraf buku teks di layar, dengan mengutamakan keseragaman pemahaman secara formal",
+      "B": "prinsip penutupan (closure) dengan menghapus sebagian besar huruf pada kata kunci, sesuai pola penyampaian satu arah dalam kajian formal",
+      "C": "prinsip kontras ekstrem menggunakan lima warna mencolok pada setiap kalimat, berdasarkan pendekatan tekstual tanpa dialog kontekstual",
       "D": "prinsip ilusi optik untuk menguji ketajaman penglihatan siswa kelas tinggi",
-      "E": "prinsip kedekatan (proximity) yang membuat elemen berdekatan dipersepsikan sebagai satu kesatuan kelompok"
+      "E": "prinsip kedekatan yang membuat elemen berdekatan dipersepsikan sebagai satu kesatuan kelompok"
     },
     "correctAnswer": "E",
     "explanation": "Hukum proximity dalam psikologi Gestalt menyatakan bahwa objek-objek yang letaknya berdekatan cenderung dipersepsikan sebagai satu kesatuan yang bermakna."
@@ -189,7 +189,7 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "options": {
       "A": "keterbatasan alat indra pendengaran dalam membedakan frekuensi vokal tinggi",
       "B": "kerusakan kualitas suara jaringan seluler yang memotong bagian akhir kalimat",
-      "C": "persepsi sosial yang dipengaruhi oleh set mental (perceptual set) dan pengalaman masa lalu",
+      "C": "persepsi sosial yang dipengaruhi oleh set mental dan pengalaman masa lalu",
       "D": "penggunaan kosakata ilmiah yang tidak lazim dalam komunikasi sehari-hari",
       "E": "perbedaan zona waktu yang mengacaukan jadwal percakapan telepon"
     },
@@ -215,16 +215,16 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "id": "FSIK4107-15",
     "number": 15,
     "module": "Modul 3: Sistem Komunikasi Intrapersonal (Sensasi & Persepsi)",
-    "prompt": "Untuk mengatasi efek kejenuhan sensorik dan menurunnya fokus siswa setelah 40 menit mendengarkan penjelasan lisan, strategi komunikasi instruksional yang paling sesuai dengan faktor situasional penarik perhatian adalah ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Psikologi Komunikasi:\n(1) Pemodelan (observational learning) menuntut figur otoritas menunjukkan perilaku komunikasi nyata yang dapat ditiru dan diinternalisasi oleh peserta didik.\n(2) Substitusi karena menggantikan kalimat panjang dengan isyarat diam.\n(3) Agenda Setting menjelaskan bahwa penonjolan isu oleh media membentuk persepsi khalayak tentang topik apa yang dianggap paling penting.\n(4) Kebingungan kognitif agar siswa mengabaikan informasi gizi dari pihak luar.\n\nPernyataan yang BENAR dan sesuai konsep materi ditunjukkan oleh nomor ...",
     "options": {
-      "A": "mempertahankan volume suara datar agar suasana kelas tetap tenang dan sunyi",
-      "B": "menambah jumlah halaman tugas menyalin agar perhatian terpusat pada buku",
-      "C": "meminta siswa menutup mata selama sepuluh menit sambil menghafal catatan",
-      "D": "menghadirkan variasi stimulus berupa gerakan, perubahan intonasi, serta demonstrasi alat peraga konkret",
-      "E": "mematikan lampu kelas seluruhnya tanpa menyediakan media visual pengganti"
+      "A": "(1) dan (2)",
+      "B": "(2) dan (4)",
+      "C": "(1), (2), dan (3)",
+      "D": "(1) dan (3)",
+      "E": "(2), (3), dan (4)"
     },
     "correctAnswer": "D",
-    "explanation": "Faktor eksternal penarik perhatian meliputi gerakan, kebaruan, kontras, dan intensitas stimulus yang mampu menyegarkan kembali fokus komunikan."
+    "explanation": "Pernyataan yang benar yaitu (1) menurut Bandura, pembelajar meniru perilaku model nyata jauh lebih kuat ketimbang nasihat verbal yang bertentangan dengan tindakan modelnya; (3) media tidak selalu menentukan apa yang harus dipikirkan publik, tetapi sangat memengaruhi topik mana yang dipandang mendesak untuk dipikirkan. Sebaliknya, yang keliru adalah (2) pesan nonverbal yang bertentangan dengan kalimat verbal (misalnya tersenyum tegang sambil berkata baik-baik saja) disebut kontradiksi, bukan substitusi; (4) efek pesan psikologis yang sehat bukan menciptakan kebingungan kognitif, melainkan meningkatkan pemahaman dan kesadaran perilaku sehat."
   },
   {
     "id": "FSIK4107-16",
@@ -233,8 +233,8 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "prompt": "Seorang guru memberikan 15 istilah baru secara beruntun tanpa jeda pengelompokan sehingga sebagian besar siswa hanya mengingat tiga istilah pertama dan dua istilah terakhir. Dalam psikologi memori, pola lupa di bagian tengah tersebut dikenal sebagai ...",
     "options": {
       "A": "amnesia retrograd akibat cedera fisik pada otak",
-      "B": "serial position effect (efek primasi dan resensi)",
-      "C": "ingatan fotografis yang bertahan pada semua usia anak",
+      "B": "serial position effect",
+      "C": "ingatan fotografis yang bertahan pada sebagian besar usia anak",
       "D": "transfer positif antarmata pelajaran eksakta dan sosial",
       "E": "metakognisi tinggi yang menyaring informasi tidak penting"
     },
@@ -245,31 +245,31 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "id": "FSIK4107-17",
     "number": 17,
     "module": "Modul 4: Sistem Komunikasi Intrapersonal (Memori & Berpikir)",
-    "prompt": "Untuk membantu siswa SD mengingat urutan delapan planet dalam tata surya beserta karakteristiknya secara jangka panjang, teknik pengodean memori yang paling efektif diterapkan guru adalah ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Psikologi Komunikasi:\n(1) Psikologi komunikasi menelaah bagaimana faktor kejiwaan (emosi, persepsi, dan sikap) dalam diri komunikator dan komunikan memengaruhi pemaknaan dan reaksi terhadap pesan.\n(2) Menurut pendekatan psikologi humanistik, seorang siswa enggan berbicara atau bertanya dalam diskusi kelas meskipun ia sebenarnya menguasai materi karena otak manusia tidak mampu menyimpan informasi verbal dan visual secara bersamaan.\n(3) Menurut model motivasi proteksi dan temuan fear appeal, pesan ancaman hanya efektif apabila diimbangi rasa percaya diri dan panduan tindakan konkret (efficacy) yang mudah dilakukan.\n(4) Jarak kekuasaan formal yang melarang orang tua menyampaikan keluhan pribadi.\n\nPernyataan yang TIDAK TEPAT atau keliru ditunjukkan oleh nomor ...",
     "options": {
-      "A": "meminta siswa membaca daftar nama planet dalam hati sebanyak satu kali tanpa catatan",
-      "B": "memisahkan nama planet dari gambar visualnya agar tidak membebani ingatan",
-      "C": "memberikan tes dadakan berulang tanpa menjelaskan hubungan antarinformasi",
-      "D": "membacakan seluruh bab buku teks dengan kecepatan tinggi menjelang bel pulang",
-      "E": "mengajarkan jembatan keledai (mnemonik) bermakna disertai asosiasi visual dan cerita"
+      "A": "(1) dan (2)",
+      "B": "(1) dan (3)",
+      "C": "(1), (2), dan (3)",
+      "D": "(2), (3), dan (4)",
+      "E": "(2) dan (4)"
     },
     "correctAnswer": "E",
-    "explanation": "Elaborative rehearsal seperti mnemonik dan asosiasi visual memperkuat perpindahan informasi dari memori jangka pendek ke memori jangka panjang."
+    "explanation": "Pernyataan yang keliru adalah (2) dual Coding Theory justru membuktikan otak mampu memproses jalur verbal dan visual sekaligus; keengganan berbicara dalam perspektif humanistik berakar pada rasa tidak aman atau takut dipermalukan; (4) komunikasi sekolah yang humanis memperkecil jarak psikologis agar orang tua nyaman berdialog tentang perkembangan anaknya. Sebaliknya, pernyataan yang tepat yaitu (1) makna pesan tidak lahir di ruang hampa, melainkan disaring oleh keadaan psikologis, kebutuhan, dan latar pengalaman pelakunya; (3) ancaman tanpa solusi praktis justru memicu mekanisme penyangkalan; hadirnya panduan aksi dan rasa mampu mendorong perilaku pencegahan."
   },
   {
     "id": "FSIK4107-18",
     "number": 18,
     "module": "Modul 4: Sistem Komunikasi Intrapersonal (Memori & Berpikir)",
-    "prompt": "Dalam diskusi pemecahan masalah sampah plastik di sekolah, guru meminta kelompok siswa menghasilkan sebanyak mungkin ide pemanfaatan botol bekas yang tidak lazim sebelum menyeleksi satu ide terbaik. Tahap awal curah gagasan tersebut melatih tipe berpikir ...",
+    "prompt": "Cermati dua pernyataan berikut pada materi Psikologi Komunikasi:\nPernyataan: Penetrasi sosial menggambarkan perkembangan keakraban hubungan melalui bertambahnya ragam topik (breadth) dan kedalaman keterbukaan diri (depth).\nAlasan: Dalam hierarki kebutuhan Maslow dan perspektif humanistik, terciptanya rasa aman psikologis menjadi prasyarat bagi seseorang untuk mengekspresikan potensi dirinya.\n\nAnalisis hubungan kebenaran antara Pernyataan dan Alasan di atas adalah ...",
     "options": {
-      "A": "berpikir autistik yang memutus hubungan antara imajinasi dan realitas lingkungan",
-      "B": "berpikir konvergen yang sejak awal membatasi jawaban hanya pada satu prosedur baku",
-      "C": "berpikir divergen yang menekankan kelancaran, keluwesan, dan keaslian alternatif gagasan",
-      "D": "pengulangan hafalan mekanis atas definisi daur ulang dalam kamus",
-      "E": "penalaran deduktif tunggal untuk menguji kebenaran satu rumus matematika"
+      "A": "Pernyataan benar, Alasan benar, dan keduanya menunjukkan hubungan sebab-akibat",
+      "B": "Pernyataan benar dan Alasan salah",
+      "C": "Pernyataan benar, Alasan benar, tetapi keduanya tidak menunjukkan hubungan sebab-akibat",
+      "D": "Pernyataan salah dan Alasan benar",
+      "E": "Pernyataan dan Alasan keduanya salah"
     },
     "correctAnswer": "C",
-    "explanation": "Berpikir divergen merupakan proses berpikir kreatif yang mengeksplorasi beragam kemungkinan solusi dari satu titik persoalan terbuka."
+    "explanation": "Pernyataan pertama benar karena penetrasi sosial memang berkembang seiring meluasnya topik (breadth) dan mendalamnya keterbukaan diri (depth). Pernyataan alasan juga benar sebab rasa aman psikologis Maslow merupakan prasyarat keberanian berekspresi. Namun keduanya membahas dua teori komunikasi berbeda sehingga tidak membentuk hubungan sebab-akibat langsung."
   },
   {
     "id": "FSIK4107-19",
@@ -279,7 +279,7 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "options": {
       "A": "terjadinya bias pengambilan keputusan karena mengandalkan contoh yang paling mudah diingat daripada bukti representatif",
       "B": "meningkatnya ketepatan analisis statistik atas keseluruhan populasi siswa sekolah dasar",
-      "C": "hilangnya seluruh ingatan episodik tentang pengalaman mengajar selama bertahun-tahun",
+      "C": "hilangnya berbagai ingatan episodik tentang pengalaman mengajar selama bertahun-tahun",
       "D": "terbentuknya pola berpikir kritis yang menguji setiap variabel penelitian secara objektif",
       "E": "penguatan memori prosedural dalam menyusun perangkat asesmen kelas"
     },
@@ -290,16 +290,16 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "id": "FSIK4107-20",
     "number": 20,
     "module": "Modul 4: Sistem Komunikasi Intrapersonal (Memori & Berpikir)",
-    "prompt": "Mengapa materi pelajaran yang dipelajari siswa sebelum tidur atau dalam sesi berjeda (spaced practice) cenderung lebih mudah diingat daripada belajar maraton semalam suntuk (massed practice)?",
+    "prompt": "Cermati dua pernyataan berikut pada materi Psikologi Komunikasi:\nPernyataan: Segera membubarkan kelompok karena menganggap konflik berarti kegagalan permanen.\nAlasan: Saat motivasi dan kemampuan memproses pesan secara mendalam rendah, audiens lebih terpengaruh oleh petunjuk perifer seperti visual menarik atau slogan singkat.\n\nAnalisis hubungan kebenaran antara Pernyataan dan Alasan di atas adalah ...",
     "options": {
-      "A": "Karena belajar maraton mempercepat konsolidasi sinapsis pada memori episodik",
-      "B": "Karena memori kerja mampu menampung ratusan unit informasi baru secara bersamaan tanpa batas",
-      "C": "Karena otak menghentikan seluruh proses pengolahan informasi ketika seseorang tidur nyenyak",
-      "D": "Karena jeda waktu mengurangi interferensi antarinformasi dan memberi kesempatan konsolidasi memori",
-      "E": "Karena lupa hanya terjadi pada materi yang dipelajari dengan metode diskusi kelompok"
+      "A": "Pernyataan benar, Alasan benar, dan keduanya menunjukkan hubungan sebab-akibat",
+      "B": "Pernyataan benar, Alasan benar, tetapi keduanya tidak menunjukkan hubungan sebab-akibat",
+      "C": "Pernyataan benar dan Alasan salah",
+      "D": "Pernyataan salah dan Alasan benar",
+      "E": "Pernyataan dan Alasan keduanya salah"
     },
     "correctAnswer": "D",
-    "explanation": "Teori interferensi dan konsolidasi menjelaskan bahwa latihan berjeda menekan gangguan antarmateri dan memperkuat jejak ingatan jangka panjang."
+    "explanation": "Pernyataan pertama keliru karena konflik gagasan merupakan fase alami perkembangan kelompok yang perlu dikelola, bukan alasan membubarkan tim. Pernyataan alasan benar sesuai Elaboration Likelihood Model yang menyatakan motivasi rendah membuat individu mengandalkan petunjuk perifer seperti visual atau slogan singkat."
   },
   {
     "id": "FSIK4107-21",
@@ -308,8 +308,8 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "prompt": "Seorang siswa bercerita dengan nada lesu bahwa ia merasa tidak mampu mengikuti lomba menulis cerita. Respons komunikasi interpersonal guru yang paling mencerminkan sikap empati menurut prinsip efektivitas Devito adalah ...",
     "options": {
       "A": "\"Kamu pasti malas berlatih di rumah, makanya merasa tidak siap sekarang.\"",
-      "B": "\"Bapak mengerti kamu sedang merasa ragu menghadapi lomba ini; mari kita lihat bagian mana yang menurutmu paling sulit dan kita latih bersama.\"",
-      "C": "\"Tidak perlu dipikirkan, lomba itu memang hanya untuk siswa yang nilainya selalu sempurna.\"",
+      "B": "\"Bapak mengerti kamu sedang merasa ragu menghadapi lomba ini",
+      "C": "\"Tidak perlu dipikirkan, lomba itu memang hanya untuk siswa yang nilainya umumnya sempurna.\"",
       "D": "\"Seharusnya kamu bangga ditunjuk mewakili kelas, jangan banyak mengeluh di depan teman.\"",
       "E": "\"Baiklah, kalau begitu besok Bapak cari siswa lain saja yang lebih percaya diri.\""
     },
@@ -320,31 +320,31 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "id": "FSIK4107-22",
     "number": 22,
     "module": "Modul 5: Sistem Komunikasi Interpersonal",
-    "prompt": "Dalam teori Penetrasi Sosial (Social Penetration Theory), hubungan antara guru pembimbing dan orang tua siswa berangsur menjadi saling percaya setelah melalui komunikasi rutin dari topik umum hingga diskusi jujur mengenai hambatan belajar anak di rumah. Proses ini menggambarkan peningkatan ...",
+    "prompt": "Manakah di antara pernyataan berikut terkait materi Psikologi Komunikasi yang TIDAK TEPAT?",
     "options": {
-      "A": "stereotip budaya yang mempersempit topik pembicaraan di lingkungan sekolah",
-      "B": "jarak kekuasaan formal yang melarang orang tua menyampaikan keluhan pribadi",
-      "C": "komunikasi satu arah melalui pengumuman tertulis yang bersifat administratif",
-      "D": "sikap defensif kedua pihak untuk menutupi kelemahan masing-masing",
-      "E": "luas (breadth) dan kedalaman (depth) pengungkapan diri (self-disclosure)"
+      "A": "Skema merupakan struktur kognitif hasil pengalaman terdahulu yang memudahkan individu mengasimilasi informasi baru yang relevan.",
+      "B": "Komunikasi persuasif yang menyentuh nilai diri dan manfaat nyata menumbuhkan afeksi positif serta motivasi internal untuk bertindak.",
+      "C": "Berpikir divergen merupakan proses berpikir kreatif yang mengeksplorasi beragam kemungkinan solusi dari satu titik persoalan terbuka.",
+      "D": "Spiral of Silence menjelaskan bahwa orang yang merasa pendapatnya minoritas cenderung memilih diam demi menghindari pengucilan sosial.",
+      "E": "Jarak kekuasaan formal yang melarang orang tua menyampaikan keluhan pribadi."
     },
     "correctAnswer": "E",
-    "explanation": "Penetrasi sosial menggambarkan perkembangan keakraban hubungan melalui bertambahnya ragam topik (breadth) dan kedalaman keterbukaan diri (depth)."
+    "explanation": "Pilihan E keliru karena komunikasi sekolah yang humanis memperkecil jarak psikologis agar orang tua nyaman berdialog tentang perkembangan anaknya. Keempat pernyataan lainnya benar karena skema bertindak sebagai kerangka mental untuk menyusun, menafsirkan, dan mengingat pesan baru secara lebih cepat, pesan yang relevan dengan nilai personal pendengar membangkitkan keterlibatan batin dan dorongan tindakan sukarela, guilford mendefinisikan berpikir divergen sebagai kemampuan menjangkau banyak alternatif ide baru, tidak terpaku pada satu jawaban tunggal, dan noelle-Neumann menunjukkan rasa takut terisolasi dari kelompok mayoritas membuat suara minoritas makin jarang terdengar di ruang publik."
   },
   {
     "id": "FSIK4107-23",
     "number": 23,
     "module": "Modul 5: Sistem Komunikasi Interpersonal",
-    "prompt": "Berdasarkan konsep Johari Window, seorang guru sering berbicara terlalu cepat tanpa sadar sehingga membuat siswa bingung, padahal para siswa sudah menyadarinya. Area kesadaran diri guru tersebut berada pada kuadran ...",
+    "prompt": "Berikut ini merupakan pernyataan yang benar mengenai konsep Psikologi Komunikasi, KECUALI ...",
     "options": {
-      "A": "Open Area (Daerah Terbuka) karena guru dan siswa sama-sama membahasnya secara terbuka",
-      "B": "Hidden Area (Daerah Tersembunyi) karena guru sengaja menyembunyikan kemampuannya",
-      "C": "Blind Area (Daerah Buta) karena diketahui oleh orang lain tetapi tidak disadari oleh diri sendiri",
-      "D": "Unknown Area (Daerah Gelap) karena tidak ada satu pun pihak yang mengetahui kebiasaan itu",
-      "E": "Public Persona karena merupakan citra resmi yang dibuat untuk acara seremonial sekolah"
+      "A": "Skema merupakan struktur kognitif hasil pengalaman terdahulu yang memudahkan individu mengasimilasi informasi baru yang relevan.",
+      "B": "Komunikasi persuasif yang menyentuh nilai diri dan manfaat nyata menumbuhkan afeksi positif serta motivasi internal untuk bertindak.",
+      "C": "Public Persona karena merupakan citra resmi yang dibuat untuk acara seremonial sekolah.",
+      "D": "Berpikir divergen merupakan proses berpikir kreatif yang mengeksplorasi beragam kemungkinan solusi dari satu titik persoalan terbuka.",
+      "E": "Spiral of Silence menjelaskan bahwa orang yang merasa pendapatnya minoritas cenderung memilih diam demi menghindari pengucilan sosial."
     },
     "correctAnswer": "C",
-    "explanation": "Blind Area pada Johari Window berisi perilaku atau karakteristik individu yang disadari oleh orang lain tetapi belum disadari oleh dirinya sendiri; umpan balik dibutuhkan untuk memperkecil area ini."
+    "explanation": "Pilihan C keliru karena citra seremonial bukan konsep perilaku nonverbal yang membahas pesan spontan berlawanan dengan ucapan lisan. Keempat pernyataan lainnya benar karena skema bertindak sebagai kerangka mental untuk menyusun, menafsirkan, dan mengingat pesan baru secara lebih cepat, pesan yang relevan dengan nilai personal pendengar membangkitkan keterlibatan batin dan dorongan tindakan sukarela, guilford mendefinisikan berpikir divergen sebagai kemampuan menjangkau banyak alternatif ide baru, tidak terpaku pada satu jawaban tunggal, dan noelle-Neumann menunjukkan rasa takut terisolasi dari kelompok mayoritas membuat suara minoritas makin jarang terdengar di ruang publik."
   },
   {
     "id": "FSIK4107-24",
@@ -367,9 +367,9 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "module": "Modul 5: Sistem Komunikasi Interpersonal",
     "prompt": "Apa dampak psikologis utama dari \"disconfirming response\" seperti memotong pembicaraan siswa dan menatap ponsel ketika siswa sedang menyampaikan pendapat?",
     "options": {
-      "A": "Meningkatkan keberanian siswa untuk mengemukakan gagasan kritis pada pertemuan berikutnya",
+      "A": "Meningkatkan keberanian siswa untuk mengemukakan gagasan kritis pada pertemuan berikutnya, sesuai pola penyampaian satu arah dalam kajian formal",
       "B": "Memperkuat kejelasan umpan balik nonverbal positif di dalam ruang kelas",
-      "C": "Mempercepat tercapainya kesepakatan bersama antara guru dan seluruh peserta didik",
+      "C": "Mempercepat tercapainya kesepakatan bersama antara guru dan berbagai peserta didik",
       "D": "Menimbulkan perasaan diabaikan, tidak berharga, dan memutus kepercayaan dalam relasi interpersonal",
       "E": "Mengoptimalkan proses pengodean informasi jangka panjang dalam diri siswa"
     },
@@ -384,8 +384,8 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "options": {
       "A": "sinergi tim (team synergy) yang produktif dan partisipatif",
       "B": "groupthink yang menekan pemikiran kritis demi kesepakatan kelompok semata",
-      "C": "social loafing karena anggota tidak hadir dalam pertemuan rapat",
-      "D": "brainstorming terstruktur yang membuka ruang kritik konstruktif",
+      "C": "social loafing karena anggota tidak hadir dalam pertemuan rapat, sesuai pola penyampaian satu arah dalam kajian formal",
+      "D": "brainstorming terstruktur yang membuka ruang kritik konstruktif, dengan mengutamakan keseragaman pemahaman secara formal",
       "E": "diferensiasi peran fungsional dalam organisasi sekolah dasar"
     },
     "correctAnswer": "B",
@@ -397,9 +397,9 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "module": "Modul 6: Sistem Komunikasi Kelompok",
     "prompt": "Untuk mencegah munculnya gejala kemalasan sosial (social loafing) saat siswa bekerja dalam kelompok proyek beranggotakan enam orang, langkah rancangan komunikasi dan tugas yang paling tepat dilakukan guru adalah ...",
     "options": {
-      "A": "memberikan satu nilai kelompok yang sama persis tanpa memeriksa kontribusi individu",
-      "B": "mengganti seluruh tugas kelompok menjadi tugas menyalin catatan secara individual",
-      "C": "menunjuk hanya satu siswa paling pintar sebagai juru bicara dan penyusun seluruh laporan",
+      "A": "memberikan satu nilai kelompok yang sama persis tanpa memeriksa kontribusi individu, berdasarkan pendekatan tekstual tanpa dialog kontekstual",
+      "B": "mengalihkan sebagian besar tugas kelompok menjadi tugas menyalin catatan secara individual, sesuai pola penyampaian satu arah dalam kajian formal",
+      "C": "menunjuk hanya satu siswa paling pintar sebagai juru bicara dan penyusun berbagai laporan, dengan mengutamakan keseragaman pemahaman secara formal",
       "D": "melarang anggota kelompok saling berdiskusi selama jam pelajaran berlangsung",
       "E": "membagi ukuran kelompok lebih kecil dengan pembagian peran jelas serta akuntabilitas kontribusi tiap anggota"
     },
@@ -412,11 +412,11 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "module": "Modul 6: Sistem Komunikasi Kelompok",
     "prompt": "Menurut percobaan Asch tentang konformitas, seorang anggota kelompok cenderung mengikuti jawaban mayoritas yang jelas-jelas keliru apabila ia merasa sendirian. Cara paling efektif agar keberanian berpendapat rasional tetap terjaga dalam diskusi kelompok belajar adalah ...",
     "options": {
-      "A": "mewajibkan seluruh anggota menyetujui pendapat ketua kelompok sebelum diskusi dimulai",
-      "B": "memberikan sanksi pengurangan nilai bagi siswa yang mengajukan pertanyaan berbeda",
+      "A": "mewajibkan berbagai anggota menyetujui pendapat ketua kelompok sebelum diskusi dimulai, sesuai pola penyampaian satu arah dalam kajian formal",
+      "B": "memberikan sanksi pengurangan nilai bagi siswa yang mengajukan pertanyaan berbeda, dengan mengutamakan keseragaman pemahaman secara formal",
       "C": "menghadirkan budaya menghargai perbedaan argumen berbasis data dan menunjuk peran \"devil's advocate\" penguji asumsi",
-      "D": "menggunakan pemungutan suara terbuka di awal sebelum materi dibahas tuntas",
-      "E": "membatasi waktu berbicara hanya untuk anggota yang duduk di barisan depan"
+      "D": "menggunakan pemungutan suara terbuka di awal sebelum materi dibahas tuntas, berdasarkan pendekatan tekstual tanpa dialog kontekstual",
+      "E": "membatasi waktu berbicara hanya untuk anggota yang duduk di barisan depan, untuk mempertahankan keteraturan penyampaian pesan resmi"
     },
     "correctAnswer": "C",
     "explanation": "Kehadiran norma kelompok yang menghargai perbedaan berbasis bukti serta keberadaan pihak penguji asumsi memecah tekanan konformitas buta."
@@ -429,7 +429,7 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "options": {
       "A": "memfasilitasi dialog terbuka untuk mengklarifikasi peran, aturan main, dan mencari titik temu konstruktif",
       "B": "segera membubarkan kelompok karena menganggap konflik berarti kegagalan permanen",
-      "C": "mengabaikan seluruh keluhan anggota hingga konflik mereda dengan sendirinya tanpa kejelasan tugas",
+      "C": "mengabaikan berbagai keluhan anggota hingga konflik mereda dengan sendirinya tanpa kejelasan tugas",
       "D": "memihak salah satu kubu berdasarkan kedekatan personal di luar jam kerja",
       "E": "menunda rapat koordinasi selama satu semester penuh agar suasana kembali tenang"
     },
@@ -440,16 +440,16 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "id": "FSIK4107-30",
     "number": 30,
     "module": "Modul 6: Sistem Komunikasi Kelompok",
-    "prompt": "Mengapa jaringan komunikasi berbentuk roda (terpusat pada satu pemimpin) sering kurang efektif dibandingkan jaringan semua saluran (all-channel) dalam menyelesaikan masalah pembelajaran kompleks di forum KKG guru?",
+    "prompt": "Dari pernyataan-pernyataan tentang Psikologi Komunikasi berikut ini, manakah yang KELIRU atau tidak sesuai dengan prinsip BMP?",
     "options": {
-      "A": "Karena jaringan semua saluran melarang pertukaran pengalaman antarpeserta secara langsung",
-      "B": "Karena seluruh guru tidak memiliki latar belakang pendidikan yang sama untuk berdiskusi",
-      "C": "Karena jaringan roda hanya dapat digunakan pada komunikasi massa melalui televisi nasional",
-      "D": "Karena jaringan terpusat membebani satu pusat informasi dan membatasi arus gagasan kreatif langsung antaranggota",
-      "E": "Karena pesan tertulis dalam forum kelompok selalu menimbulkan kesalahpahaman semantik"
+      "A": "Skema merupakan struktur kognitif hasil pengalaman terdahulu yang memudahkan individu mengasimilasi informasi baru yang relevan.",
+      "B": "Komunikasi persuasif yang menyentuh nilai diri dan manfaat nyata menumbuhkan afeksi positif serta motivasi internal untuk bertindak.",
+      "C": "Berpikir divergen merupakan proses berpikir kreatif yang mengeksplorasi beragam kemungkinan solusi dari satu titik persoalan terbuka.",
+      "D": "Jalur mekanistis melalui ujian tertulis wajib setiap akhir minggu.",
+      "E": "Spiral of Silence menjelaskan bahwa orang yang merasa pendapatnya minoritas cenderung memilih diam demi menghindari pengucilan sosial."
     },
     "correctAnswer": "D",
-    "explanation": "Jaringan all-channel memungkinkan partisipasi setara, umpan balik cepat, dan kolaborasi gagasan yang lebih unggul untuk pemecahan masalah kompleks."
+    "explanation": "Pilihan D keliru karena elaboration Likelihood Model membedakan jalur pemrosesan sentral (argumen mendalam) dan jalur perifer (petunjuk permukaan), bukan ujian mekanistis mingguan. Keempat pernyataan lainnya benar karena skema bertindak sebagai kerangka mental untuk menyusun, menafsirkan, dan mengingat pesan baru secara lebih cepat, pesan yang relevan dengan nilai personal pendengar membangkitkan keterlibatan batin dan dorongan tindakan sukarela, guilford mendefinisikan berpikir divergen sebagai kemampuan menjangkau banyak alternatif ide baru, tidak terpaku pada satu jawaban tunggal, dan noelle-Neumann menunjukkan rasa takut terisolasi dari kelompok mayoritas membuat suara minoritas makin jarang terdengar di ruang publik."
   },
   {
     "id": "FSIK4107-31",
@@ -458,7 +458,7 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "prompt": "Dua narasumber menyampaikan materi pencegahan perundungan yang sama persis. Narasumber A dikenal sebagai praktisi psikolog anak yang ramah dan jujur, sedangkan narasumber B kurang menguasai data kasus serta tampak arogan. Narasumber A jauh lebih dipercaya karena unggul dalam dua komponen utama ethos (kredibilitas), yaitu ...",
     "options": {
       "A": "kekayaan materi dan popularitas di media hiburan",
-      "B": "keahlian (expertise) dan dapat dipercaya (trustworthiness)",
+      "B": "keahlian dan dapat dipercaya",
       "C": "ketegasan suara keras dan posisi duduk yang tinggi di panggung",
       "D": "kecepatan berbicara dan penggunaan istilah asing yang sulit dipahami",
       "E": "penampilan busana mewah tanpa penguasaan substansi materi"
@@ -476,7 +476,7 @@ export const FSIK4107_QUESTIONS: Question[] = [
       "B": "pengulangan instruksi dengan nada tinggi sepanjang sesi sosialisasi",
       "C": "penggunaan poster medis berbahasa Latin tanpa penjelasan lisan",
       "D": "sikap menjaga jarak kaku agar warga merasa segan untuk mengajukan pertanyaan",
-      "E": "kesamaan (similarity) dan kedekatan emosional (liking) yang menumbuhkan identifikasi psikologis"
+      "E": "kesamaan dan kedekatan emosional yang menumbuhkan identifikasi psikologis"
     },
     "correctAnswer": "E",
     "explanation": "Daya tarik (attractiveness) komunikator, terutama melalui kesamaan sikap/latar belakang dan keramahan, memudahkan audiens mengidentifikasi diri dengan pesan."
@@ -487,11 +487,11 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "module": "Modul 7: Psikologi Komunikator",
     "prompt": "Menurut analisis Herbert Kelman tentang pengaruh sosial, jika siswa merapikan kelas hanya ketika guru pengawas berada di ruangan dan kembali membiarkan kelas berantakan saat guru pergi, bentuk kepatuhan yang terjadi adalah ...",
     "options": {
-      "A": "internalisasi karena nilai kebersihan sudah menyatu dengan keyakinan pribadi siswa",
-      "B": "identifikasi karena siswa meniru tokoh idola sekolah secara sukarela",
-      "C": "compliance (ketundukan) karena perubahan perilaku semata didorong harapan imbalan atau menghindari hukuman dari pemegang kekuasaan",
-      "D": "kemandirian moral yang tidak bergantung pada kehadiran figur otoritas",
-      "E": "disonansi kognitif positif yang mendorong perbaikan kebiasaan jangka panjang"
+      "A": "internalisasi karena nilai kebersihan sudah menyatu dengan keyakinan pribadi siswa, sesuai pola penyampaian satu arah dalam kajian formal",
+      "B": "identifikasi karena siswa meniru tokoh idola sekolah secara sukarela, berpedoman pada prosedur komunikasi formal yang berlaku di tingkat pimpinan instansi",
+      "C": "compliance karena perubahan perilaku semata didorong harapan imbalan atau menghindari hukuman dari pemegang kekuasaan",
+      "D": "kemandirian moral yang tidak bergantung pada kehadiran figur otoritas, mengikuti tradisi penyampaian materi lisan secara sistematis dari narasumber utama",
+      "E": "disonansi kognitif positif yang mendorong perbaikan kebiasaan jangka panjang, dengan mengutamakan keseragaman pemahaman secara formal"
     },
     "correctAnswer": "C",
     "explanation": "Compliance terjadi berdasarkan power komunikator sehingga perilaku hanya bertahan selama masih ada pengawasan, imbalan, atau ancaman hukuman."
@@ -503,10 +503,10 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "prompt": "Mengapa efek tidur (sleeper effect) dalam persuasi dapat membuat pesan dari komunikator yang awalnya kurang kredibel tetap memengaruhi sikap komunikan setelah beberapa minggu berlalu?",
     "options": {
       "A": "Karena komunikan melupakan sumber pesan yang meragukan lebih cepat daripada melupakan isi pesannya",
-      "B": "Karena komunikator yang kurang kredibel selalu mengulang pesannya setiap malam lewat surat kabar",
-      "C": "Karena seluruh informasi baru otomatis terhapus ketika seseorang memasuki fase tidur malam",
+      "B": "Karena komunikator yang kurang kredibel umumnya mengulang pesannya setiap malam lewat surat kabar",
+      "C": "Karena berbagai informasi baru otomatis terhapus ketika seseorang memasuki fase tidur malam",
       "D": "Karena kredibilitas komunikator menjadi satu-satunya elemen yang tersimpan selamanya dalam memori jangka panjang",
-      "E": "Karena audiens secara sadar menolak seluruh pesan yang berasal dari sumber ahli"
+      "E": "Karena audiens secara sadar menolak berbagai pesan yang berasal dari sumber ahli"
     },
     "correctAnswer": "A",
     "explanation": "Sleeper effect terjadi ketika asosiasi negatif terhadap sumber pesan memudar seiring waktu, sementara isi argumen pesan masih bertahan dalam ingatan."
@@ -521,7 +521,7 @@ export const FSIK4107_QUESTIONS: Question[] = [
       "B": "menyerahkan surat edaran di akhir jam kerja tanpa sesi tanya jawab",
       "C": "mewajibkan guru menandatangani pakta kepatuhan tanpa contoh praktik mengajar",
       "D": "menyajikan bukti kredibel, ruang dialog kebutuhan kelas, serta nilai manfaat nyata bagi perkembangan belajar siswa",
-      "E": "menampilkan figur selebritas populer yang tidak memahami konteks kurikulum sekolah dasar"
+      "E": "menampilkan figur selebritas populer yang tidak memahami konteks kurikulum sekolah dasar, sesuai pola penyampaian satu arah dalam kajian formal"
     },
     "correctAnswer": "D",
     "explanation": "Internalisasi tumbuh dari kredibilitas dan kesesuaian argumen pesan dengan sistem nilai rasional komunikan sehingga perilaku bertahan tanpa pengawasan terus-menerus."
@@ -532,9 +532,9 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "module": "Modul 8: Psikologi Pesan & Persuasi",
     "prompt": "Dalam menyampaikan sosialisasi aturan baru penggunaan gawai kepada orang tua siswa yang sebagian masih skeptis dan berpendidikan tinggi, penyusunan argumen persuasif yang paling efektif menurut penelitian psikologi pesan adalah ...",
     "options": {
-      "A": "pesan satu sisi (one-sided) yang hanya menonjolkan keunggulan aturan sambil menyembunyikan kendalanya",
+      "A": "pesan satu sisi (one-sided) yang hanya menonjolkan keunggulan aturan sambil menyembunyikan kendalanya, sesuai pola penyampaian satu arah dalam kajian formal",
       "B": "pesan dua sisi (two-sided) yang mengakui kekhawatiran orang tua sekaligus membantahnya dengan solusi terukur",
-      "C": "pesan berisi ancaman penutupan akses informasi kelas bagi orang tua yang bertanya kritis",
+      "C": "pesan berisi ancaman penutupan akses informasi kelas bagi orang tua yang bertanya kritis, dengan mengutamakan keseragaman pemahaman secara formal",
       "D": "kalimat perintah singkat tanpa menyajikan alasan maupun contoh dampak bagi anak",
       "E": "penggunaan istilah hukum yang rumit agar orang tua enggan menyampaikan tanggapan"
     },
@@ -545,31 +545,31 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "id": "FSIK4107-37",
     "number": 37,
     "module": "Modul 8: Psikologi Pesan & Persuasi",
-    "prompt": "Kampanye antimerokok di lingkungan remaja yang hanya menampilkan gambar menyeramkan dengan tingkat ketakutan ekstrem tanpa menyertakan langkah konkret cara menolak ajakan teman sering kali gagal. Mengapa \"fear appeal\" tanpa solusi justru tidak efektif?",
+    "prompt": "Semua pernyataan berikut sesuai dengan kajian Psikologi Komunikasi, KECUALI ...",
     "options": {
-      "A": "Karena komunikasi nonverbal tidak memiliki pengaruh terhadap pembentukan sikap manusia",
-      "B": "Karena gambar visual tidak pernah diproses oleh sistem persepsi manusia",
-      "C": "Karena pesan yang menakutkan selalu lebih cepat dilupakan daripada data angka statistik semata",
-      "D": "Karena remaja tidak memiliki sistem emosi yang mampu merasakan kecemasan sosial",
-      "E": "Karena rasa takut ekstrem tanpa efikasi solusi memicu penghindaran defensif (menolak melihat atau menyangkal pesan)"
+      "A": "Skema merupakan struktur kognitif hasil pengalaman terdahulu yang memudahkan individu mengasimilasi informasi baru yang relevan.",
+      "B": "Komunikasi persuasif yang menyentuh nilai diri dan manfaat nyata menumbuhkan afeksi positif serta motivasi internal untuk bertindak.",
+      "C": "Berpikir divergen merupakan proses berpikir kreatif yang mengeksplorasi beragam kemungkinan solusi dari satu titik persoalan terbuka.",
+      "D": "Spiral of Silence menjelaskan bahwa orang yang merasa pendapatnya minoritas cenderung memilih diam demi menghindari pengucilan sosial.",
+      "E": "Hambatan semantik karena makna kata tidak dapat diukur dengan angka pasti."
     },
     "correctAnswer": "E",
-    "explanation": "Menurut model motivasi proteksi dan temuan fear appeal, pesan ancaman hanya efektif apabila diimbangi rasa percaya diri dan panduan tindakan konkret (efficacy) yang mudah dilakukan."
+    "explanation": "Pilihan E keliru karena keraguan membalas pesan secara rasional akibat tekanan atau ketakutan penolakan lebih berkaitan dengan kecemasan komunikasi atau penghindaran sosial, bukan semata hambatan semantik kata. Keempat pernyataan lainnya benar karena skema bertindak sebagai kerangka mental untuk menyusun, menafsirkan, dan mengingat pesan baru secara lebih cepat, pesan yang relevan dengan nilai personal pendengar membangkitkan keterlibatan batin dan dorongan tindakan sukarela, guilford mendefinisikan berpikir divergen sebagai kemampuan menjangkau banyak alternatif ide baru, tidak terpaku pada satu jawaban tunggal, dan noelle-Neumann menunjukkan rasa takut terisolasi dari kelompok mayoritas membuat suara minoritas makin jarang terdengar di ruang publik."
   },
   {
     "id": "FSIK4107-38",
     "number": 38,
-    "module": "Modul 8: Psikologi Pesan & Persuasi",
-    "prompt": "Dalam Elaboration Likelihood Model (ELM) Petty dan Cacioppo, apabila guru merancang poster edukasi kebersihan kantin untuk dibaca sambil lalu oleh siswa yang terburu-buru saat jam istirahat, jalur persuasi yang dominan bekerja adalah ...",
+    "module": "Modul 5: Sistem Komunikasi Interpersonal",
+    "prompt": "\"Perkembangan keakraban hubungan antarpribadi menyerupai pengupasan lapisan bawang: dimulai dari pertukaran topik permukaan yang luas (breadth) lalu berangsur menuju pengungkapan perasaan serta nilai inti yang mendalam (depth).\" Teori penetrasi sosial tersebut dirumuskan oleh ...",
     "options": {
-      "A": "jalur sentral (central route) yang menuntut analisis mendalam terhadap tabel penelitian ilmiah sepuluh halaman",
-      "B": "jalur deduktif formal yang menguji validitas silogisme logika secara berurutan",
-      "C": "jalur perifer (peripheral route) yang mengandalkan daya tarik visual, warna mencolok, tokoh disukai, dan slogan ringkas",
-      "D": "jalur klinis untuk mendiagnosis gangguan memori jangka pendek peserta didik",
-      "E": "jalur mekanistis melalui ujian tertulis wajib setiap akhir minggu"
+      "A": "Irwin Altman dan Dalmas Taylor",
+      "B": "John Dewey dan William Kilpatrick",
+      "C": "Max Planck dan Niels Bohr",
+      "D": "Adam Smith dan David Ricardo",
+      "E": "Ferdinand Tönnies dan Émile Durkheim"
     },
-    "correctAnswer": "C",
-    "explanation": "Saat motivasi dan kemampuan memproses pesan secara mendalam rendah, audiens lebih terpengaruh oleh petunjuk perifer seperti visual menarik atau slogan singkat."
+    "correctAnswer": "A",
+    "explanation": "Irwin Altman dan Dalmas Taylor mencetuskan Social Penetration Theory untuk menjelaskan bagaimana pengungkapan diri (self-disclosure) bergerak bertahap dari lapisan sosial dangkal ke kedalaman intim."
   },
   {
     "id": "FSIK4107-39",
@@ -577,7 +577,7 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "module": "Modul 8: Psikologi Pesan & Persuasi",
     "prompt": "Mengapa seseorang yang diucapkan \"Terima kasih, Ibu sungguh teliti menjaga kebersihan kelas\" disertai senyuman tulus lebih termotivasi mempertahankan perilakunya dibandingkan kritik tajam? Ditinjau dari psikologi pesan, pujian tersebut berfungsi sebagai ...",
     "options": {
-      "A": "penguatan positif (positive appeal) yang membangun harga diri dan mengasosiasikan tindakan baik dengan rasa senang",
+      "A": "penguatan positif yang membangun harga diri dan mengasosiasikan tindakan baik dengan rasa senang",
       "B": "hambatan semantik karena makna kata tidak dapat diukur dengan angka pasti",
       "C": "manipulasi emosional yang menghalangi evaluasi objektif terhadap kinerja",
       "D": "gangguan saluran komunikasi nonverbal di lingkungan kerja sekolah",
@@ -590,16 +590,16 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "id": "FSIK4107-40",
     "number": 40,
     "module": "Modul 8: Psikologi Pesan & Persuasi",
-    "prompt": "Ketika seorang pembicara menyatakan \"Dilarang membuang sampah\" sambil tangannya sendiri membuang bungkus tisu sembarangan, pesan nonverbal membantah pesan verbalnya. Menurut psikologi komunikasi nonverbal, fenomena ini disebut fungsi ...",
+    "prompt": "Berikut ini merupakan pernyataan yang benar mengenai konsep Psikologi Komunikasi, KECUALI ...",
     "options": {
-      "A": "repetisi karena gerakan tangan mengulang kata yang diucapkan",
-      "B": "substitusi karena menggantikan kalimat panjang dengan isyarat diam",
-      "C": "aksentuasi karena mempertegas kata kunci yang diucapkan pembicara",
-      "D": "kontradiksi karena perilaku nonverbal bertentangan dengan pernyataan verbal sehingga menurunkan kepercayaan audiens",
-      "E": "komplemen karena melengkapi rincian jadwal kegiatan kebersihan"
+      "A": "Skema merupakan struktur kognitif hasil pengalaman terdahulu yang memudahkan individu mengasimilasi informasi baru yang relevan.",
+      "B": "Komunikasi persuasif yang menyentuh nilai diri dan manfaat nyata menumbuhkan afeksi positif serta motivasi internal untuk bertindak.",
+      "C": "Berpikir divergen merupakan proses berpikir kreatif yang mengeksplorasi beragam kemungkinan solusi dari satu titik persoalan terbuka.",
+      "D": "Substitusi karena menggantikan kalimat panjang dengan isyarat diam.",
+      "E": "Spiral of Silence menjelaskan bahwa orang yang merasa pendapatnya minoritas cenderung memilih diam demi menghindari pengucilan sosial."
     },
     "correctAnswer": "D",
-    "explanation": "Kontradiksi terjadi saat pesan nonverbal berlawanan dengan pesan verbal; audiens umumnya lebih mempercayai petunjuk nonverbal yang spontan."
+    "explanation": "Pilihan D keliru karena pesan nonverbal yang bertentangan dengan kalimat verbal (misalnya tersenyum tegang sambil berkata baik-baik saja) disebut kontradiksi, bukan substitusi. Keempat pernyataan lainnya benar karena skema bertindak sebagai kerangka mental untuk menyusun, menafsirkan, dan mengingat pesan baru secara lebih cepat, pesan yang relevan dengan nilai personal pendengar membangkitkan keterlibatan batin dan dorongan tindakan sukarela, guilford mendefinisikan berpikir divergen sebagai kemampuan menjangkau banyak alternatif ide baru, tidak terpaku pada satu jawaban tunggal, dan noelle-Neumann menunjukkan rasa takut terisolasi dari kelompok mayoritas membuat suara minoritas makin jarang terdengar di ruang publik."
   },
   {
     "id": "FSIK4107-41",
@@ -607,11 +607,11 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "module": "Modul 9: Psikologi Komunikasi Massa & Media",
     "prompt": "Sebuah keluarga di rumah hanya menonton satu kanal berita yang sejalan dengan pandangan politik mereka dan segera mengganti saluran jika muncul opini berbeda. Dalam kajian psikologi khalayak media massa, perilaku ini menggambarkan ...",
     "options": {
-      "A": "model jarum hipodermik karena khalayak pasif menyerap seluruh pesan media tanpa filter",
-      "B": "terpaan selektif (selective exposure) untuk menghindari disonansi kognitif akibat informasi yang bertentangan",
+      "A": "model jarum hipodermik karena khalayak pasif menyerap berbagai pesan media tanpa filter, sesuai pola penyampaian satu arah dalam kajian formal",
+      "B": "terpaan selektif untuk menghindari disonansi kognitif akibat informasi yang bertentangan",
       "C": "katarsis sosial yang mendorong warga menguji beragam sudut pandang berlawanan",
-      "D": "literasi media kritis yang menyeimbangkan informasi dari berbagai sumber netral",
-      "E": "difusi inovasi teknologi informasi secara merata di seluruh lapisan masyarakat"
+      "D": "literasi media kritis yang menyeimbangkan informasi dari berbagai sumber netral, dengan mengutamakan keseragaman pemahaman secara formal",
+      "E": "difusi inovasi teknologi informasi secara merata di berbagai lapisan masyarakat"
     },
     "correctAnswer": "B",
     "explanation": "Selective exposure membuat khalayak aktif memilih sumber media yang selaras dengan keyakinannya dan menghindari informasi pemicu disonansi."
@@ -622,10 +622,10 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "module": "Modul 9: Psikologi Komunikasi Massa & Media",
     "prompt": "Berdasarkan teori Uses and Gratifications, mengapa siswa SD kelas VI lebih memilih menonton video edukasi eksperimen sains berdurasi 4 menit di platform daring daripada membaca artikel teks panjang tanpa gambar?",
     "options": {
-      "A": "Karena media massa memaksa seluruh penonton memiliki minat belajar yang identik",
-      "B": "Karena anak usia sekolah dasar belum memiliki kemampuan memersepsi tulisan",
-      "C": "Karena teks cetak tidak mampu menyampaikan konsep ilmiah sama sekali",
-      "D": "Karena seluruh video daring secara otomatis bebas dari risiko misinformasi",
+      "A": "Karena media massa memaksa berbagai penonton memiliki minat belajar yang identik, mengikuti tradisi penyampaian materi lisan secara sistematis dari narasumber utama",
+      "B": "Karena anak usia sekolah dasar belum memiliki kemampuan memersepsi tulisan, dengan mengutamakan keseragaman pemahaman peserta secara administratif dan seremonial",
+      "C": "Karena teks cetak tidak mampu menyampaikan konsep ilmiah sama sekali, sesuai pola penyampaian satu arah dalam kajian formal",
+      "D": "Karena berbagai video daring secara otomatis bebas dari risiko misinformasi, berpedoman pada prosedur komunikasi formal yang berlaku di tingkat pimpinan instansi",
       "E": "Karena khalayak aktif memilih media yang paling memuaskan kebutuhan kognitif, rasa ingin tahu, dan hiburan mereka secara efisien"
     },
     "correctAnswer": "E",
@@ -634,17 +634,17 @@ export const FSIK4107_QUESTIONS: Question[] = [
   {
     "id": "FSIK4107-43",
     "number": 43,
-    "module": "Modul 9: Psikologi Komunikasi Massa & Media",
-    "prompt": "Menurut teori Agenda Setting, berita mengenai ancaman kejahatan siber yang ditayangkan berulang-ulang setiap hari oleh media utama cenderung membuat para orang tua menilai isu tersebut sebagai masalah pendidikan paling mendesak saat ini. Efek media yang paling menonjol dalam contoh ini adalah ...",
+    "module": "Modul 8: Psikologi Pesan & Persuasi",
+    "prompt": "\"Perubahan sikap akibat pesan persuasi berlangsung melalui dua rute pemrosesan kognitif: rute sentral ketika penerima menimbang kekuatan argumen secara kritis, dan rute perifer ketika penerima mengandalkan isyarat permukaan seperti pesona pembicara.\" Model kemungkinan elaborasi (ELM) tersebut dikemukakan oleh ...",
     "options": {
-      "A": "menentukan langsung cara memilih produk gawai dengan merek tertentu",
-      "B": "menghapus kemampuan individu melakukan komunikasi interpersonal dalam keluarga",
-      "C": "menentukan apa yang dianggap penting untuk dipikirkan oleh khalayak (salience of issues)",
-      "D": "mengubah struktur kepribadian dasar manusia hanya dalam satu kali tayangan",
-      "E": "menjamin seluruh isi pemberitaan telah diverifikasi kebenarannya secara ilmiah"
+      "A": "Richard E. Petty dan John T. Cacioppo",
+      "B": "Robert Owen dan Karl Marx",
+      "C": "Charles Babbage dan Ada Lovelace",
+      "D": "Marie Curie dan Pierre Curie",
+      "E": "Galileo Galilei dan Johannes Kepler"
     },
-    "correctAnswer": "C",
-    "explanation": "Agenda Setting menjelaskan bahwa penonjolan isu oleh media membentuk persepsi khalayak tentang topik apa yang dianggap paling penting."
+    "correctAnswer": "A",
+    "explanation": "Richard E. Petty dan John T. Cacioppo mengembangkan Elaboration Likelihood Model (ELM) yang menjelaskan perbedaan persuasi jangka panjang (rute sentral) dan persuasi sementara (rute perifer) bergantung pada motivasi serta kemampuan kognitif komunikan."
   },
   {
     "id": "FSIK4107-44",
@@ -656,7 +656,7 @@ export const FSIK4107_QUESTIONS: Question[] = [
       "B": "peningkatan empati prososial yang sangat tinggi terhadap orang asing di lingkungan baru",
       "C": "kemampuan menganalisis teknik sinematografi kamera televisi secara profesional",
       "D": "penolakan total terhadap segala bentuk hiburan digital maupun permainan kelompok",
-      "E": "daya ingat fotografis atas seluruh alur cerita film yang pernah disaksikan"
+      "E": "daya ingat fotografis atas berbagai alur cerita film yang pernah disaksikan"
     },
     "correctAnswer": "A",
     "explanation": "Teori Kultivasi menunjukkan paparan televisi berulang membentuk konstruksi realitas sosial penonton, termasuk rasa takut berlebih terhadap dunia luar."
@@ -665,16 +665,16 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "id": "FSIK4107-45",
     "number": 45,
     "module": "Modul 9: Psikologi Komunikasi Massa & Media",
-    "prompt": "Sebuah informasi keliru tentang pembatalan ujian sekolah cepat menyebar di grup pesan orang tua meskipun sebagian penerima pesan meragukannya, namun mereka memilih diam karena takut dianggap tidak kompak. Fenomena sosiopsikologis ini dijelaskan oleh teori ...",
+    "prompt": "Semua pernyataan berikut sesuai dengan kajian Psikologi Komunikasi, KECUALI ...",
     "options": {
-      "A": "Two-Step Flow karena seluruh orang tua berkonsultasi terlebih dahulu kepada kepala sekolah",
-      "B": "Inoculation Theory karena orang tua telah kebal terhadap seluruh berita hoaks",
-      "C": "Catharsis Theory karena kecemasan langsung hilang setelah membaca pesan berantai",
-      "D": "Spiral of Silence (Spiral Keheningan) karena ketakutan akan isolasi sosial menekan penyampaian opini minoritas",
-      "E": "Sensory Adaptation karena bunyi notifikasi ponsel tidak lagi terdengar mengganggu"
+      "A": "Skema merupakan struktur kognitif hasil pengalaman terdahulu yang memudahkan individu mengasimilasi informasi baru yang relevan.",
+      "B": "Komunikasi persuasif yang menyentuh nilai diri dan manfaat nyata menumbuhkan afeksi positif serta motivasi internal untuk bertindak.",
+      "C": "Berpikir divergen merupakan proses berpikir kreatif yang mengeksplorasi beragam kemungkinan solusi dari satu titik persoalan terbuka.",
+      "D": "Kebingungan kognitif agar siswa mengabaikan informasi gizi dari pihak luar.",
+      "E": "Agenda Setting menjelaskan bahwa penonjolan isu oleh media membentuk persepsi khalayak tentang topik apa yang dianggap paling penting."
     },
     "correctAnswer": "D",
-    "explanation": "Spiral of Silence menjelaskan bahwa orang yang merasa pendapatnya minoritas cenderung memilih diam demi menghindari pengucilan sosial."
+    "explanation": "Pilihan D keliru karena efek pesan psikologis yang sehat bukan menciptakan kebingungan kognitif, melainkan meningkatkan pemahaman dan kesadaran perilaku sehat. Keempat pernyataan lainnya benar karena skema bertindak sebagai kerangka mental untuk menyusun, menafsirkan, dan mengingat pesan baru secara lebih cepat, pesan yang relevan dengan nilai personal pendengar membangkitkan keterlibatan batin dan dorongan tindakan sukarela, guilford mendefinisikan berpikir divergen sebagai kemampuan menjangkau banyak alternatif ide baru, tidak terpaku pada satu jawaban tunggal, dan media tidak selalu menentukan apa yang harus dipikirkan publik, tetapi sangat memengaruhi topik mana yang dipandang mendesak untuk dipikirkan."
   },
   {
     "id": "FSIK4107-46",
@@ -682,10 +682,10 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "module": "Modul 5: Sistem Komunikasi Interpersonal",
     "prompt": "Dalam proses mendengarkan aktif (active listening) saat siswa mengeluhkan kesulitan berteman, langkah komunikatif yang tepat setelah menyimak tanpa memotong pembicaraan adalah ...",
     "options": {
-      "A": "segera membandingkan pengalaman siswa tersebut dengan prestasi kakaknya di sekolah",
+      "A": "segera membandingkan pengalaman siswa tersebut dengan prestasi kakaknya di sekolah, sesuai pola penyampaian satu arah dalam kajian formal",
       "B": "melakukan parafrase dan refleksi perasaan untuk memastikan pemahaman yang akurat sebelum menawarkan dukungan",
       "C": "mengalihkan topik ke jadwal ulangan harian agar siswa melupakan kesedihannya",
-      "D": "memberikan ceramah panjang mengenai kewajiban siswa untuk selalu bersikap ceria",
+      "D": "memberikan ceramah panjang mengenai kewajiban siswa untuk umumnya bersikap ceria, dengan mengutamakan keseragaman pemahaman secara formal",
       "E": "menyimpulkan masalah siswa hanya dari laporan satu teman sekelasnya"
     },
     "correctAnswer": "B",
@@ -701,7 +701,7 @@ export const FSIK4107_QUESTIONS: Question[] = [
       "B": "efek resensi karena informasi terakhir lebih diingat daripada kesan pertama",
       "C": "empati kognitif yang melihat peristiwa dari sudut pandang orang lain secara adil",
       "D": "persepsi objektif berbasis pengamatan longitudinal selama satu semester",
-      "E": "hallo/horn effect (kesan awal negatif mewarnai penilaian keseluruhan sifat seseorang)"
+      "E": "hallo/horn effect"
     },
     "correctAnswer": "E",
     "explanation": "Horn effect (kebalikan dari halo effect) terjadi ketika satu ciri atau kesan awal negatif memengaruhi penilaian menyeluruh terhadap individu tersebut."
@@ -712,11 +712,11 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "module": "Modul 6: Sistem Komunikasi Kelompok",
     "prompt": "Ketika terjadi polarisasi kelompok (group polarization) dalam forum diskusi daring mengenai kebijakan PR sekolah, kecenderungan yang perlu diantisipasi oleh moderator diskusi adalah ...",
     "options": {
-      "A": "peserta diskusi kehilangan kemampuan membaca teks digital di layar komputer",
-      "B": "seluruh anggota kelompok otomatis mengambil jalan tengah yang sangat moderat tanpa perdebatan",
+      "A": "peserta diskusi kehilangan kemampuan membaca teks digital di layar komputer, mengikuti tradisi penyampaian materi lisan secara sistematis dari narasumber utama",
+      "B": "berbagai anggota kelompok otomatis mengambil jalan tengah yang sangat moderat tanpa perdebatan, sesuai pola penyampaian satu arah dalam kajian formal",
       "C": "pandangan kelompok bergeser menjadi lebih ekstrem ke arah kecenderungan awalnya setelah saling menguatkan argumen sepihak",
-      "D": "setiap anggota kelompok berhenti menyampaikan pendapat pribadi karena bosan",
-      "E": "keputusan akhir diambil melalui undian acak tanpa mempertimbangkan usulan peserta"
+      "D": "setiap anggota kelompok berhenti menyampaikan pendapat pribadi karena bosan, berpedoman pada prosedur komunikasi formal yang berlaku di tingkat pimpinan instansi",
+      "E": "keputusan akhir diambil melalui undian acak tanpa mempertimbangkan usulan peserta, dengan mengutamakan keseragaman pemahaman secara formal"
     },
     "correctAnswer": "C",
     "explanation": "Polarisasi kelompok terjadi saat diskusi di antara orang-orang yang berpikiran serupa memperkuat dan mengekstremkan posisi awal mereka."
@@ -731,7 +731,7 @@ export const FSIK4107_QUESTIONS: Question[] = [
       "B": "melarang siswa mengenal jenis iklan apa pun hingga lulus dari sekolah dasar",
       "C": "menayangkan iklan tersebut berulang-ulang tanpa penjelasan agar siswa terbiasa",
       "D": "memberikan ceramah satu arah tentang larangan penggunaan gawai setiap hari Senin",
-      "E": "menghapus seluruh gambar produk makanan dari buku pelajaran Bahasa Indonesia"
+      "E": "mengurangi peran gambar produk makanan dari buku pelajaran Bahasa Indonesia"
     },
     "correctAnswer": "A",
     "explanation": "Teori Inokulasi membangun ketahanan sikap terhadap persuasi manipulatif dengan memaparkan argumen tandingan lemah dan melatih pembelaan kritis."
@@ -742,10 +742,10 @@ export const FSIK4107_QUESTIONS: Question[] = [
     "module": "Modul 9: Psikologi Komunikasi Massa & Media",
     "prompt": "Dalam model alir dua tahap (Two-Step Flow of Communication), pengumuman program imunisasi sekolah jauh lebih dipercaya oleh warga desa setelah dijelaskan langsung oleh tokoh masyarakat dan guru senior yang memahami konteks lokal. Peran tokoh tersebut dalam model ini disebut sebagai ...",
     "options": {
-      "A": "gatekeeper teknis yang memblokir seluruh informasi dari dinas kesehatan",
+      "A": "gatekeeper teknis yang memblokir berbagai informasi dari dinas kesehatan, sesuai pola penyampaian satu arah dalam kajian formal",
       "B": "produser konten media massa komersial tingkat nasional",
       "C": "komunikan pasif yang terisolasi dari jaringan sosial masyarakat desa",
-      "D": "pemuka pendapat (opinion leader) yang menafsirkan dan meneruskan pesan media kepada komunitasnya",
+      "D": "pemuka pendapat yang menafsirkan dan meneruskan pesan media kepada komunitasnya",
       "E": "penghambat psikologis yang memicu disonansi kognitif di lingkungan warga"
     },
     "correctAnswer": "D",

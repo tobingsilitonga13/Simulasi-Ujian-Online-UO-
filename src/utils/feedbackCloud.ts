@@ -19,8 +19,18 @@ import {
   ReflectionEntry,
 } from './feedbackStorage';
 
+import {
+  buildFirestoreBirthdayWishPayload,
+  buildFirestoreCheckinPayload,
+  DeveloperBirthdayWishEntry,
+  InitialCheckinEntry,
+  isValidCheckinMood,
+} from './welcomeCheckin';
+
 export const REFLECTIONS_COLLECTION = 'reflections';
 export const RATINGS_COLLECTION = 'developer_ratings';
+export const INITIAL_CHECKINS_COLLECTION = 'initial_checkins';
+export const BIRTHDAY_WISHES_COLLECTION = 'birthday_wishes';
 
 function toIsoStringFromFirestoreTime(value: unknown): string {
   if (value instanceof Timestamp) {
@@ -53,6 +63,32 @@ export async function submitRatingToCloud(entry: DeveloperRatingEntry): Promise<
   try {
     const payload = buildFirestoreRatingPayload(entry);
     await setDoc(doc(db, RATINGS_COLLECTION, entry.id), {
+      ...payload,
+      createdAt: serverTimestamp(),
+    });
+  } catch (error) {
+    handleFirestoreError(error, OperationType.CREATE, path);
+  }
+}
+
+export async function submitInitialCheckinToCloud(entry: InitialCheckinEntry): Promise<void> {
+  const path = `${INITIAL_CHECKINS_COLLECTION}/${entry.id}`;
+  try {
+    const payload = buildFirestoreCheckinPayload(entry);
+    await setDoc(doc(db, INITIAL_CHECKINS_COLLECTION, entry.id), {
+      ...payload,
+      createdAt: serverTimestamp(),
+    });
+  } catch (error) {
+    handleFirestoreError(error, OperationType.CREATE, path);
+  }
+}
+
+export async function submitBirthdayWishToCloud(entry: DeveloperBirthdayWishEntry): Promise<void> {
+  const path = `${BIRTHDAY_WISHES_COLLECTION}/${entry.id}`;
+  try {
+    const payload = buildFirestoreBirthdayWishPayload(entry);
+    await setDoc(doc(db, BIRTHDAY_WISHES_COLLECTION, entry.id), {
       ...payload,
       createdAt: serverTimestamp(),
     });
@@ -148,6 +184,43 @@ export function subscribeToCloudRatings(
   );
 }
 
+export function subscribeToInitialCheckins(
+  onData: (entries: InitialCheckinEntry[]) => void,
+  onError: (err: Error) => void
+): Unsubscribe {
+  const q = query(
+    collection(db, INITIAL_CHECKINS_COLLECTION),
+    orderBy('createdAt', 'desc'),
+    limit(150)
+  );
+  return onSnapshot(
+    q,
+    (snapshot) => {
+      const items: InitialCheckinEntry[] = snapshot.docs.map((docSnap) => {
+        const data = docSnap.data();
+        return {
+          id: docSnap.id,
+          visitorKey: String(data.visitorKey ?? 'V-ANON01'),
+          studentName: String(data.studentName ?? 'Mahasiswa/Pengunjung'),
+          mood: isValidCheckinMood(data.mood) ? data.mood : 'bersyukur',
+          promptMessage: String(data.promptMessage ?? ''),
+          reflectionAnswer: String(data.reflectionAnswer ?? ''),
+          deviceBrand: String(data.deviceBrand ?? 'Perangkat Pengunjung'),
+          createdAt: toIsoStringFromFirestoreTime(data.createdAt),
+        };
+      });
+      onData(items);
+    },
+    (error) => {
+      try {
+        handleFirestoreError(error, OperationType.LIST, INITIAL_CHECKINS_COLLECTION);
+      } catch (wrapped) {
+        onError(wrapped instanceof Error ? wrapped : new Error(String(wrapped)));
+      }
+    }
+  );
+}
+
 export async function deleteCloudReflection(id: string): Promise<void> {
   const path = `${REFLECTIONS_COLLECTION}/${id}`;
   try {
@@ -161,6 +234,59 @@ export async function deleteCloudRating(id: string): Promise<void> {
   const path = `${RATINGS_COLLECTION}/${id}`;
   try {
     await deleteDoc(doc(db, RATINGS_COLLECTION, id));
+  } catch (error) {
+    handleFirestoreError(error, OperationType.DELETE, path);
+  }
+}
+
+export function subscribeToBirthdayWishes(
+  onData: (entries: DeveloperBirthdayWishEntry[]) => void,
+  onError: (err: Error) => void
+): Unsubscribe {
+  const q = query(
+    collection(db, BIRTHDAY_WISHES_COLLECTION),
+    orderBy('createdAt', 'desc'),
+    limit(150)
+  );
+  return onSnapshot(
+    q,
+    (snapshot) => {
+      const items: DeveloperBirthdayWishEntry[] = snapshot.docs.map((docSnap) => {
+        const data = docSnap.data();
+        const rawYear = Number(data.birthdayYear);
+        return {
+          id: docSnap.id,
+          senderName: String(data.senderName ?? 'Mahasiswa/Pengunjung'),
+          wishMessage: String(data.wishMessage ?? ''),
+          birthdayYear: Number.isFinite(rawYear) ? Math.round(rawYear) : new Date().getFullYear(),
+          createdAt: toIsoStringFromFirestoreTime(data.createdAt),
+        };
+      });
+      onData(items);
+    },
+    (error) => {
+      try {
+        handleFirestoreError(error, OperationType.LIST, BIRTHDAY_WISHES_COLLECTION);
+      } catch (wrapped) {
+        onError(wrapped instanceof Error ? wrapped : new Error(String(wrapped)));
+      }
+    }
+  );
+}
+
+export async function deleteCloudInitialCheckin(id: string): Promise<void> {
+  const path = `${INITIAL_CHECKINS_COLLECTION}/${id}`;
+  try {
+    await deleteDoc(doc(db, INITIAL_CHECKINS_COLLECTION, id));
+  } catch (error) {
+    handleFirestoreError(error, OperationType.DELETE, path);
+  }
+}
+
+export async function deleteCloudBirthdayWish(id: string): Promise<void> {
+  const path = `${BIRTHDAY_WISHES_COLLECTION}/${id}`;
+  try {
+    await deleteDoc(doc(db, BIRTHDAY_WISHES_COLLECTION, id));
   } catch (error) {
     handleFirestoreError(error, OperationType.DELETE, path);
   }

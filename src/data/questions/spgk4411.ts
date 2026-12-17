@@ -8,8 +8,8 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "prompt": "Mengapa pembelajaran pada jenjang Sekolah Dasar—terutama kelas awal hingga menengah—sangat tepat diselenggarakan secara tematik terintegrasi dibandingkan pemisahan kaku antarbidang studi tanpa benang merah?",
     "options": {
       "A": "Karena siswa SD dilarang mengenal perbedaan antara ilmu pengetahuan alam dan pengetahuan sosial",
-      "B": "Karena anak usia SD memandang dunia dan pengalamannya secara holistik (utuh), sehingga pengaitan bermakna lintas mata pelajaran lebih sesuai dengan perkembangan kognitifnya",
-      "C": "Karena pembelajaran tematik menghilangkan seluruh target capaian kompetensi dasar masing-masing mata pelajaran",
+      "B": "Karena anak usia SD memandang dunia dan pengalamannya secara holistik (utuh)",
+      "C": "Karena pembelajaran tematik menghilangkan berbagai target capaian kompetensi dasar masing-masing mata pelajaran",
       "D": "Karena guru kelas SD hanya boleh mengajar satu jam pelajaran per hari di sekolah",
       "E": "Karena buku pelajaran tematik tidak memerlukan asesmen formatif maupun sumatif"
     },
@@ -20,31 +20,31 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "id": "SPGK4411-02",
     "number": 2,
     "module": "Modul 1: Landasan & Karakteristik Pembelajaran Tematik Terintegrasi",
-    "prompt": "Seorang guru memetakan tema \"Air Bersih\" hanya dengan menempelkan materi Bahasa Indonesia tentang membaca nyaring cerita hantu dan Matematika tentang bangun ruang kubus tanpa keterkaitan gagasan sedikit pun. Praktik ini bertentangan dengan prinsip tematik terintegrasi berupa ...",
+    "prompt": "Cermati pasangan konsep pada Kolom I dan penjelasan/fungsinya pada Kolom II berikut:\n\nKolom I:\n(1) Asesmen tematik yang peka\n(2) Simulasi pemilu kelas/sekolah\n(3) Kegiatan pendahuluan tematik\n\nKolom II:\n(a) bertujuan mengaitkan skema pengalaman nyata siswa dengan tema baru sekaligus membangun rasa ingin tahu\n(b) mencegah bias moda penilaian\n(c) mengintegrasikan literasi penyampaian visi, etika demokrasi PPKn, serta pengolahan data grafik Matematika dalam pengalaman nyata\n\nPasangan konsep dan penjelasan yang paling tepat adalah ...",
     "options": {
-      "A": "penyeragaman warna sampul buku kerja siswa sepanjang semester",
-      "B": "penghapusan seluruh istilah ilmiah di dalam buku ajar siswa kelas tinggi",
-      "C": "pembatasan jumlah siswa per kelompok maksimal dua orang saja",
-      "D": "kewajiban mengganti seluruh materi berhitung menjadi kegiatan menyanyi lagu daerah",
-      "E": "keterpaduan bermakna di mana tema berfungsi sebagai payung konseptual yang benar-benar menjembatani konsep antarbidang secara logis, bukan tempelan artifisial"
+      "A": "(1)–(a), (2)–(b), dan (3)–(c)",
+      "B": "(1)–(a), (2)–(c), dan (3)–(b)",
+      "C": "(1)–(b), (2)–(a), dan (3)–(c)",
+      "D": "(1)–(c), (2)–(a), dan (3)–(b)",
+      "E": "(1)–(b), (2)–(c), dan (3)–(a)"
     },
     "correctAnswer": "E",
-    "explanation": "Tema bukan sekadar label kosmetik; integrasi yang sejati menghubungkan konsep, keterampilan, dan konteks antarmata pelajaran secara bermakna dan alami."
+    "explanation": "Pasangan yang tepat: (1) Asesmen tematik yang peka dengan (b) mencegah bias moda penilaian; (2) Simulasi pemilu kelas/sekolah dengan (c) mengintegrasikan literasi penyampaian visi, etika demokrasi PPKn, serta pengolahan data grafik Matematika dalam pengalaman nyata; dan (3) Kegiatan pendahuluan tematik dengan (a) bertujuan mengaitkan skema pengalaman nyata siswa dengan tema baru sekaligus membangun rasa ingin tahu."
   },
   {
     "id": "SPGK4411-03",
     "number": 3,
     "module": "Modul 1: Landasan & Karakteristik Pembelajaran Tematik Terintegrasi",
-    "prompt": "Salah satu ciri khas pembelajaran tematik terintegrasi yang berhasil terlihat saat berlangsungnya pembelajaran di kelas adalah ...",
+    "prompt": "Cermati pasangan konsep pada Kolom I dan penjelasan/fungsinya pada Kolom II berikut:\n\nKolom I:\n(1) Kegiatan pendahuluan tematik\n(2) Variasi modalitas aktivitas (eksplorasi, diskusi, praktik, refleksi)\n(3) Asesmen tematik yang peka\n\nKolom II:\n(a) menjaga stamina atensi dan energi belajar anak SD sepanjang hari\n(b) mencegah bias moda penilaian\n(c) bertujuan mengaitkan skema pengalaman nyata siswa dengan tema baru sekaligus membangun rasa ingin tahu\n\nPasangan konsep dan penjelasan yang paling tepat adalah ...",
     "options": {
-      "A": "guru menutup buku Bahasa Indonesia dan membunyikan bel keras setiap ganti mata pelajaran setiap 30 menit",
-      "B": "siswa mengerjakan lembar soal terpisah yang tidak saling mengenal satu sama lain",
-      "C": "perpindahan muatan belajar (misal dari membaca teks observasi lingkungan ke menghitung data sampah dan membuat poster ajakan) mengalir alami dan berpusat pada aktivitas bermakna siswa",
-      "D": "seluruh jam pelajaran dihabiskan untuk menghafal daftar judul subtema dari halaman pertama buku",
-      "E": "guru menjadi satu-satunya pembicara selama empat jam berturut-turut di depan kelas"
+      "A": "(1)–(a), (2)–(b), dan (3)–(c)",
+      "B": "(1)–(a), (2)–(c), dan (3)–(b)",
+      "C": "(1)–(c), (2)–(a), dan (3)–(b)",
+      "D": "(1)–(b), (2)–(a), dan (3)–(c)",
+      "E": "(1)–(b), (2)–(c), dan (3)–(a)"
     },
     "correctAnswer": "C",
-    "explanation": "Pembelajaran tematik menghadirkan transisi alami lintas muatan pelajaran melalui pengalaman belajar terpadu yang berpusat pada peserta didik."
+    "explanation": "Pasangan yang tepat: (1) Kegiatan pendahuluan tematik dengan (c) bertujuan mengaitkan skema pengalaman nyata siswa dengan tema baru sekaligus membangun rasa ingin tahu; (2) Variasi modalitas aktivitas (eksplorasi, diskusi, praktik, refleksi) dengan (a) menjaga stamina atensi dan energi belajar anak SD sepanjang hari; dan (3) Asesmen tematik yang peka dengan (b) mencegah bias moda penilaian."
   },
   {
     "id": "SPGK4411-04",
@@ -53,10 +53,10 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "prompt": "Dalam landasan yuridis dan filosofis pembelajaran terpadu progresivisme, pengetahuan dipandang bukan sebagai barang jadi yang disuapkan kepada siswa, melainkan hasil rekonstruksi pengalaman aktif. Konsekuensi langsung terhadap peran guru kelas SD adalah ...",
     "options": {
       "A": "guru berperan sebagai perancang lingkungan belajar, fasilitator penyelidikan tematik, dan pembimbing siswa menghubungkan pengalaman dengan konsep",
-      "B": "guru mengurangi porsi pengamatan lingkungan sekitar karena memakan waktu",
-      "C": "guru menyerahkan seluruh materi akademik kepada orang tua tanpa panduan kegiatan",
-      "D": "guru mengunci seluruh jawaban benar di buku panduan dan melarang pertanyaan di luar buku",
-      "E": "guru menilai siswa hanya dari kerapian tulisan salinan papan tulis"
+      "B": "guru mengurangi porsi pengamatan lingkungan sekitar karena memakan waktu, berdasarkan target skor tes tertulis akhir tema",
+      "C": "guru menyerahkan berbagai materi akademik kepada orang tua tanpa panduan kegiatan, sesuai urutan materi pada buku teks utama kelas",
+      "D": "guru mengunci berbagai jawaban benar di buku panduan dan melarang pertanyaan di luar buku, mengikuti pola pengajaran klasikal yang berpusat pada penjelasan lisan dari guru",
+      "E": "guru menilai siswa hanya dari kerapian tulisan salinan papan tulis, dengan menekankan keseragaman pengerjaan tugas individu"
     },
     "correctAnswer": "A",
     "explanation": "Filsafat progresivisme menempatkan siswa sebagai pembangun pengetahuan melalui pengalaman nyata dan guru sebagai fasilitator aktif."
@@ -65,16 +65,16 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "id": "SPGK4411-05",
     "number": 5,
     "module": "Modul 1: Landasan & Karakteristik Pembelajaran Tematik Terintegrasi",
-    "prompt": "Mengapa pembelajaran tematik terintegrasi berpotensi menghemat waktu sekaligus memperdalam pemahaman dibandingkan pengajaran terpisah-pisah (separated subject)?",
+    "prompt": "Cermati pasangan konsep pada Kolom I dan penjelasan/fungsinya pada Kolom II berikut:\n\nKolom I:\n(1) Asesmen tematik yang peka\n(2) Simulasi pemilu kelas/sekolah\n(3) Kegiatan pendahuluan tematik\n\nKolom II:\n(a) mengintegrasikan literasi penyampaian visi, etika demokrasi PPKn, serta pengolahan data grafik Matematika dalam pengalaman nyata\n(b) bertujuan mengaitkan skema pengalaman nyata siswa dengan tema baru sekaligus membangun rasa ingin tahu\n(c) mencegah bias moda penilaian\n\nPasangan konsep dan penjelasan yang paling tepat adalah ...",
     "options": {
-      "A": "Karena materi pelajaran dipotong setengahnya sehingga siswa pulang lebih awal setiap hari",
-      "B": "Karena seluruh mata pelajaran diubah menjadi satu mata pelajaran olahraga saja",
-      "C": "Karena siswa kelas SD tidak perlu lagi mempelajari konsep matematika dasar",
-      "D": "Karena topik atau keterampilan yang tumpang-tindih (seperti membaca teks informasional sains sekaligus menganalisis datanya) dipelajari terpadu dalam satu konteks bermakna tanpa pengulangan sia-sia",
-      "E": "Karena tidak memerlukan perencanaan RPP maupun rubrik penilaian sebelum mengajar"
+      "A": "(1)–(a), (2)–(b), dan (3)–(c)",
+      "B": "(1)–(a), (2)–(c), dan (3)–(b)",
+      "C": "(1)–(b), (2)–(a), dan (3)–(c)",
+      "D": "(1)–(c), (2)–(a), dan (3)–(b)",
+      "E": "(1)–(b), (2)–(c), dan (3)–(a)"
     },
     "correctAnswer": "D",
-    "explanation": "Efisiensi dan kedalaman pembelajaran terpadu hadir dari penggabungan materi/keterampilan yang saling menunjang dalam satu konteks penyelidikan yang utuh."
+    "explanation": "Pasangan yang tepat: (1) Asesmen tematik yang peka dengan (c) mencegah bias moda penilaian; (2) Simulasi pemilu kelas/sekolah dengan (a) mengintegrasikan literasi penyampaian visi, etika demokrasi PPKn, serta pengolahan data grafik Matematika dalam pengalaman nyata; dan (3) Kegiatan pendahuluan tematik dengan (b) bertujuan mengaitkan skema pengalaman nyata siswa dengan tema baru sekaligus membangun rasa ingin tahu."
   },
   {
     "id": "SPGK4411-06",
@@ -82,10 +82,10 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "module": "Modul 2: Model-Model Pembelajaran Terpadu (Fogarty)",
     "prompt": "Menurut klasifikasi sepuluh model pembelajaran terpadu Robin Fogarty, model yang paling sering dijadikan rujukan utama dalam kurikulum tematik SD Indonesia karena menggunakan satu tema sentral (seperti \"Peduli Makhluk Hidup\") untuk memayungi cabang-cabang berbagai mata pelajaran adalah model ...",
     "options": {
-      "A": "Fragmented karena memisahkan secara tegas antarbidang studi dengan jadwal dinding tebal",
+      "A": "Fragmented karena memisahkan secara tegas antarbidang studi dengan jadwal dinding tebal, dengan menekankan keseragaman pengerjaan tugas individu",
       "B": "Webbed (Jaring Laba-laba) karena menggunakan pendekatan tematik yang memadukan lintas disiplin lewat satu tema pemersatu",
-      "C": "Cellular karena mengkaji hanya struktur sel tumbuhan tanpa melibatkan mata pelajaran lain",
-      "D": "Monolithic karena menghapus seluruh cabang ilmu pengetahuan menjadi satu definisi tunggal",
+      "C": "Cellular karena mengkaji hanya struktur sel tumbuhan tanpa melibatkan mata pelajaran lain, sesuai urutan materi pada buku teks utama kelas",
+      "D": "Monolithic karena mengurangi peran cabang ilmu pengetahuan menjadi satu definisi tunggal, berdasarkan target skor tes tertulis akhir tema",
       "E": "Linear drill karena mengulang latihan hitung tanpa tema konteks kehidupan"
     },
     "correctAnswer": "B",
@@ -95,16 +95,16 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "id": "SPGK4411-07",
     "number": 7,
     "module": "Modul 2: Model-Model Pembelajaran Terpadu (Fogarty)",
-    "prompt": "Dua orang guru (atau satu guru kelas dalam dua muatan pelajaran berbeda) menemukan adanya kesamaan konsep \"keseimbangan dan perubahan\" pada IPA (rantai makanan) dan IPS (kegiatan ekonomi serta ketersediaan barang), lalu memadukan tujuan belajar keduanya secara langsung dari konsep yang beririsan tersebut. Model keterpaduan Fogarty ini adalah ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Pembelajaran Tematik Terintegrasi di SD:\n(1) Dalam RPP tematik terintegrasi, langkah kegiatan inti disusun sebagai rangkaian aktivitas utuh yang menyatu (tidak diberi sekat label pergantian mata pelajaran secara kaku).\n(2) Model Nested memadukan multi-target pembelajaran (konten materi, keterampilan berpikir, dan keterampilan sosial/organisasi) secara simultan dalam satu mata pelajaran.\n(3) Pembelajaran tematik menghadirkan transisi alami lintas muatan pelajaran melalui pengalaman belajar terpadu yang berpusat pada peserta didik.\n(4) Salah satu ciri khas pembelajaran tematik terintegrasi yang berhasil terlihat saat berlangsungnya pembelajaran di kelas adalah guru menutup buku Bahasa Indonesia dan membunyikan bel keras setiap ganti mata pelajaran setiap 30 menit.\n\nPernyataan yang BENAR dan sesuai konsep materi ditunjukkan oleh nomor ...",
     "options": {
-      "A": "Fragmented (Terpisah)",
-      "B": "Connected (Terhubung) yang hanya mengaitkan satu topik ke topik berikutnya di dalam satu mata pelajaran yang sama",
-      "C": "Sequenced (Terurut) yang tetap diajarkan terpisah hanya digeser urutan babnya",
-      "D": "Immersed (Terbenam) di mana peneliti mahasiswa menyaring semua ilmu lewat satu minat pribadi",
-      "E": "Integrated (Terpadu) yang memadukan konsep, keterampilan, dan sikap yang tumpang-tindih antarmata pelajaran"
+      "A": "(1) dan (2)",
+      "B": "(1) dan (3)",
+      "C": "(2) dan (4)",
+      "D": "(2), (3), dan (4)",
+      "E": "(1), (2), dan (3)"
     },
     "correctAnswer": "E",
-    "explanation": "Model Integrated mencari irisan (overlapping) konsep, keterampilan, dan nilai di antara beberapa mata pelajaran sekaligus untuk diajarkan secara menyatu."
+    "explanation": "Pernyataan yang benar yaitu (1) alur aktivitas terpadu menjaga kesatuan pengalaman belajar anak sehingga siswa mengaitkan makna sains, bahasa, dan matematika secara alamiah; (2) dalam model bersarang (Nested), satu kegiatan pelajaran sekaligus melatih penguasaan materi pokok, kemampuan bernalar, dan keterampilan kolaborasi; (3) berpijak pada tema kehidupan anak, siswa beralih dari membaca teks ke eksperimen atau perhitungan tanpa keterputusan fokus. Sebaliknya, yang keliru adalah (4) pembelajaran tematik terintegrasi meniadakan sekat pergantian mata pelajaran secara kaku; muatan pelajaran mengalir alami mengikuti konteks tema."
   },
   {
     "id": "SPGK4411-08",
@@ -114,7 +114,7 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "options": {
       "A": "Webbed (Jaring Tema)",
       "B": "Shared (Terbagi)",
-      "C": "Connected (Terhubung) karena menghubungkan topik, keterampilan, atau konsep secara eksplisit dalam satu bidang studi yang sama",
+      "C": "Connected (Terhubung)",
       "D": "Networked (Jejaring Ahli)",
       "E": "Fragmented (Terkotak-kotak tanpa kaitan)"
     },
@@ -125,31 +125,31 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "id": "SPGK4411-09",
     "number": 9,
     "module": "Modul 2: Model-Model Pembelajaran Terpadu (Fogarty)",
-    "prompt": "Seorang guru IPA dan guru Bahasa Indonesia bersepakat menyelaraskan jadwal agar minggu ini IPA membahas ciri makhluk hidup sementara Bahasa Indonesia membahas penulisan kalimat deskripsi, namun keduanya tetap mengajar terpisah di jam masing-masing tanpa proyek bersama. Model Fogarty yang sesuai dengan gambaran tersebut adalah ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Pembelajaran Tematik Terintegrasi di SD:\n(1) Pembelajaran tematik terintegrasi berpotensi menghemat waktu sekaligus memperdalam pemahaman dibandingkan pengajaran terpisah-pisah (separated subject) karena siswa kelas SD tidak perlu lagi mempelajari konsep matematika dasar.\n(2) Efisiensi dan kedalaman pembelajaran terpadu hadir dari penggabungan materi/keterampilan yang saling menunjang dalam satu konteks penyelidikan yang utuh.\n(3) Dinding belajar interaktif mendokumentasikan perjalanan berpikir dan karya siswa dalam satu tema sebagai sumber rujukan hidup bersama.\n(4) Buku teks adalah rujukan standar; guru profesional mengkontekstualisasikan tema dan contoh agar selaras dengan realitas budaya serta lingkungan anak setempat.\n\nPernyataan yang BENAR dan sesuai konsep materi ditunjukkan oleh nomor ...",
     "options": {
-      "A": "Sequenced (Terurut/Terangkai) karena menata ulang urutan topik paralel agar diajarkan beriringan",
-      "B": "Immersed (Terbenam dalam minat tunggal)",
-      "C": "Nested (Tersarang dalam satu aktivitas multi-target)",
-      "D": "Integrated (Terpadu penuh lintas bidang)",
-      "E": "Networked (Jejaring profesional antarlembaga)"
+      "A": "(2), (3), dan (4)",
+      "B": "(1) dan (2)",
+      "C": "(1) dan (3)",
+      "D": "(2) dan (4)",
+      "E": "(1), (2), dan (3)"
     },
     "correctAnswer": "A",
-    "explanation": "Pada model Sequenced, mata pelajaran tetap berdiri terpisah, tetapi topik-topik yang berkaitan disusun berurutan pada waktu yang sama agar saling menguatkan."
+    "explanation": "Pernyataan yang benar yaitu (2) konsep yang sebelumnya diajarkan terpisah-pisah dapat dipelajari lebih mendalam sekaligus hemat jam ketika dihubungkan lewat satu persoalan nyata; (3) memajang temuan dan pertanyaan siswa di dinding kelas menumbuhkan kebanggaan serta menjadi rujukan belajar aktif sepanjang tema berlangsung; (4) menghadirkan contoh lokal terdekat membuat konsep abstrak dalam buku teks jauh lebih bermakna bagi kehidupan harian peserta didik. Sebaliknya, yang keliru adalah (1) matematika tetap dipelajari utuh dan mendalam melalui konteks tema bermakna; penghematan waktu terjadi karena topik yang tumpang tindih dipadukan dalam satu penyelidikan terpadu."
   },
   {
     "id": "SPGK4411-10",
     "number": 10,
     "module": "Modul 2: Model-Model Pembelajaran Terpadu (Fogarty)",
-    "prompt": "Dalam satu pelajaran IPA tentang pernapasan manusia, guru sekaligus menanamkan target keterampilan berpikir mengklasifikasikan informasi (keterampilan berpikir) dan sikap kerja sama menjaga ketertiban percobaan (keterampilan sosial) di dalam satu aktivitas eksperimen tersebut. Model Fogarty yang digunakan adalah ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Pembelajaran Tematik Terintegrasi di SD:\n(1) Thread/Threaded yang mengabaikan isi konten pelajaran.\n(2) Ketika menyusun skenario kegiatan inti pada RPP/Modul Ajar Tematik Terintegrasi, kesalahan desain yang masih sering dilakukan guru adalah mencantumkan pertanyaan pemantik di kegiatan pendahuluan untuk mengaitkan pengalaman siswa.\n(3) Kegiatan pendahuluan tematik bertujuan mengaitkan skema pengalaman nyata siswa dengan tema baru sekaligus membangun rasa ingin tahu.\n(4) Pendekatan responsif budaya dan multibahasa awal menggunakan bahasa ibu serta media konkret sebagai jembatan efektif menuju penguasaan bahasa Indonesia.\n\nPernyataan yang TIDAK TEPAT atau keliru ditunjukkan oleh nomor ...",
     "options": {
-      "A": "Fragmented",
-      "B": "Webbed",
-      "C": "Sequenced",
-      "D": "Nested (Tersarang) karena menyisipkan beberapa target keterampilan (sosial, berpikir, konten) ke dalam satu mata pelajaran",
-      "E": "Thread/Threaded yang mengabaikan isi konten pelajaran"
+      "A": "(1) dan (3)",
+      "B": "(2) dan (4)",
+      "C": "(1), (2), dan (3)",
+      "D": "(1) dan (2)",
+      "E": "(2), (3), dan (4)"
     },
     "correctAnswer": "D",
-    "explanation": "Model Nested memadukan multi-target pembelajaran (konten materi, keterampilan berpikir, dan keterampilan sosial/organisasi) secara simultan dalam satu mata pelajaran."
+    "explanation": "Pernyataan yang keliru adalah (1) model Threaded tetap berfokus pada isi materi masing-masing pelajaran sambil menenun keterampilan berpikir atau sosial lintas topik—bukan menggantikan konten; (2) pertanyaan pemantik di awal pelajaran justru merupakan praktik baik yang dianjurkan untuk mengaktifkan skema pengetahuan siswa dan memancing rasa ingin tahu. Sebaliknya, pernyataan yang tepat yaitu (3) apersepsi yang berangkat dari pengalaman pribadi anak membantu menyambungkan pengetahuan lama dengan topik tema yang akan dijelajahi; (4) anak kelas awal memahami ide jauh lebih cepat bila gagasan baru dijembatani oleh kosakata akrab dan benda nyata di lingkungannya."
   },
   {
     "id": "SPGK4411-11",
@@ -157,11 +157,11 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "module": "Modul 3: Pemetaan KD & Jaringan Tema",
     "prompt": "Saat merancang perangkat pembelajaran tematik terintegrasi di kelas IV, seorang guru langsung memilih tema \"Pahlawan\" yang sedang populer lalu memaksa seluruh kompetensi Matematika tentang sudut dan Bahasa Indonesia tentang puisi masuk tanpa menelaah kesesuaian substansinya. Urutan langkah pemetaan tematik yang seharusnya dilakukan guru adalah ...",
     "options": {
-      "A": "membuat judul tema seindah mungkin terlebih dahulu lalu menghapus kompetensi dasar yang sulit masuk",
+      "A": "membuat judul tema seindah mungkin terlebih dahulu lalu menghapus kompetensi dasar yang sulit masuk, sesuai urutan materi pada buku teks utama kelas, sekaligus dilaksanakan dengan menekankan keseragaman pengerjaan tugas individu",
       "B": "memetakan kompetensi dasar/tujuan pembelajaran dari berbagai mata pelajaran terlebih dahulu, mengidentifikasi irisan keterkaitannya, lalu menetapkan tema pemersatu yang paling sesuai dan membentuk jaringan tema",
-      "C": "menetapkan soal ujian pilihan ganda sebelum menentukan tema dan kompetensi dasar",
-      "D": "mengambil daftar tema kelas VI untuk langsung dipakai tanpa penyesuaian pada kelas I",
-      "E": "menggabungkan seluruh mata pelajaran menjadi satu teks bacaan panjang tanpa tujuan pembelajaran"
+      "C": "menetapkan soal ujian pilihan ganda sebelum menentukan tema dan kompetensi dasar, berdasarkan ketercapaian target skor tes tertulis siswa pada akhir setiap tema belajar",
+      "D": "mengambil daftar tema kelas VI untuk langsung dipakai tanpa penyesuaian pada kelas I, untuk menjaga ketertiban pelaksanaan jam pelajaran reguler di dalam ruang kelas SD, sekaligus dilaksanakan mengikuti pola pengajaran klasikal yang berpusat pada penjelasan lisan dari guru",
+      "E": "menggabungkan berbagai mata pelajaran menjadi satu teks bacaan panjang tanpa tujuan pembelajaran, berdasarkan target skor tes tertulis akhir tema, sekaligus dilaksanakan untuk menjaga ketertiban pelaksanaan jam pelajaran reguler"
     },
     "correctAnswer": "B",
     "explanation": "Pemetaan tema dapat berangkat dari analisis KD/capaian pembelajaran untuk menemukan keterkaitan alami (atau jika tema sudah ditetapkan, tetap mengecek keterkaitan logis tanpa memaksakan KD yang tidak relevan)."
@@ -172,11 +172,11 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "module": "Modul 3: Pemetaan KD & Jaringan Tema",
     "prompt": "Apabila pada subtema tertentu terdapat satu Kompetensi Dasar (KD) Matematika, misalnya pembagian pecahan, yang tidak memiliki keterhubungan alami yang masuk akal dengan tema \"Indahnya Kebersamaan\", keputusan pedagogis paling bijak yang dianjurkan adalah ...",
     "options": {
-      "A": "tetap memaksakan cerita fiktif tentang membagi suku bangsa dengan pecahan desimal secara tidak logis",
-      "B": "meminta siswa mempelajari pembagian pecahan sendiri di rumah tanpa penjelasan guru",
-      "C": "menghapus kompetensi dasar Matematika tersebut dari kurikulum selama satu tahun penuh",
-      "D": "mengganti materi Matematika dengan kegiatan mewarnai pakaian adat Nusantara",
-      "E": "mengajarkan materi tersebut secara tersendiri (parsial/terpisah dari tema) agar keutuhan logika konsep matematikanya tidak terdistorsi oleh pemaksaan tema"
+      "A": "tetap memaksakan cerita fiktif tentang membagi suku bangsa dengan pecahan desimal secara tidak logis, sesuai urutan materi pada buku teks utama kelas",
+      "B": "meminta siswa mempelajari pembagian pecahan sendiri di rumah tanpa penjelasan guru, untuk menjaga ketertiban pelaksanaan jam pelajaran reguler",
+      "C": "menghapus kompetensi dasar Matematika tersebut dari kurikulum selama satu tahun penuh, dengan menekankan keseragaman pengerjaan tugas individu",
+      "D": "mengganti materi Matematika dengan kegiatan mewarnai pakaian adat Nusantara, mengikuti pola pengajaran klasikal yang berpusat pada penjelasan lisan dari guru",
+      "E": "mengajarkan materi tersebut secara tersendiri agar keutuhan logika konsep matematikanya tidak terdistorsi oleh pemaksaan tema"
     },
     "correctAnswer": "E",
     "explanation": "Prinsip pemetaan tematik terpadu melarang pemaksaan keterpaduan (forced integration); materi yang kurang cocok dipayungi tema diajarkan secara terpisah atau terhubung secara alami pada tema lain."
@@ -187,11 +187,11 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "module": "Modul 3: Pemetaan KD & Jaringan Tema",
     "prompt": "Dalam memilih tema pemersatu untuk pembelajaran tematik di SD, manakah kriteria tema berikut yang paling memenuhi syarat psikologis dan sosiokultural siswa SD kelas II di daerah pedesaan pesisir?",
     "options": {
-      "A": "Tema \"Dinamika Pasar Saham Internasional\" karena terdengar modern dan global",
-      "B": "Tema \"Sistem Perbankan Syariah dan Moneter Makro\" agar siswa melek ekonomi sejak dini",
+      "A": "Tema \"Dinamika Pasar Saham Internasional\" karena terdengar modern dan global, untuk menjaga ketertiban pelaksanaan jam pelajaran reguler",
+      "B": "Tema \"Sistem Perbankan Syariah dan Moneter Makro\" agar siswa melek ekonomi sejak dini, berdasarkan target skor tes tertulis akhir tema",
       "C": "Tema \"Lingkungan Pesisir dan Kehidupan Nelayan Sekitarku\" karena dekat dengan pengalaman nyata siswa, bermakna, dan kaya konteks lintas bidang studi",
-      "D": "Tema \"Teori Relativitas dan Mekanika Kuantum\" untuk melatih daya abstraksi anak",
-      "E": "Tema \"Tata Kota Metropolitan Bawah Tanah\" yang sama sekali asing bagi lingkungan anak"
+      "D": "Tema \"Teori Relativitas dan Mekanika Kuantum\" untuk melatih daya abstraksi anak, dengan menekankan keseragaman pengerjaan tugas individu",
+      "E": "Tema \"Tata Kota Metropolitan Bawah Tanah\" yang sama sekali asing bagi lingkungan anak, sesuai urutan materi pada buku teks utama kelas"
     },
     "correctAnswer": "C",
     "explanation": "Tema ideal di SD harus dekat dengan kehidupan nyata siswa (prinsip ekspansi lingkungan), menarik minat, bermakna, dan sesuai tingkat kematangan berpikir."
@@ -204,8 +204,8 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "options": {
       "A": "indikator pencapaian/tujuan belajar terukur serta gagasan kegiatan atau konsep penghubung antarmuatan pada setiap subtema",
       "B": "rincian jam istirahat sekolah dan jadwal piket kebersihan guru setiap hari",
-      "C": "nilai rata-rata ujian sekolah siswa lima tahun sebelumnya sebagai pembanding",
-      "D": "daftar nama penerbit buku paket serta harga cetak setiap lembar kerja",
+      "C": "nilai rata-rata ujian sekolah siswa lima tahun sebelumnya sebagai pembanding, dengan menekankan keseragaman pengerjaan tugas individu",
+      "D": "daftar nama penerbit buku paket serta harga cetak setiap lembar kerja, sesuai urutan materi pada buku teks utama kelas",
       "E": "daftar sanksi bagi siswa yang terlambat mengumpulkan buku tugas tematik"
     },
     "correctAnswer": "A",
@@ -218,8 +218,8 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "prompt": "Tema \"Energi dan Perubahannya\" pada kelas IV dijabarkan ke tiga subtema: (1) Sumber Energi, (2) Perubahan Energi, dan (3) Energi Alternatif. Pola penjabaran subtema tersebut mengikuti prinsip sekuens kurikulum berupa ...",
     "options": {
       "A": "acak tanpa hubungan prasyarat antara subtema pertama dan ketiga",
-      "B": "bergerak dari konsep abstrak tingkat lanjut menuju pengenalan benda konkret",
-      "C": "mengulang materi yang persis sama dari minggu pertama hingga minggu ketiga",
+      "B": "bergerak dari konsep abstrak tingkat lanjut menuju pengenalan benda konkret, dengan menekankan keseragaman pengerjaan tugas individu",
+      "C": "mengulang materi yang persis sama dari minggu pertama hingga minggu ketiga, untuk menjaga ketertiban pelaksanaan jam pelajaran reguler",
       "D": "gradasi konseptual yang logis dari pengenalan dasar -> proses perubahan -> penerapan solusi inovatif kontekstual",
       "E": "memisahkan topik IPA dari isu lingkungan dan literasi Bahasa Indonesia"
     },
@@ -230,31 +230,31 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "id": "SPGK4411-16",
     "number": 16,
     "module": "Modul 4: Perencanaan RPP / Modul Ajar Tematik Terintegrasi",
-    "prompt": "Ketika menyusun skenario kegiatan inti pada RPP/Modul Ajar Tematik Terintegrasi, kesalahan desain yang masih sering dilakukan guru adalah ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Pembelajaran Tematik Terintegrasi di SD:\n(1) Rubrik analitik berdimensi memungkinkan satu karya tematik autentik dinilai secara spesifik dan adil sesuai indikator masing-masing muatan pelajaran.\n(2) Ketika menyusun skenario kegiatan inti pada RPP/Modul Ajar Tematik Terintegrasi, kesalahan desain yang masih sering dilakukan guru adalah mencantumkan pertanyaan pemantik di kegiatan pendahuluan untuk mengaitkan pengalaman siswa.\n(3) Variasi modalitas aktivitas (eksplorasi, diskusi, praktik, refleksi) menjaga stamina atensi dan energi belajar anak SD sepanjang hari.\n(4) Waktu persiapan mengajar guru meningkat drastis karena harus memodifikasi contoh nyata.\n\nPernyataan yang BENAR dan sesuai konsep materi ditunjukkan oleh nomor ...",
     "options": {
-      "A": "merumuskan tujuan pembelajaran yang memadukan muatan konsep dan keterampilan proses siswa",
-      "B": "menuliskan \"Jam 1: Pelajaran IPA, Jam 2: Pelajaran Bahasa Indonesia, Jam 3: Pelajaran IPS\" secara terkotak sehingga proses belajar kembali terfragmentasi meski judulnya tematik",
-      "C": "menyiapkan Lembar Kerja Peserta Didik (LKPD) terpadu berbasis pengamatan nyata",
-      "D": "mencantumkan pertanyaan pemantik di kegiatan pendahuluan untuk mengaitkan pengalaman siswa",
-      "E": "merancang instrumen asesmen sikap, pengetahuan, dan keterampilan secara bersamaan"
+      "A": "(1) dan (2)",
+      "B": "(1) dan (3)",
+      "C": "(2) dan (4)",
+      "D": "(1), (2), dan (3)",
+      "E": "(2), (3), dan (4)"
     },
     "correctAnswer": "B",
-    "explanation": "Dalam RPP tematik terintegrasi, langkah kegiatan inti disusun sebagai rangkaian aktivitas utuh yang menyatu (tidak diberi sekat label pergantian mata pelajaran secara kaku)."
+    "explanation": "Pernyataan yang benar yaitu (1) kriteria terpisah dalam rubrik memastikan guru dapat memberi skor terukur untuk muatan Bahasa Indonesia, IPA, maupun SBdP dari satu proyek siswa; (3) pergantian aktivitas aktif-reflektif selaras dengan rentang konsentrasi anak SD agar tidak jenuh selama jam pembelajaran tematik. Sebaliknya, yang keliru adalah (2) pertanyaan pemantik di awal pelajaran justru merupakan praktik baik yang dianjurkan untuk mengaktifkan skema pengetahuan siswa dan memancing rasa ingin tahu; (4) alasan utama keunggulan efisiensi tematik bukan karena bertambahnya beban persiapan, melainkan perpaduan topik lintas muatan yang mencegah pengulangan materi."
   },
   {
     "id": "SPGK4411-17",
     "number": 17,
     "module": "Modul 4: Perencanaan RPP / Modul Ajar Tematik Terintegrasi",
-    "prompt": "Dalam merancang kegiatan pendahuluan (pembukaan) pembelajaran tematik bertema \"Pekerjaan di Sekitarku\", kegiatan apersepsi dan motivasi yang paling efektif adalah ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Pembelajaran Tematik Terintegrasi di SD:\n(1) Waktu persiapan mengajar guru meningkat drastis karena harus memodifikasi contoh nyata.\n(2) Asesmen tematik yang peka mencegah bias moda penilaian: kesulitan menulis tidak boleh menutupi penguasaan konsep sains anak yang dapat diukur secara lisan/praktik.\n(3) Untuk menumbuhkan kemandirian belajar dan rasa memiliki siswa dalam kelas tematik terintegrasi, pemanfaatan dinding kelas (learning wall) terbaik adalah memasang peraturan tata tertib larangan berbicara dengan huruf berukuran raksasa.\n(4) Pembelajaran tematik bersifat fleksibel dan responsif (teachable moment); pengalaman aktual siswa dapat dijadikan pintu masuk penguatan konsep tema.\n\nPernyataan yang BENAR dan sesuai konsep materi ditunjukkan oleh nomor ...",
     "options": {
-      "A": "langsung menyuruh siswa membuka buku halaman 45 dan mengerjakan soal pilihan ganda",
-      "B": "meminta seluruh siswa menghafal definisi kegiatan ekonomi produksi, distribusi, dan konsumsi",
-      "C": "membacakan kode Kompetensi Inti dan Kompetensi Dasar secara lengkap selama 15 menit",
-      "D": "mengoreksi tugas rumah minggu lalu satu per satu di meja guru tanpa melibatkan siswa",
-      "E": "mengajak siswa bercerita singkat tentang pekerjaan anggota keluarga/tetangga, menunjukkan foto profesi lokal, lalu mengajukan pertanyaan pemantik tentang saling ketergantungan antarpekerjaan"
+      "A": "(1) dan (2)",
+      "B": "(1) dan (3)",
+      "C": "(1), (2), dan (3)",
+      "D": "(2), (3), dan (4)",
+      "E": "(2) dan (4)"
     },
     "correctAnswer": "E",
-    "explanation": "Kegiatan pendahuluan tematik bertujuan mengaitkan skema pengalaman nyata siswa dengan tema baru sekaligus membangun rasa ingin tahu."
+    "explanation": "Pernyataan yang benar yaitu (2) memberi pilihan unjuk pemahaman lewat lisan atau praktik memastikan keterbatasan motorik menulis tidak menyembunyikan capaian sains siswa; (4) kejadian nyata yang hangat dialami siswa memberi konteks otentik yang sangat kuat untuk memperdalam tujuan pembelajaran tema. Sebaliknya, yang keliru adalah (1) alasan utama keunggulan efisiensi tematik bukan karena bertambahnya beban persiapan, melainkan perpaduan topik lintas muatan yang mencegah pengulangan materi; (3) dinding belajar yang efektif memajang peta konsep tema, hasil penyelidikan, karya anak, dan pertanyaan pemantik yang berkembang—bukan larangan sepihak yang mengekang komunikasi belajar."
   },
   {
     "id": "SPGK4411-18",
@@ -262,11 +262,11 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "module": "Modul 4: Perencanaan RPP / Modul Ajar Tematik Terintegrasi",
     "prompt": "Sebuah LKPD Tematik Terintegrasi dirancang untuk topik \"Menjaga Kelestarian Taman Sekolah\" kelas IV (memadukan IPA bagian tumbuhan, Bahasa Indonesia laporan observasi, dan SBdP sketsa). Struktur tugas LKPD yang paling mencerminkan keterpaduan tingkat tinggi adalah ...",
     "options": {
-      "A": "tiga bagian terpisah berisi 20 soal isian IPA, menyalin puisi bebas, dan mewarnai gambar rumah",
-      "B": "lembar soal teka-teki silang kosakata asing tanpa keluar melihat taman sekolah",
+      "A": "tiga bagian terpisah berisi 20 soal isian IPA, menyalin puisi bebas, dan mewarnai gambar rumah, sesuai urutan materi pada buku teks utama kelas",
+      "B": "lembar soal teka-teki silang kosakata asing tanpa keluar melihat taman sekolah, untuk menjaga ketertiban pelaksanaan jam pelajaran reguler",
       "C": "panduan menyelidiki tiga tanaman taman, mencatat fungsi bagiannya dalam laporan terstruktur, lalu membuat sketsa papan informasi perawatan tanaman untuk dipasang di taman",
-      "D": "tabel perkalian bilangan cacah yang ditempeli gambar daun di pojok halaman",
-      "E": "instruksi menyalin peraturan sekolah tentang larangan menginjak rumput halaman"
+      "D": "tabel perkalian bilangan cacah yang ditempeli gambar daun di pojok halaman, untuk menjaga ketertiban pelaksanaan jam pelajaran reguler di dalam ruang kelas SD",
+      "E": "instruksi menyalin peraturan sekolah tentang larangan menginjak rumput halaman, mengikuti pola pengajaran klasikal yang berpusat pada penjelasan lisan dari guru"
     },
     "correctAnswer": "C",
     "explanation": "LKPD tematik yang baik mengikat aktivitas penyelidikan ilmiah, ekspresi berbahasa autentik, dan produk visual/karya dalam satu alur misi bermakna."
@@ -277,10 +277,10 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "module": "Modul 4: Perencanaan RPP / Modul Ajar Tematik Terintegrasi",
     "prompt": "Bagaimana cara merumuskan Indikator Ketercapaian Tujuan Pembelajaran (IKTP) pada RPP tematik agar selaras dengan tuntutan HOTS dan memudahkan penyusunan asesmennya?",
     "options": {
-      "A": "Menggunakan kata kerja operasional yang dapat diukur dan diamati pada level analisis/evaluasi/kreasi (seperti membandingkan, menyimpulkan, merancang) beserta konteks materinya",
+      "A": "Menggunakan kata kerja operasional yang dapat diukur dan diamati pada level analisis/evaluasi/kreasi beserta konteks materinya",
       "B": "Menghapus komponen kondisi dan kriteria capaian agar tujuan pembelajaran tetap singkat",
-      "C": "Mengambil seluruh indikator langsung dari soal ujian tahun sebelumnya tanpa membaca karakteristik siswa",
-      "D": "Menggunakan kata kerja umum seperti \"memahami\" dan \"mengetahui\" untuk semua indikator",
+      "C": "Mengambil berbagai indikator langsung dari soal ujian tahun sebelumnya tanpa membaca karakteristik siswa, sesuai urutan materi pada buku teks utama kelas",
+      "D": "Menggunakan kata kerja umum seperti \"memahami\" dan \"mengetahui\" untuk sebagian besar indikator",
       "E": "Membuat satu indikator tunggal untuk merangkum lima belas pertemuan dalam satu bulan"
     },
     "correctAnswer": "A",
@@ -290,16 +290,16 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "id": "SPGK4411-20",
     "number": 20,
     "module": "Modul 4: Perencanaan RPP / Modul Ajar Tematik Terintegrasi",
-    "prompt": "Saat menyusun alokasi waktu pelaksanaan pembelajaran tematik satu hari (sekitar 5–6 jam pelajaran SD), penataan ritme belajar paling tepat agar siswa tidak cepat jenuh adalah ...",
+    "prompt": "Perhatikan pernyataan-pernyataan berikut pada mata kuliah Pembelajaran Tematik Terintegrasi di SD:\n(1) Salah satu ciri khas pembelajaran tematik terintegrasi yang berhasil terlihat saat berlangsungnya pembelajaran di kelas adalah guru menutup buku Bahasa Indonesia dan membunyikan bel keras setiap ganti mata pelajaran setiap 30 menit.\n(2) Pembelajaran tematik terintegrasi berpotensi menghemat waktu sekaligus memperdalam pemahaman dibandingkan pengajaran terpisah-pisah (separated subject) karena siswa kelas SD tidak perlu lagi mempelajari konsep matematika dasar.\n(3) Thread/Threaded yang mengabaikan isi konten pelajaran.\n(4) Pada model Sequenced, mata pelajaran tetap berdiri terpisah, tetapi topik-topik yang berkaitan disusun berurutan pada waktu yang sama agar saling menguatkan.\n\nPernyataan yang TIDAK TEPAT atau keliru ditunjukkan oleh nomor ...",
     "options": {
-      "A": "mengisi seluruh 5 jam pelajaran dengan latihan soal tertulis secara individual tanpa jeda gerak",
-      "B": "memulai hari dengan menyalin ringkasan tiga bab buku sekaligus di papan tulis",
-      "C": "menumpuk seluruh aktivitas eksperimen berat pada 15 menit terakhir sebelum pulang",
-      "D": "mengatur variasi kegiatan dinamis antara eksplorasi/pengamatan aktif, diskusi kolaboratif, praktik karya/gerak, dan refleksi terbimbing dengan transisi yang mulus",
-      "E": "mengganti seluruh jam pembelajaran tematik hari itu dengan menonton film hiburan"
+      "A": "(1) dan (2)",
+      "B": "(1) dan (3)",
+      "C": "(2) dan (4)",
+      "D": "(1), (2), dan (3)",
+      "E": "(2), (3), dan (4)"
     },
     "correctAnswer": "D",
-    "explanation": "Variasi modalitas aktivitas (eksplorasi, diskusi, praktik, refleksi) menjaga stamina atensi dan energi belajar anak SD sepanjang hari."
+    "explanation": "Pernyataan yang keliru adalah (1) pembelajaran tematik terintegrasi meniadakan sekat pergantian mata pelajaran secara kaku; muatan pelajaran mengalir alami mengikuti konteks tema; (2) matematika tetap dipelajari utuh dan mendalam melalui konteks tema bermakna; penghematan waktu terjadi karena topik yang tumpang tindih dipadukan dalam satu penyelidikan terpadu; (3) model Threaded tetap berfokus pada isi materi masing-masing pelajaran sambil menenun keterampilan berpikir atau sosial lintas topik—bukan menggantikan konten. Sebaliknya, pernyataan yang tepat yaitu (4) pengurutan jadwal paralel antar-topik serupa memudahkan siswa menangkap benang merah konsep di dua bidang studi sekaligus."
   },
   {
     "id": "SPGK4411-21",
@@ -307,11 +307,11 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "module": "Modul 5: Pelaksanaan & Pengelolaan Pembelajaran Tematik di Kelas",
     "prompt": "Dalam pelaksanaan pembelajaran tematik kelas I bertema \"Diriku\", guru menggunakan pendekatan sentra/sudut belajar (learning stations) di dalam kelas: sudut ukur tinggi badan, sudut baca buku bergambar anggota tubuh, dan sudut kartu kata nama indra. Tantangan pengelolaan kelas paling utama yang harus diantisipasi guru adalah ...",
     "options": {
-      "A": "memastikan seluruh sudut memakai warna taplak meja yang seragam tanpa gambar",
+      "A": "memastikan berbagai sudut memakai warna taplak meja yang seragam tanpa gambar, sebagai upaya mempercepat penuntasan seluruh kompetensi dasar sebelum pelaksanaan evaluasi akhir semester bersama",
       "B": "kejelasan instruksi tugas di tiap sudut, aturan rotasi kelompok yang tertib, serta pembagian pendampingan guru bagi sudut yang paling membutuhkan bimbingan",
-      "C": "melarang siswa berbicara satu sama lain saat berpindah antarsudut kegiatan",
-      "D": "membuat siswa kelas I berdiam diri di kursi masing-masing selama tiga jam penuh",
-      "E": "menggunakan teks soal ujian sepanjang dua halaman pada sudut membaca awal"
+      "C": "melarang siswa berbicara satu sama lain saat berpindah antarsudut kegiatan, sesuai urutan materi pada buku teks utama kelas, sekaligus dilaksanakan berdasarkan target skor tes tertulis akhir tema",
+      "D": "membuat siswa kelas I berdiam diri di kursi masing-masing selama tiga jam penuh, mengacu pada standar ketuntasan administratif yang ditetapkan di tingkat satuan pendidikan dasar setempat",
+      "E": "menggunakan teks soal ujian sepanjang dua halaman pada sudut membaca awal, dengan menekankan keseragaman pengerjaan tugas individu"
     },
     "correctAnswer": "B",
     "explanation": "Pengelolaan learning stations di SD menuntut instruksi visual/sederhana yang jelas, prosedur rotasi terlatih, dan penempatan guru strategis pada tugas yang menantang."
@@ -320,16 +320,16 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "id": "SPGK4411-22",
     "number": 22,
     "module": "Modul 5: Pelaksanaan & Pengelolaan Pembelajaran Tematik di Kelas",
-    "prompt": "Di tengah diskusi tema \"Peristiwa Alam\", seorang siswa tiba-tiba bertanya penuh antusias tentang gempa bumi yang baru terjadi di daerah tetangga semalam, padahal agenda hari itu membahas banjir. Sikap fleksibel paling tepat dalam pelaksanaan tematik terintegrasi adalah ...",
+    "prompt": "Cermati dua pernyataan berikut pada materi Pembelajaran Tematik Terintegrasi di SD:\nPernyataan: Dalam RPP tematik terintegrasi, langkah kegiatan inti disusun sebagai rangkaian aktivitas utuh yang menyatu (tidak diberi sekat label pergantian mata pelajaran secara kaku).\nAlasan: Model Nested memadukan multi-target pembelajaran (konten materi, keterampilan berpikir, dan keterampilan sosial/organisasi) secara simultan dalam satu mata pelajaran.\n\nAnalisis hubungan kebenaran antara Pernyataan dan Alasan di atas adalah ...",
     "options": {
-      "A": "menegur siswa karena membahas topik di luar halaman buku yang sedang dibuka",
-      "B": "menyuruh siswa tersebut diam dan menuliskan pertanyaannya seratus kali",
-      "C": "membuang seluruh rencana belajar banjir dan menggantinya dengan ujian mendadak tentang gunung berapi",
-      "D": "mengatakan gempa bumi tidak termasuk peristiwa alam yang perlu dipelajari siswa SD",
-      "E": "mengakui relevansi pertanyaan siswa, memfasilitasi diskusi singkat tentang kesiapsiagaan gempa sebagai jembatan alami tema peristiwa alam, lalu mengaitkannya kembali dengan fokus banjir"
+      "A": "Pernyataan benar, Alasan benar, dan keduanya menunjukkan hubungan sebab-akibat",
+      "B": "Pernyataan benar dan Alasan salah",
+      "C": "Pernyataan salah dan Alasan benar",
+      "D": "Pernyataan dan Alasan keduanya salah",
+      "E": "Pernyataan benar, Alasan benar, tetapi keduanya tidak menunjukkan hubungan sebab-akibat"
     },
     "correctAnswer": "E",
-    "explanation": "Pembelajaran tematik bersifat fleksibel dan responsif (teachable moment); pengalaman aktual siswa dapat dijadikan pintu masuk penguatan konsep tema."
+    "explanation": "Pernyataan pertama tepat karena RPP tematik merangkai aktivitas inti secara menyatu tanpa pembatas label pelajaran yang kaku. Pernyataan alasan juga benar karena model Nested memang memadukan konten materi, keterampilan berpikir, dan keterampilan sosial dalam satu mata pelajaran. Keduanya membahas aspek desain yang berbeda sehingga tidak berhubungan sebab-akibat."
   },
   {
     "id": "SPGK4411-23",
@@ -337,11 +337,11 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "module": "Modul 5: Pelaksanaan & Pengelolaan Pembelajaran Tematik di Kelas",
     "prompt": "Untuk mendukung pelaksanaan pembelajaran tematik terintegrasi yang kaya sumber belajar dengan biaya terjangkau di sekolah daerah, pemanfaatan lingkungan sekitar terbaik pada tema \"Wirausaha Lokal\" adalah ...",
     "options": {
-      "A": "membeli buku teks impor berbahasa asing untuk seluruh siswa kelas V",
-      "B": "menayangkan foto gedung pencakar langit di luar negeri tanpa konteks desa setempat",
+      "A": "membeli buku teks impor berbahasa asing untuk berbagai siswa kelas V, mengikuti pola pengajaran klasikal yang berpusat pada penjelasan lisan dari guru",
+      "B": "menayangkan foto gedung pencakar langit di luar negeri tanpa konteks desa setempat, dengan menekankan keseragaman pengerjaan tugas individu",
       "C": "mengundang pengrajin atau pelaku UMKM di sekitar sekolah sebagai narasumber autentik atau mengunjungi bengkel kerajinan terdekat dengan panduan wawancara lintas muatan",
-      "D": "meminta siswa mengarang cerita fiksi tentang pabrik robot tanpa data nyata",
-      "E": "mengisi seluruh jam pelajaran dengan mengerjakan LKS fotokopian bertuliskan soal definisi"
+      "D": "meminta siswa mengarang cerita fiksi tentang pabrik robot tanpa data nyata, untuk menjaga ketertiban pelaksanaan jam pelajaran reguler",
+      "E": "mengisi berbagai jam pelajaran dengan mengerjakan LKS fotokopian bertuliskan soal definisi, berdasarkan target skor tes tertulis akhir tema"
     },
     "correctAnswer": "C",
     "explanation": "Lingkungan masyarakat dan pelaku usaha lokal merupakan laboratorium sosial autentik yang menghidupkan keterampilan wawancara (B. Indonesia), IPS ekonomi, dan matematika usaha."
@@ -353,10 +353,10 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "prompt": "Saat mengajarkan tema \"Makanan Sehat\" di kelas V, keterpaduan paling bermakna antara muatan IPA (sistem pencernaan dan gizi seimbang), Bahasa Indonesia (iklan layanan masyarakat), dan Matematika (perbandingan proporsi) terwujud dalam kegiatan ...",
     "options": {
       "A": "menganalisis komposisi gizi bekal makan siang kelas, menghitung persentase karbohidrat-protein-sayur ideal, lalu merancang iklan poster ajakan \"Isi Piringku\"",
-      "B": "mewarnai gambar buah-buahan di lembar kerja tanpa mengetahui kandungan gizinya",
-      "C": "membaca nyaring resep makanan cepat saji dari majalah hiburan secara bergantian",
-      "D": "menghafal daftar vitamin A sampai K lalu mengerjakan tes perkalian angka ribuan terpisah",
-      "E": "mengumpulkan bungkus jajanan plastik ke tempat sampah tanpa membaca label gizinya"
+      "B": "mewarnai gambar buah-buahan di lembar kerja tanpa mengetahui kandungan gizinya, dengan menekankan keseragaman pengerjaan tugas individu",
+      "C": "membaca nyaring resep makanan cepat saji dari majalah hiburan secara bergantian, berdasarkan target skor tes tertulis akhir tema",
+      "D": "menghafal daftar vitamin A sampai K lalu mengerjakan tes perkalian angka ribuan terpisah, guna memudahkan pemeriksaan dan pemeringkatan hasil pekerjaan siswa secara kuantitatif",
+      "E": "mengumpulkan bungkus jajanan plastik ke tempat sampah tanpa membaca label gizinya, sesuai urutan materi pada buku teks utama kelas"
     },
     "correctAnswer": "A",
     "explanation": "Ketiga muatan terintegrasi secara fungsional: sains gizi dan pencernaan, numerasi proporsi/persentase, serta komunikasi persuasif iklan."
@@ -367,11 +367,11 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "module": "Modul 5: Pelaksanaan & Pengelolaan Pembelajaran Tematik di Kelas",
     "prompt": "Pada tahap penutup (kegiatan akhir) pembelajaran tematik terpadu, tindakan guru yang paling berperan mengikat kembali seluruh pengalaman belajar lintas muatan agar tidak terasa tercerai-berai di benak siswa adalah ...",
     "options": {
-      "A": "langsung menyuruh siswa berkemas tas begitu waktu menunjukkan pukul 12.00 tepat",
-      "B": "memberikan PR menyalin dua halaman buku teks tanpa membahas intisari pelajaran hari itu",
-      "C": "membacakan nilai hasil kerja kelompok dengan membandingkan kelompok terbaik dan terburuk",
+      "A": "langsung menyuruh siswa berkemas tas begitu waktu menunjukkan pukul 12.00 tepat, dengan menekankan keseragaman pengerjaan tugas individu",
+      "B": "memberikan PR menyalin dua halaman buku teks tanpa membahas intisari pelajaran hari itu, mengacu pada standar ketuntasan administratif yang ditetapkan di tingkat satuan pendidikan dasar setempat",
+      "C": "membacakan nilai hasil kerja kelompok dengan membandingkan kelompok terbaik dan terburuk, mengikuti pola pengajaran klasikal yang berpusat pada penjelasan lisan dari guru",
       "D": "memandu siswa menyusun rangkuman/peta pikiran terpadu yang menghubungkan temuan hari ini dengan tema besar, melakukan refleksi, dan memberi umpan balik penguatan",
-      "E": "memberikan kuis dadakan sepuluh soal hafalan nama tokoh pengarang buku tema"
+      "E": "memberikan kuis dadakan sepuluh soal hafalan nama tokoh pengarang buku tema, untuk menjaga ketertiban pelaksanaan jam pelajaran reguler"
     },
     "correctAnswer": "D",
     "explanation": "Kegiatan penutup menyintesis benang merah antarkonsep kembali ke payung tema dan menguatkan kesadaran reflektif siswa."
@@ -382,11 +382,11 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "module": "Modul 6: Asesmen Autentik dalam Pembelajaran Tematik Terintegrasi",
     "prompt": "Seorang guru melaksanakan pembelajaran tematik berbasis proyek membuat taman apotek hidup yang memadukan IPA, Bahasa Indonesia, dan PPKn, namun pada akhirnya penilaian hanya diambil dari tes pilihan ganda hafalan nama tanaman. Ketidaksesuaian ini melanggar prinsip asesmen tematik yaitu ...",
     "options": {
-      "A": "prinsip kepraktisan karena soal pilihan ganda memang selalu lebih baik daripada rubrik proyek",
-      "B": "prinsip keautentikan dan kesesuaian (alignment) antara proses pengalaman belajar terpadu dengan instrumen penilaian kinerja, produk, serta sikapnya",
-      "C": "prinsip objektivitas yang melarang guru mengamati kerja sama siswa selama praktik",
-      "D": "prinsip efisiensi yang mewajibkan nilai akhir hanya berasal dari satu kali tes kertas",
-      "E": "prinsip kerahasiaan karena siswa tidak boleh mengetahui kriteria penilaian sebelum proyek dimulai"
+      "A": "prinsip kepraktisan karena soal pilihan ganda memang umumnya lebih baik daripada rubrik proyek, sesuai urutan materi pada buku teks utama kelas",
+      "B": "prinsip keautentikan dan kesesuaian antara proses pengalaman belajar terpadu dengan instrumen penilaian kinerja, produk, serta sikapnya",
+      "C": "prinsip objektivitas yang melarang guru mengamati kerja sama siswa selama praktik, berdasarkan target skor tes tertulis akhir tema",
+      "D": "prinsip efisiensi yang mewajibkan nilai akhir hanya berasal dari satu kali tes kertas, mengikuti pola pengajaran klasikal yang berpusat pada penjelasan lisan dari guru",
+      "E": "prinsip kerahasiaan karena siswa tidak boleh mengetahui kriteria penilaian sebelum proyek dimulai, dengan menekankan keseragaman pengerjaan tugas individu"
     },
     "correctAnswer": "B",
     "explanation": "Pembelajaran tematik menuntut asesmen autentik multidimensi (kinerja, proyek, portofolio, observasi sikap, serta tes konsep) yang selaras dengan aktivitas belajarnya."
@@ -395,16 +395,16 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "id": "SPGK4411-27",
     "number": 27,
     "module": "Modul 6: Asesmen Autentik dalam Pembelajaran Tematik Terintegrasi",
-    "prompt": "Ketika menilai satu produk buku mini cerita bergambar bertema \"Kepahlawanan\" buatan siswa kelas IV, bagaimana guru tetap dapat memperoleh skor akurat untuk masing-masing muatan pelajaran (Bahasa Indonesia, IPS, dan Seni Rupa) untuk keperluan rapor?",
+    "prompt": "Cermati dua pernyataan berikut pada materi Pembelajaran Tematik Terintegrasi di SD:\nPernyataan: Efisiensi dan kedalaman pembelajaran terpadu hadir dari penggabungan materi/keterampilan yang saling menunjang dalam satu konteks penyelidikan yang utuh.\nAlasan: Waktu persiapan mengajar guru meningkat drastis karena harus memodifikasi contoh nyata.\n\nAnalisis hubungan kebenaran antara Pernyataan dan Alasan di atas adalah ...",
     "options": {
-      "A": "Memberikan satu angka perkiraan umum lalu menyalin angka yang sama persis ke semua mata pelajaran tanpa kriteria",
-      "B": "Mengadakan ujian tulis tambahan selama dua jam khusus menanyakan warna sampul buku mini",
-      "C": "Menyuruh siswa membuat tiga proyek terpisah yang tidak ada kaitannya sama sekali untuk tiap muatan",
-      "D": "Mengabaikan nilai Seni Rupa dan IPS dan hanya menilai kerapian tulisan tangan siswa",
-      "E": "Menggunakan rubrik analitik dengan kriteria terpisah: struktur kalimat dan ejaan (B. Indonesia), ketepatan nilai sejarah/peran tokoh (IPS), dan komposisi ilustrasi (Seni Rupa)"
+      "A": "Pernyataan benar, Alasan benar, dan keduanya menunjukkan hubungan sebab-akibat",
+      "B": "Pernyataan benar, Alasan benar, tetapi keduanya tidak menunjukkan hubungan sebab-akibat",
+      "C": "Pernyataan salah dan Alasan benar",
+      "D": "Pernyataan dan Alasan keduanya salah",
+      "E": "Pernyataan benar dan Alasan salah"
     },
     "correctAnswer": "E",
-    "explanation": "Rubrik analitik berdimensi memungkinkan satu karya tematik autentik dinilai secara spesifik dan adil sesuai indikator masing-masing muatan pelajaran."
+    "explanation": "Pernyataan pertama benar bahwa pembelajaran terpadu efisien serta memperdalam pemahaman melalui penyatuan materi saling menunjang. Namun alasan kedua keliru karena keunggulan tematik berasal dari integrasi konsep yang bermakna, bukan karena naiknya waktu penyiapan contoh."
   },
   {
     "id": "SPGK4411-28",
@@ -413,10 +413,10 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "prompt": "Penggunaan portofolio dalam pembelajaran tematik terintegrasi di SD lebih unggul dibandingkan nilai ulangan tunggal untuk menggambarkan perkembangan siswa karena ...",
     "options": {
       "A": "portofolio hanya berisi lembaran nilai ulangan harian yang paling tinggi saja",
-      "B": "portofolio membebaskan guru dari kewajiban memberikan umpan balik sepanjang semester",
+      "B": "portofolio membebaskan guru dari kewajiban memberikan umpan balik sepanjang semester, berdasarkan target skor tes tertulis akhir tema",
       "C": "portofolio menghimpun jejak karya terbaik dan proses perbaikan siswa dari waktu ke waktu disertai refleksi kemajuan belajarnya secara utuh",
-      "D": "portofolio menjamin seluruh siswa memperoleh nilai akhir yang seragam tanpa perbedaan",
-      "E": "portofolio hanya menilai kemampuan menghafal definisi dalam buku tematik siswa"
+      "D": "portofolio menjamin berbagai siswa memperoleh nilai akhir yang seragam tanpa perbedaan, sesuai urutan materi pada buku teks utama kelas",
+      "E": "portofolio hanya menilai kemampuan menghafal definisi dalam buku tematik siswa, dengan menekankan keseragaman pengerjaan tugas individu"
     },
     "correctAnswer": "C",
     "explanation": "Asesmen portofolio merekam pertumbuhan autentik keterampilan, pemahaman lintas bidang, serta kemampuan refleksi diri siswa secara longitudinal."
@@ -427,7 +427,7 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "module": "Modul 6: Asesmen Autentik dalam Pembelajaran Tematik Terintegrasi",
     "prompt": "Agar asesmen diri (self-assessment) dan penilaian antarteman (peer assessment) dalam kerja kelompok tematik kelas V berjalan objektif dan mendidik, perangkat yang paling tepat disediakan guru adalah ...",
     "options": {
-      "A": "daftar cek atau rubrik deskriptif sederhana dengan indikator perilaku konkret (misalnya: mendengarkan saat teman berbicara, menyelesaikan bagian tugas tepat waktu)",
+      "A": "daftar cek atau rubrik deskriptif sederhana dengan indikator perilaku konkret",
       "B": "angket rahasia untuk melaporkan siapa teman yang paling tidak disukai di kelas",
       "C": "daftar pertanyaan sulit beristilah evaluasi akademik perguruan tinggi",
       "D": "lembar kosong agar siswa bebas memberi nilai angka 1 sampai 100 kepada sahabat dekatnya",
@@ -440,31 +440,31 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "id": "SPGK4411-30",
     "number": 30,
     "module": "Modul 6: Asesmen Autentik dalam Pembelajaran Tematik Terintegrasi",
-    "prompt": "Dalam konteks penyusunan soal evaluasi tertulis bertema (tematik integratif) pada akhir subtema, manakah rancangan stimulus dan butir soal yang benar-benar mencerminkan keterpaduan bukan sekadar deretan soal terpisah?",
+    "prompt": "Manakah di antara pernyataan berikut terkait materi Pembelajaran Tematik Terintegrasi di SD yang TIDAK TEPAT?",
     "options": {
-      "A": "Menuliskan judul \"Tema 3\" di bagian atas kertas, lalu nomor 1 menanyakan ibu kota provinsi dan nomor 2 menanyakan rumus luas segitiga tanpa kaitan",
-      "B": "Memberikan soal dikte sepuluh kata acak yang tidak muncul dalam kegiatan belajar minggu itu",
-      "C": "Membuat seluruh butir soal hanya menanyakan halaman berapa sebuah gambar terdapat di buku siswa",
-      "D": "Menyajikan satu stimulus bacaan atau infografis kontekstual (misal data panen padi desa), lalu menurunkan serangkaian pertanyaan bernalar mulai dari makna paragraf, dampak sosial-ekonomi bagi petani, hingga perhitungan selisih hasil panennya",
-      "E": "Menghapus seluruh stimulus teks dan gambar agar kertas ujian lebih hemat tinta"
+      "A": "Dalam RPP tematik terintegrasi, langkah kegiatan inti disusun sebagai rangkaian aktivitas utuh yang menyatu (tidak diberi sekat label pergantian mata pelajaran secara kaku).",
+      "B": "Model Nested memadukan multi-target pembelajaran (konten materi, keterampilan berpikir, dan keterampilan sosial/organisasi) secara simultan dalam satu mata pelajaran.",
+      "C": "Asesmen tematik yang peka mencegah bias moda penilaian: kesulitan menulis tidak boleh menutupi penguasaan konsep sains anak yang dapat diukur secara lisan/praktik.",
+      "D": "Untuk menumbuhkan kemandirian belajar dan rasa memiliki siswa dalam kelas tematik terintegrasi, pemanfaatan dinding kelas (learning wall) terbaik adalah memasang peraturan tata tertib larangan berbicara dengan huruf berukuran raksasa.",
+      "E": "Simulasi pemilu kelas/sekolah mengintegrasikan literasi penyampaian visi, etika demokrasi PPKn, serta pengolahan data grafik Matematika dalam pengalaman nyata."
     },
     "correctAnswer": "D",
-    "explanation": "Penyusunan soal tematik integratif yang autentik menyajikan satu stimulus kontekstual terpadu lalu menurunkan rangkaian pertanyaan lintas muatan secara koheren."
+    "explanation": "Pilihan D keliru karena dinding belajar yang efektif memajang peta konsep tema, hasil penyelidikan, karya anak, dan pertanyaan pemantik yang berkembang—bukan larangan sepihak yang mengekang komunikasi belajar. Keempat pernyataan lainnya benar karena alur aktivitas terpadu menjaga kesatuan pengalaman belajar anak sehingga siswa mengaitkan makna sains, bahasa, dan matematika secara alamiah, dalam model bersarang (Nested), satu kegiatan pelajaran sekaligus melatih penguasaan materi pokok, kemampuan bernalar, dan keterampilan kolaborasi, memberi pilihan unjuk pemahaman lewat lisan atau praktik memastikan keterbatasan motorik menulis tidak menyembunyikan capaian sains siswa, dan praktik demokrasi sekolah menyatukan keterampilan berbahasa, nilai kewarganegaraan, dan literasi data secara serempak dan bermakna."
   },
   {
     "id": "SPGK4411-31",
     "number": 31,
     "module": "Modul 2: Model-Model Pembelajaran Terpadu (Fogarty)",
-    "prompt": "Model keterpaduan Fogarty manakah yang memadukan pembelajaran lintas mata pelajaran dengan menggunakan benang merah keterampilan umum (seperti keterampilan berpikir kritis, komunikasi, atau teknologi) yang ditenun ke dalam setiap mata pelajaran sepanjang semester?",
+    "prompt": "Berikut ini merupakan pernyataan yang benar mengenai konsep Pembelajaran Tematik Terintegrasi di SD, KECUALI ...",
     "options": {
-      "A": "Fragmented (Terpisah) yang membatasi keterampilan hanya pada satu mata pelajaran",
-      "B": "Threaded (Teralur/Tertenun) yang merajut keterampilan meta-kurikulum ke seluruh bidang studi",
-      "C": "Immersed (Terbenam) di mana seorang pakar mendalami spesialisasi tunggalnya sendiri",
-      "D": "Cellular (Terkotak) yang menolak keterkaitan antarbidang ilmu",
-      "E": "Isolated (Terisolasi) yang hanya berfokus pada hafalan definisi tiap bab"
+      "A": "Dalam RPP tematik terintegrasi, langkah kegiatan inti disusun sebagai rangkaian aktivitas utuh yang menyatu (tidak diberi sekat label pergantian mata pelajaran secara kaku).",
+      "B": "Salah satu ciri khas pembelajaran tematik terintegrasi yang berhasil terlihat saat berlangsungnya pembelajaran di kelas adalah guru menutup buku Bahasa Indonesia dan membunyikan bel keras setiap ganti mata pelajaran setiap 30 menit.",
+      "C": "Model Nested memadukan multi-target pembelajaran (konten materi, keterampilan berpikir, dan keterampilan sosial/organisasi) secara simultan dalam satu mata pelajaran.",
+      "D": "Asesmen tematik yang peka mencegah bias moda penilaian: kesulitan menulis tidak boleh menutupi penguasaan konsep sains anak yang dapat diukur secara lisan/praktik.",
+      "E": "Penyusunan soal tematik integratif yang autentik menyajikan satu stimulus kontekstual terpadu lalu menurunkan rangkaian pertanyaan lintas muatan secara koheren."
     },
     "correctAnswer": "B",
-    "explanation": "Model Threaded (Teralur) menenun benang keterampilan berpikir, sosial, atau belajar (meta-curriculum) lintas berbagai mata pelajaran."
+    "explanation": "Pilihan B keliru karena pembelajaran tematik terintegrasi meniadakan sekat pergantian mata pelajaran secara kaku; muatan pelajaran mengalir alami mengikuti konteks tema. Keempat pernyataan lainnya benar karena alur aktivitas terpadu menjaga kesatuan pengalaman belajar anak sehingga siswa mengaitkan makna sains, bahasa, dan matematika secara alamiah, dalam model bersarang (Nested), satu kegiatan pelajaran sekaligus melatih penguasaan materi pokok, kemampuan bernalar, dan keterampilan kolaborasi, memberi pilihan unjuk pemahaman lewat lisan atau praktik memastikan keterbatasan motorik menulis tidak menyembunyikan capaian sains siswa, dan satu stimulus nyata—misalnya poster pasar atau teks daur air—memungkinkan pengukuran kompetensi IPA, IPS, dan Bahasa tanpa pertanyaan terputus-putus."
   },
   {
     "id": "SPGK4411-32",
@@ -472,10 +472,10 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "module": "Modul 3: Pemetaan KD & Jaringan Tema",
     "prompt": "Seorang guru SD kelas III ingin merancang tema pembelajaran yang memadukan materi PPKn (makna bersatu dalam keberagaman), Bahasa Indonesia (kosakata cuaca dan kalimat efektif), serta Matematika (pecahan sederhana). Jembatan skenario aktivitas terpadu yang paling logis adalah ...",
     "options": {
-      "A": "siswa membuat makalah teori perubahan iklim global tanpa menyentuh konsep pecahan",
-      "B": "siswa menyalin tabel perkalian lalu menghafal nama-nama badai tropis dunia",
-      "C": "siswa menggambar bendera negara asing kemudian mengerjakan soal pengurangan bersusun ribuan",
-      "D": "siswa berolahraga lari cepat sementara guru membacakan sejarah kemerdekaan",
+      "A": "siswa membuat makalah teori perubahan iklim global tanpa menyentuh konsep pecahan, untuk menjaga ketertiban pelaksanaan jam pelajaran reguler di dalam ruang kelas SD, sekaligus dilaksanakan berdasarkan target skor tes tertulis akhir tema",
+      "B": "siswa menyalin tabel perkalian lalu menghafal nama-nama badai tropis dunia, dengan menekankan keseragaman pengerjaan tugas individu, sekaligus dilaksanakan sesuai urutan penyajian materi ajar terstruktur pada buku teks pegangan utama kelas",
+      "C": "siswa menggambar bendera negara asing kemudian mengerjakan soal pengurangan bersusun ribuan, sesuai urutan materi pada buku teks utama kelas, sekaligus dilaksanakan mengikuti pola pengajaran klasikal yang berpusat pada penjelasan lisan dari guru",
+      "D": "siswa berolahraga lari cepat sementara guru membacakan sejarah kemerdekaan, untuk menjaga ketertiban pelaksanaan jam pelajaran reguler, sekaligus dilaksanakan tanpa mengaitkan konsep teoretis dengan pengalaman konkret keseharian peserta didik",
       "E": "siswa membaca berita tentang gotong royong warga menjaga kebersihan selokan menghadapi musim hujan, mendiskusikan peran keberagaman warga, lalu mempraktikkan pembagian roti bekal kerja bakti menjadi pecahan 1/2, 1/3, dan 1/4"
     },
     "correctAnswer": "E",
@@ -487,11 +487,11 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "module": "Modul 4: Perencanaan RPP / Modul Ajar Tematik Terintegrasi",
     "prompt": "Mengapa dalam menyusun modul ajar/RPP tematik terintegrasi guru perlu mencantumkan strategi diferensiasi ringan (misal variasi kartu panduan atau pilihan produk)?",
     "options": {
-      "A": "Agar buku RPP terlihat lebih tebal saat pemeriksaan pengawas sekolah",
-      "B": "Agar siswa yang mengalami kesulitan belajar dipindahkan ke tema kelas di bawahnya sendirian",
+      "A": "Agar buku RPP terlihat lebih tebal saat pemeriksaan pengawas sekolah, untuk menjaga ketertiban pelaksanaan jam pelajaran reguler",
+      "B": "Agar siswa yang mengalami kesulitan belajar dipindahkan ke tema kelas di bawahnya sendirian, sesuai urutan materi pada buku teks utama kelas",
       "C": "Agar siswa berkecepatan belajar berbeda maupun minat beragam tetap dapat berpartisipasi bermakna pada tema bersama tanpa tertinggal ataupun bosan",
-      "D": "Agar guru tidak perlu menyiapkan alat peraga apa pun di dalam ruang kelas",
-      "E": "Agar seluruh siswa diwajibkan menghasilkan karya yang identik bentuk dan warnanya"
+      "D": "Agar guru tidak perlu menyiapkan alat peraga apa pun di dalam ruang kelas, dengan menekankan keseragaman pengerjaan tugas individu",
+      "E": "Agar berbagai siswa diwajibkan menghasilkan karya yang identik bentuk dan warnanya, berdasarkan target skor tes tertulis akhir tema"
     },
     "correctAnswer": "C",
     "explanation": "Pendekatan tematik inklusif tetap mengakomodasi keragaman kesiapan, minat, dan profil belajar siswa melalui scaffolding maupun pilihan ekspresi produk."
@@ -500,46 +500,46 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "id": "SPGK4411-34",
     "number": 34,
     "module": "Modul 5: Pelaksanaan & Pengelolaan Pembelajaran Tematik di Kelas",
-    "prompt": "Dalam penerapan pembelajaran tematik kelas VI di era Kurikulum Merdeka, sekolah menggunakan proyek penguatan profil pelajar di luar maupun terhubung dengan tema kelas untuk isu \"Suara Demokrasi\". Praktik paling autentik bagi siswa kelas VI SD adalah ...",
+    "prompt": "Dari pernyataan-pernyataan tentang Pembelajaran Tematik Terintegrasi di SD berikut ini, manakah yang KELIRU atau tidak sesuai dengan prinsip BMP?",
     "options": {
-      "A": "merancang proses pemilihan ketua kelas/ketua OSIS mini secara langsung mulai dari perumusan kriteria calon, kampanye santun, bilik suara, hingga penghitungan dan grafik hasil suara",
-      "B": "menghafal daftar singkatan lembaga tinggi negara dari buku panduan umum",
-      "C": "membacakan teori sistem pemilu nasional selama tiga minggu tanpa praktik kelas",
-      "D": "menyerahkan penunjukan ketua kelas sepenuhnya berdasarkan undian tertutup oleh guru",
-      "E": "menyuruh siswa menggambar kotak suara tanpa mendiskusikan nilai kejujuran dan musyawarah"
+      "A": "Pembelajaran tematik terintegrasi berpotensi menghemat waktu sekaligus memperdalam pemahaman dibandingkan pengajaran terpisah-pisah (separated subject) karena siswa kelas SD tidak perlu lagi mempelajari konsep matematika dasar.",
+      "B": "Dalam RPP tematik terintegrasi, langkah kegiatan inti disusun sebagai rangkaian aktivitas utuh yang menyatu (tidak diberi sekat label pergantian mata pelajaran secara kaku).",
+      "C": "Model Nested memadukan multi-target pembelajaran (konten materi, keterampilan berpikir, dan keterampilan sosial/organisasi) secara simultan dalam satu mata pelajaran.",
+      "D": "Asesmen tematik yang peka mencegah bias moda penilaian: kesulitan menulis tidak boleh menutupi penguasaan konsep sains anak yang dapat diukur secara lisan/praktik.",
+      "E": "Penyusunan soal tematik integratif yang autentik menyajikan satu stimulus kontekstual terpadu lalu menurunkan rangkaian pertanyaan lintas muatan secara koheren."
     },
     "correctAnswer": "A",
-    "explanation": "Simulasi pemilu kelas/sekolah mengintegrasikan literasi penyampaian visi, etika demokrasi PPKn, serta pengolahan data grafik Matematika dalam pengalaman nyata."
+    "explanation": "Pilihan A keliru karena matematika tetap dipelajari utuh dan mendalam melalui konteks tema bermakna; penghematan waktu terjadi karena topik yang tumpang tindih dipadukan dalam satu penyelidikan terpadu. Keempat pernyataan lainnya benar karena alur aktivitas terpadu menjaga kesatuan pengalaman belajar anak sehingga siswa mengaitkan makna sains, bahasa, dan matematika secara alamiah, dalam model bersarang (Nested), satu kegiatan pelajaran sekaligus melatih penguasaan materi pokok, kemampuan bernalar, dan keterampilan kolaborasi, memberi pilihan unjuk pemahaman lewat lisan atau praktik memastikan keterbatasan motorik menulis tidak menyembunyikan capaian sains siswa, dan satu stimulus nyata—misalnya poster pasar atau teks daur air—memungkinkan pengukuran kompetensi IPA, IPS, dan Bahasa tanpa pertanyaan terputus-putus."
   },
   {
     "id": "SPGK4411-35",
     "number": 35,
     "module": "Modul 1: Landasan & Karakteristik Pembelajaran Tematik Terintegrasi",
-    "prompt": "Apa dampak negatif paling nyata jika seorang guru hanya mengandalkan Buku Siswa tematik terbitan pusat secara kaku tanpa mengadaptasinya dengan konteks budaya, alam, dan kebutuhan siswa di daerahnya?",
+    "prompt": "Semua pernyataan berikut sesuai dengan kajian Pembelajaran Tematik Terintegrasi di SD, KECUALI ...",
     "options": {
-      "A": "Siswa menjadi terlalu cepat menguasai seluruh konsep ilmu pengetahuan abstrak",
-      "B": "Waktu persiapan mengajar guru meningkat drastis karena harus memodifikasi contoh nyata",
-      "C": "Siswa akan lebih mudah menghafal kearifan lokal desanya sendiri secara otomatis",
-      "D": "Pembelajaran kehilangan relevansi kontekstualnya (misalnya anak pegunungan terus membahas transportasi kereta bawah tanah kota besar sementara potensi lokalnya terabaikan)",
-      "E": "Buku siswa pusat menjadi rusak fisiknya akibat sering dibuka saat pembelajaran"
+      "A": "Kegiatan pendahuluan tematik bertujuan mengaitkan skema pengalaman nyata siswa dengan tema baru sekaligus membangun rasa ingin tahu.",
+      "B": "Model Threaded (Teralur) menenun benang keterampilan berpikir, sosial, atau belajar (meta-curriculum) lintas berbagai mata pelajaran.",
+      "C": "Dinding belajar interaktif mendokumentasikan perjalanan berpikir dan karya siswa dalam satu tema sebagai sumber rujukan hidup bersama.",
+      "D": "Waktu persiapan mengajar guru meningkat drastis karena harus memodifikasi contoh nyata.",
+      "E": "Variasi modalitas aktivitas (eksplorasi, diskusi, praktik, refleksi) menjaga stamina atensi dan energi belajar anak SD sepanjang hari."
     },
     "correctAnswer": "D",
-    "explanation": "Buku teks adalah rujukan standar; guru profesional mengkontekstualisasikan tema dan contoh agar selaras dengan realitas budaya serta lingkungan anak setempat."
+    "explanation": "Pilihan D keliru karena alasan utama keunggulan efisiensi tematik bukan karena bertambahnya beban persiapan, melainkan perpaduan topik lintas muatan yang mencegah pengulangan materi. Keempat pernyataan lainnya benar karena apersepsi yang berangkat dari pengalaman pribadi anak membantu menyambungkan pengetahuan lama dengan topik tema yang akan dijelajahi, setiap pelajaran tetap mengajarkan kontennya sambil menyisipkan benang fokus keterampilan yang sama seperti memprediksi atau bekerja sama, memajang temuan dan pertanyaan siswa di dinding kelas menumbuhkan kebanggaan serta menjadi rujukan belajar aktif sepanjang tema berlangsung, dan pergantian aktivitas aktif-reflektif selaras dengan rentang konsentrasi anak SD agar tidak jenuh selama jam pembelajaran tematik."
   },
   {
     "id": "SPGK4411-36",
     "number": 36,
     "module": "Modul 6: Asesmen Autentik dalam Pembelajaran Tematik Terintegrasi",
-    "prompt": "Guru kelas II mengamati selama pembelajaran tematik bahwa Andi mampu menjelaskan dengan lancar secara lisan cara merawat tanaman di kebun sekolah, namun selalu gagal mendapat nilai baik pada tes tertulis karena masih kesulitan menulis kalimat panjang. Keputusan penilaian paling adil dan akurat adalah ...",
+    "prompt": "Manakah di antara pernyataan berikut terkait materi Pembelajaran Tematik Terintegrasi di SD yang TIDAK TEPAT?",
     "options": {
-      "A": "menyimpulkan Andi sama sekali tidak memahami konsep IPA tentang perawatan tanaman",
-      "B": "memisahkan pencapaian pemahaman sainsnya melalui asesmen lisan/unjuk kerja (Andi tuntas di IPA) sambil memberi pendampingan menulis terstruktur untuk keterampilan menulisnya",
-      "C": "memberikan nilai nol pada pelajaran Bahasa Indonesia sekaligus IPA tanpa asesmen alternatif",
-      "D": "menggantikan semua tugas menulis di kelas II dengan kegiatan menyanyi sepanjang semester",
-      "E": "meminta teman sebangku Andi menuliskan seluruh jawaban ujian tertulisnya secara diam-diam"
+      "A": "Kegiatan pendahuluan tematik bertujuan mengaitkan skema pengalaman nyata siswa dengan tema baru sekaligus membangun rasa ingin tahu.",
+      "B": "Thread/Threaded yang mengabaikan isi konten pelajaran.",
+      "C": "Model Threaded (Teralur) menenun benang keterampilan berpikir, sosial, atau belajar (meta-curriculum) lintas berbagai mata pelajaran.",
+      "D": "Dinding belajar interaktif mendokumentasikan perjalanan berpikir dan karya siswa dalam satu tema sebagai sumber rujukan hidup bersama.",
+      "E": "Variasi modalitas aktivitas (eksplorasi, diskusi, praktik, refleksi) menjaga stamina atensi dan energi belajar anak SD sepanjang hari."
     },
     "correctAnswer": "B",
-    "explanation": "Asesmen tematik yang peka mencegah bias moda penilaian: kesulitan menulis tidak boleh menutupi penguasaan konsep sains anak yang dapat diukur secara lisan/praktik."
+    "explanation": "Pilihan B keliru karena model Threaded tetap berfokus pada isi materi masing-masing pelajaran sambil menenun keterampilan berpikir atau sosial lintas topik—bukan menggantikan konten. Keempat pernyataan lainnya benar karena apersepsi yang berangkat dari pengalaman pribadi anak membantu menyambungkan pengetahuan lama dengan topik tema yang akan dijelajahi, setiap pelajaran tetap mengajarkan kontennya sambil menyisipkan benang fokus keterampilan yang sama seperti memprediksi atau bekerja sama, memajang temuan dan pertanyaan siswa di dinding kelas menumbuhkan kebanggaan serta menjadi rujukan belajar aktif sepanjang tema berlangsung, dan pergantian aktivitas aktif-reflektif selaras dengan rentang konsentrasi anak SD agar tidak jenuh selama jam pembelajaran tematik."
   },
   {
     "id": "SPGK4411-37",
@@ -551,7 +551,7 @@ export const SPGK4411_QUESTIONS: Question[] = [
       "B": "Connected",
       "C": "Monodisiplin terisolasi",
       "D": "Sequenced tanpa komunikasi antar-guru",
-      "E": "Shared (Terbagi/Berbagi) karena dua disiplin ilmu merencanakan dan memadukan konsep serta keterampilan yang tumpang-tindih bersama-sama"
+      "E": "Shared (Terbagi/Berbagi)"
     },
     "correctAnswer": "E",
     "explanation": "Model Shared terjadi saat dua mata pelajaran atau dua pengajar berkolaborasi memadukan konsep, sikap, atau keterampilan yang beririsan menjadi satu pengalaman belajar."
@@ -575,16 +575,16 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "id": "SPGK4411-39",
     "number": 39,
     "module": "Modul 5: Pelaksanaan & Pengelolaan Pembelajaran Tematik di Kelas",
-    "prompt": "Seorang guru SD kelas I mengajar di kelas yang berisi siswa dengan latar belakang bahasa ibu daerah yang sangat kuat sehingga sebagian belum lancar berbahasa Indonesia formal. Dalam pelaksanaan tematik terintegrasi, strategi komunikasi paling efektif adalah ...",
+    "prompt": "Berikut ini merupakan pernyataan yang benar mengenai konsep Pembelajaran Tematik Terintegrasi di SD, KECUALI ...",
     "options": {
-      "A": "menggunakan media gambar, peragaan konkret, serta menjembatani kosakata bahasa daerah yang dikenal anak menuju istilah bahasa Indonesia secara hangat dan bertahap",
-      "B": "melarang total penggunaan bahasa ibu meskipun anak tampak kebingungan memahami instruksi dasar",
-      "C": "membacakan teks buku tematik sangat cepat agar siswa terpaksa menyesuaikan diri",
-      "D": "menempatkan seluruh siswa yang berbahasa daerah di barisan paling belakang tanpa interaksi",
-      "E": "mengganti seluruh pembelajaran kelas I dengan tes tertulis berbahasa Indonesia baku"
+      "A": "Ketika menyusun skenario kegiatan inti pada RPP/Modul Ajar Tematik Terintegrasi, kesalahan desain yang masih sering dilakukan guru adalah mencantumkan pertanyaan pemantik di kegiatan pendahuluan untuk mengaitkan pengalaman siswa.",
+      "B": "Dalam RPP tematik terintegrasi, langkah kegiatan inti disusun sebagai rangkaian aktivitas utuh yang menyatu (tidak diberi sekat label pergantian mata pelajaran secara kaku).",
+      "C": "Model Nested memadukan multi-target pembelajaran (konten materi, keterampilan berpikir, dan keterampilan sosial/organisasi) secara simultan dalam satu mata pelajaran.",
+      "D": "Asesmen tematik yang peka mencegah bias moda penilaian: kesulitan menulis tidak boleh menutupi penguasaan konsep sains anak yang dapat diukur secara lisan/praktik.",
+      "E": "Penyusunan soal tematik integratif yang autentik menyajikan satu stimulus kontekstual terpadu lalu menurunkan rangkaian pertanyaan lintas muatan secara koheren."
     },
     "correctAnswer": "A",
-    "explanation": "Pendekatan responsif budaya dan multibahasa awal menggunakan bahasa ibu serta media konkret sebagai jembatan efektif menuju penguasaan bahasa Indonesia."
+    "explanation": "Pilihan A keliru karena pertanyaan pemantik di awal pelajaran justru merupakan praktik baik yang dianjurkan untuk mengaktifkan skema pengetahuan siswa dan memancing rasa ingin tahu. Keempat pernyataan lainnya benar karena alur aktivitas terpadu menjaga kesatuan pengalaman belajar anak sehingga siswa mengaitkan makna sains, bahasa, dan matematika secara alamiah, dalam model bersarang (Nested), satu kegiatan pelajaran sekaligus melatih penguasaan materi pokok, kemampuan bernalar, dan keterampilan kolaborasi, memberi pilihan unjuk pemahaman lewat lisan atau praktik memastikan keterbatasan motorik menulis tidak menyembunyikan capaian sains siswa, dan satu stimulus nyata—misalnya poster pasar atau teks daur air—memungkinkan pengukuran kompetensi IPA, IPS, dan Bahasa tanpa pertanyaan terputus-putus."
   },
   {
     "id": "SPGK4411-40",
@@ -593,10 +593,10 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "prompt": "Untuk melengkapi buku laporan hasil belajar orang tua agar tidak sekadar menampilkan deretan angka mentah yang sulit dipahami maknanya bagi perkembangan anak, deskripsi capaian tematik sebaiknya memuat ...",
     "options": {
       "A": "peringkat juara kelas dari urutan 1 sampai 30 disertai nilai terendah teman lainnya",
-      "B": "kalimat seragam hasil salin-tempel yang sama persis untuk seluruh tiga puluh siswa di kelas",
-      "C": "komentar singkat mengenai sikap kepatuhan siswa saat upacara bendera hari Senin saja",
-      "D": "gambaran spesifik kompetensi yang sudah dikuasai sangat baik oleh siswa, area yang masih perlu bimbingan lanjutan, serta saran dukungan konkret bagi orang tua di rumah",
-      "E": "daftar lengkap seluruh kesalahan ejaan siswa sepanjang satu semester penuh"
+      "B": "kalimat seragam hasil salin-tempel yang sama persis untuk berbagai tiga puluh siswa di kelas, sesuai urutan materi pada buku teks utama kelas",
+      "C": "komentar singkat mengenai sikap kepatuhan siswa saat upacara bendera hari Senin saja, berdasarkan target skor tes tertulis akhir tema",
+      "D": "gambaran spesifik kompetensi yang sudah dikuasai sangat baik oleh siswa, area yang masih perlu bimbingan lanjutan",
+      "E": "daftar lengkap berbagai kesalahan ejaan siswa sepanjang satu semester penuh"
     },
     "correctAnswer": "D",
     "explanation": "Laporan deskriptif bermakna mengomunikasikan kekuatan aktual peserta didik, kebutuhan bimbingan, dan kemitraan tindak lanjut bersama orang tua."
@@ -607,11 +607,11 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "module": "Modul 3: Pemetaan KD & Jaringan Tema",
     "prompt": "Perhatikan skenario pembelajaran tematik kelas IV: Pagi hari siswa menyimak cerita rakyat asal mula danau, kemudian mengukur volume air dengan gelas ukur, dan diakhiri membuat kerajinan lipat kertas perahu. Evaluasi paling tepat terhadap kohesivitas jaringan tema tersebut adalah ...",
     "options": {
-      "A": "sudah sangat terpadu karena semua benda yang dipakai di kelas berwarna biru seperti air",
+      "A": "sudah sangat terpadu karena sebagian besar benda yang dipakai di kelas berwarna biru seperti air, mengikuti pola pengajaran klasikal yang berpusat pada penjelasan lisan dari guru",
       "B": "kurang padu secara konseptual karena kegiatan tampak sekadar ditempel kata \"air\" tanpa benang merah tujuan pemahaman atau pemecahan masalah yang mengikat ketiga aktivitas",
-      "C": "sempurna karena siswa melakukan tiga aktivitas berbeda tanpa perlu mengaitkannya saat penutup",
-      "D": "berhasil karena tidak membutuhkan bahan ajar cetak maupun lembar kerja pengamatan",
-      "E": "ideal apabila guru menambahkan tes hafalan nama-nama samudra dunia di akhir jam"
+      "C": "sempurna karena siswa melakukan tiga aktivitas berbeda tanpa perlu mengaitkannya saat penutup, guna memudahkan pemeriksaan dan pemeringkatan hasil pekerjaan siswa secara kuantitatif",
+      "D": "berhasil karena tidak membutuhkan bahan ajar cetak maupun lembar kerja pengamatan, mengacu pada standar ketuntasan administratif yang ditetapkan di tingkat satuan pendidikan dasar setempat",
+      "E": "ideal apabila guru menambahkan tes hafalan nama-nama samudra dunia di akhir jam, dengan menekankan keseragaman pengerjaan tugas individu"
     },
     "correctAnswer": "B",
     "explanation": "Sekadar mengumpulkan kata kunci sejenis (\"danau\", \"gelas air\", \"perahu\") tanpa tujuan pemahaman terpadu yang saling memperkuat termasuk keterpaduan semu/dangkal."
@@ -622,10 +622,10 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "module": "Modul 5: Pelaksanaan & Pengelolaan Pembelajaran Tematik di Kelas",
     "prompt": "Sekolah menerapkan sistem pembelajaran tematik terintegrasi, namun di akhir pekan guru mengeluh materi Matematika tertinggal jauh karena terlalu lama membahas bacaan cerita. Solusi manajemen perencanaan dan pelaksanaan terbaik adalah ...",
     "options": {
-      "A": "menghapus seluruh kegiatan membaca cerita agar seluruh jam dipakai berhitung cepat",
-      "B": "melewati dua bab Matematika yang dianggap paling sulit dipahami siswa kelas rendah",
-      "C": "memberikan sisa materi Matematika seluruhnya menjadi pekerjaan rumah orang tua",
-      "D": "mengurangi durasi istirahat siswa selama 30 menit setiap hari",
+      "A": "mengurangi peran kegiatan membaca cerita agar berbagai jam dipakai berhitung cepat, sebagai upaya mempercepat penuntasan seluruh kompetensi dasar sebelum pelaksanaan evaluasi akhir semester bersama",
+      "B": "melewati dua bab Matematika yang dianggap paling sulit dipahami siswa kelas rendah, sesuai urutan materi pada buku teks utama kelas, sekaligus dilaksanakan berdasarkan target skor tes tertulis akhir tema",
+      "C": "memberikan sisa materi Matematika seluruhnya menjadi pekerjaan rumah orang tua, dengan menekankan keseragaman pengerjaan tugas individu, sekaligus dilaksanakan untuk menjaga ketertiban pelaksanaan jam pelajaran reguler",
+      "D": "mengurangi durasi istirahat siswa selama 30 menit setiap hari, untuk menjaga ketertiban pelaksanaan jam pelajaran reguler di dalam ruang kelas SD, sekaligus dilaksanakan mengikuti pola pengajaran klasikal yang berpusat pada penjelasan lisan dari guru",
       "E": "mengalokasikan waktu secara proporsional dalam matriks mingguan, memperjelas fokus indikator tiap aktivitas, dan menimbang pembelajaran parsial untuk materi matematika berjenjang khusus"
     },
     "correctAnswer": "E",
@@ -637,10 +637,10 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "module": "Modul 1: Landasan & Karakteristik Pembelajaran Tematik Terintegrasi",
     "prompt": "Dalam perspektif teori kecerdasan majemuk (Multiple Intelligences) Howard Gardner, mengapa pembelajaran tematik terintegrasi membuka peluang keberhasilan lebih luas bagi seluruh siswa SD?",
     "options": {
-      "A": "Karena memaksa seluruh siswa hanya berprestasi melalui kemampuan menghafal teks linguistik",
+      "A": "Karena memaksa berbagai siswa hanya berprestasi melalui kemampuan menghafal teks linguistik",
       "B": "Karena menghapus kebutuhan evaluasi terhadap kemampuan logis-matematis siswa",
-      "C": "Karena ragam aktivitas terpadu dalam satu tema (mengamati alam, berdiskusi, menghitung, berkarya seni, bergerak) memberi banyak pintu masuk sesuai kekuatan kecerdasan tiap anak",
-      "D": "Karena seluruh siswa SD dinilai memiliki tingkat kecerdasan musikal dan kinestetik yang identik",
+      "C": "Karena ragam aktivitas terpadu dalam satu tema memberi banyak pintu masuk sesuai kekuatan kecerdasan tiap anak",
+      "D": "Karena berbagai siswa SD dinilai memiliki tingkat kecerdasan musikal dan kinestetik yang identik",
       "E": "Karena kecerdasan anak bersifat tetap sejak lahir dan tidak dapat berkembang lewat variasi aktivitas"
     },
     "correctAnswer": "C",
@@ -653,10 +653,10 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "prompt": "Saat memanfaatkan sumber belajar digital pada pembelajaran tematik kelas V tentang \"Organ Gerak Hewan dan Manusia\", langkah persiapan guru yang paling menjamin keamanan dan efektivitas belajar siswa adalah ...",
     "options": {
       "A": "memilih dan mengurasi video animasi 3D mekanisme sendi yang akurat, menyiapkan jeda tanya jawab terstruktur, lalu mengaitkannya dengan model lengan karton buatan siswa",
-      "B": "membebaskan siswa mencari sendiri video di internet tanpa pratinjau maupun panduan pertanyaan",
-      "C": "menayangkan film dokumenter berbahasa asing berdurasi 90 menit tanpa terjemahan",
-      "D": "menggantikan seluruh kegiatan gerak fisik dan diskusi kelas dengan tugas merangkum komentar daring",
-      "E": "mewajibkan siswa membuat akun media sosial pribadi di jam pelajaran sekolah dasar"
+      "B": "membebaskan siswa mencari sendiri video di internet tanpa pratinjau maupun panduan pertanyaan, sesuai urutan materi pada buku teks utama kelas",
+      "C": "menayangkan film dokumenter berbahasa asing berdurasi 90 menit tanpa terjemahan, untuk menjaga ketertiban pelaksanaan jam pelajaran reguler",
+      "D": "menggantikan berbagai kegiatan gerak fisik dan diskusi kelas dengan tugas merangkum komentar daring, sesuai urutan penyajian materi ajar terstruktur pada buku teks pegangan utama kelas",
+      "E": "mewajibkan siswa membuat akun media sosial pribadi di jam pelajaran sekolah dasar, dengan menekankan keseragaman pengerjaan tugas individu"
     },
     "correctAnswer": "A",
     "explanation": "Kurasi media digital oleh guru yang dipadukan dengan diskusi interaktif dan peragaan fisik memastikan akurasi ilmiah sekaligus keterlibatan aktif siswa."
@@ -664,17 +664,17 @@ export const SPGK4411_QUESTIONS: Question[] = [
   {
     "id": "SPGK4411-45",
     "number": 45,
-    "module": "Modul 6: Asesmen Autentik dalam Pembelajaran Tematik Terintegrasi",
-    "prompt": "Dalam asesmen unjuk kerja (performance assessment) presentasi proyek tematik kelompok, sering muncul kerancuan karena siswa yang paling cerewet otomatis mendapat skor tertinggi meskipun datanya keliru. Perbaikan instrumen penilaian paling tepat adalah ...",
+    "module": "Modul 2: Model-Model Pembelajaran Terpadu (Fogarty)",
+    "prompt": "\"Integrasi kurikulum tidak tunggal bentuknya, melainkan membentang dalam sepuluh model spektrum mulai dari keterpaduan dalam satu disiplin ilmu (Fragmented, Connected, Nested), lintas beberapa disiplin ilmu (Sequenced, Shared, Webbed, Threaded, Integrated), hingga dalam diri pebelajar sendiri (Immersed, Networked).\" Klasifikasi sepuluh model pembelajaran terpadu tersebut dikemukakan oleh ...",
     "options": {
-      "A": "menetapkan nilai berdasarkan lamanya waktu presentasi dalam satuan menit",
-      "B": "menghapus sesi presentasi kelompok agar siswa yang pemalu merasa aman",
-      "C": "menyerahkan seluruh penilaian presentasi kepada suara tepuk tangan penonton kelas",
-      "D": "menyusun rubrik yang membagi bobot jelas antara ketepatan substansi materi lintas muatan, kejelasan penyampaian, kualitas kerja sama tim, dan kemampuan menjawab pertanyaan",
-      "E": "hanya menilai kerapian seragam dan posisi berdiri siswa di depan papan tulis"
+      "A": "Robin Fogarty",
+      "B": "Robert M. Gagné",
+      "C": "Noam Chomsky",
+      "D": "B.F. Skinner",
+      "E": "Ferdinand de Saussure"
     },
-    "correctAnswer": "D",
-    "explanation": "Rubrik berkriteria menjaga validitas penilaian unjuk kerja sehingga kelancaran bicara tidak menutupi ketepatan konten konsep dan kontribusi kolaboratif."
+    "correctAnswer": "A",
+    "explanation": "Robin Fogarty merumuskan sepuluh model integrasi kurikulum dalam buku How to Integrate the Curricula, dengan model Connected, Webbed, dan Integrated menjadi tiga model paling lazim diterapkan di SD."
   },
   {
     "id": "SPGK4411-46",
@@ -683,7 +683,7 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "prompt": "Jika siswa kelas VI diberi kebebasan mendalami satu topik minat penelitian kecilnya sendiri (misal sistem pengairan sawah desanya) dengan membangun jejaring bertanya kepada penyuluh pertanian, insinyur desa, dan pustakawan lintas sumber daya luar kelas, model Fogarty tertinggi yang tercermin adalah ...",
     "options": {
       "A": "Fragmented",
-      "B": "Networked (Jejaring) karena pembelajar secara proaktif menyaring dan mengintegrasikan pengetahuan dari berbagai sumber pakar dan jaringan eksternal",
+      "B": "Networked (Jejaring)",
       "C": "Webbed",
       "D": "Sequenced",
       "E": "Connected"
@@ -697,10 +697,10 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "module": "Modul 3: Pemetaan KD & Jaringan Tema",
     "prompt": "Ketika memetakan subtema untuk satu semester penuh di kelas III, mengapa guru perlu menyelaraskan urutan subtema dengan kalender peristiwa alam maupun sosial setempat (misalnya subtema cuaca/musim atau panen raya)?",
     "options": {
-      "A": "Karena kalender pembelajaran terpadu tidak boleh berbeda antarsekolah di seluruh Indonesia",
-      "B": "Agar guru tidak perlu menyiapkan media gambar apa pun sepanjang tahun ajaran",
-      "C": "Agar siswa dapat libur lebih lama selama musim hujan dan musim panen tiba",
-      "D": "Karena buku tulis tematik hanya dicetak pada bulan-bulan tertentu setiap tahun",
+      "A": "Karena kalender pembelajaran terpadu tidak boleh berbeda antarsekolah di berbagai Indonesia, dengan menekankan keseragaman pengerjaan tugas individu",
+      "B": "Agar guru tidak perlu menyiapkan media gambar apa pun sepanjang tahun ajaran, untuk menjaga ketertiban pelaksanaan jam pelajaran reguler di dalam ruang kelas SD",
+      "C": "Agar siswa dapat libur lebih lama selama musim hujan dan musim panen tiba, sesuai urutan penyajian materi ajar terstruktur pada buku teks pegangan utama kelas",
+      "D": "Karena buku tulis tematik hanya dicetak pada bulan-bulan tertentu setiap tahun, mengikuti pola pengajaran klasikal yang berpusat pada penjelasan lisan dari guru",
       "E": "Agar konteks belajar yang dibahas di kelas terjadi berbarengan dengan fenomena nyata yang sedang diamati dan dialami anak di lingkungannya"
     },
     "correctAnswer": "E",
@@ -713,9 +713,9 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "prompt": "Salah satu kesalahan umum saat merumuskan tujuan pembelajaran tematik adalah menuliskan \"Siswa dapat membuat diorama ekosistem dengan tepat\" sebagai tujuan tunggal untuk tiga mata pelajaran sekaligus. Agar tepat kaidah perumusan tujuan terpadu, revisi terbaik adalah ...",
     "options": {
       "A": "menghapus kegiatan membuat diorama dan menggantinya dengan ulangan lisan",
-      "B": "membiarkan tujuan tersebut apa adanya karena pembuatan karya sudah mewakili semua ilmu",
-      "C": "merinci tujuan ketercapaian konsep dan keterampilan setiap muatan yang terwujud dalam diorama (misal menganalisis interaksi rantai makanan, menyusun kartu keterangan baku, dan merancang komposisi tiga dimensi)",
-      "D": "mengganti kata \"membuat\" dengan kata \"melihat\" agar tujuan lebih mudah dicapai semua siswa",
+      "B": "membiarkan tujuan tersebut apa adanya karena pembuatan karya sudah mewakili sebagian besar ilmu",
+      "C": "merinci tujuan ketercapaian konsep dan keterampilan setiap muatan yang terwujud dalam diorama",
+      "D": "mengganti kata \"membuat\" dengan kata \"melihat\" agar tujuan lebih mudah dicapai sebagian besar siswa",
       "E": "membatasi pembuatan diorama hanya untuk lima siswa berperingkat teratas di kelas"
     },
     "correctAnswer": "C",
@@ -724,17 +724,17 @@ export const SPGK4411_QUESTIONS: Question[] = [
   {
     "id": "SPGK4411-49",
     "number": 49,
-    "module": "Modul 5: Pelaksanaan & Pengelolaan Pembelajaran Tematik di Kelas",
-    "prompt": "Untuk menumbuhkan kemandirian belajar dan rasa memiliki siswa dalam kelas tematik terintegrasi, pemanfaatan dinding kelas (learning wall) terbaik adalah ...",
+    "module": "Modul 4: Perencanaan RPP / Modul Ajar Tematik Terintegrasi",
+    "prompt": "\"Perencanaan kurikulum dan pembelajaran terpadu paling efektif apabila dirancang mundur (Backward Design): mulai dari menetapkan hasil pemahaman mendalam yang diinginkan, menentukan bukti asesmen autentik yang diterima, baru merancang pengalaman belajarnya.\" Gagasan Understanding by Design (UbD) tersebut merupakan pandangan dari ...",
     "options": {
-      "A": "menampilkan peta konsep tema yang terus berkembang, kosakata baru temuan siswa, pertanyaan rasa ingin tahu kelas, serta galeri proses karya siswa",
-      "B": "membiarkan seluruh dinding kelas kosong putih agar siswa tidak menoleh ke samping",
-      "C": "menempelkan daftar peringkat nilai ulangan harian siswa beserta peringkat terbawah",
-      "D": "memajang hanya poster buatan toko komersial yang dibeli sekolah sejak lima tahun lalu",
-      "E": "memasang peraturan tata tertib larangan berbicara dengan huruf berukuran raksasa"
+      "A": "Grant Wiggins dan Jay McTighe",
+      "B": "Ivan Pavlov dan John Watson",
+      "C": "Carl Rogers dan Abraham Maslow",
+      "D": "Gregor Mendel dan Hugo de Vries",
+      "E": "Henri Fayol dan Max Weber"
     },
     "correctAnswer": "A",
-    "explanation": "Dinding belajar interaktif mendokumentasikan perjalanan berpikir dan karya siswa dalam satu tema sebagai sumber rujukan hidup bersama."
+    "explanation": "Grant Wiggins dan Jay McTighe mengembangkan kerangka Backward Design / Understanding by Design (UbD) agar guru tidak sekadar menyusun aktivitas kelas tanpa kejelasan bukti pemahaman autentik yang dituju."
   },
   {
     "id": "SPGK4411-50",
@@ -742,11 +742,11 @@ export const SPGK4411_QUESTIONS: Question[] = [
     "module": "Modul 6: Asesmen Autentik dalam Pembelajaran Tematik Terintegrasi",
     "prompt": "Setelah menuntaskan satu tema penuh selama tiga minggu, hasil analisis asesmen menunjukkan 40% siswa masih lemah dalam menyimpulkan informasi teks bacaan sekaligus menafsirkan diagram batang sederhana. Langkah tindak lanjut reflektif guru sebelum berpindah ke tema berikutnya adalah ...",
     "options": {
-      "A": "mengabaikan temuan tersebut dan mengebut materi tema baru agar target buku teks habis tepat waktu",
-      "B": "mengulang persis seluruh tiga minggu tema lama tanpa mengubah metode mengajar sedikit pun",
-      "C": "memberikan tugas menyalin 10 diagram batang dari koran sebagai hukuman akhir pekan",
+      "A": "mengabaikan temuan tersebut dan mengebut materi tema baru agar target buku teks habis tepat waktu, mengikuti pola pengajaran klasikal yang berpusat pada penjelasan lisan dari guru",
+      "B": "mengulang persis berbagai tiga minggu tema lama tanpa mengubah metode mengajar sedikit pun, untuk menjaga ketertiban pelaksanaan jam pelajaran reguler di dalam ruang kelas SD",
+      "C": "memberikan tugas menyalin 10 diagram batang dari koran sebagai hukuman akhir pekan, berdasarkan target skor tes tertulis akhir tema",
       "D": "merancang kegiatan penguatan/remedial terpadu singkat pada awal tema baru yang melatih membaca informasi diagram batang secara terbimbing dalam kelompok kecil",
-      "E": "menurunkan kriteria ketuntasan menjadi 20 agar seluruh siswa tampak tuntas di atas kertas"
+      "E": "menurunkan kriteria ketuntasan menjadi 20 agar berbagai siswa tampak tuntas di atas kertas, sesuai urutan materi pada buku teks utama kelas"
     },
     "correctAnswer": "D",
     "explanation": "Tindak lanjut hasil asesmen tematik dilakukan melalui penguatan terarah pada keterampilan lintas bidang yang masih lemah menggunakan pendekatan scaffolding."

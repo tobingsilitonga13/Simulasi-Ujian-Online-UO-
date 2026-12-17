@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="Logo SMAN 1 Banyuasin III">
+  <defs>
+    <clipPath id="sma-clip">
+      <path d="M36 12 H164 L182 30 V134 C182 174 142 198 100 212 C58 198 18 174 18 134 V30 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#sma-clip)">
+    <!-- Sky Blue & White Rays -->
+    <rect x="0" y="0" width="200" height="220" fill="#009FE3"/>
+    <polygon points="100,108 18,44 18,76" fill="#FFFFFF"/>
+    <polygon points="100,108 182,44 182,76" fill="#FFFFFF"/>
+    <polygon points="100,108 88,215 112,215" fill="#FFFFFF"/>
+    <polygon points="100,108 26,178 48,194" fill="#FFFFFF"/>
+    <polygon points="100,108 174,178 152,194" fill="#FFFFFF"/>
+    <!-- Grey Curved Top Banner -->
+    <path d="M12 10 H188 V50 H12 Z" fill="#8C939A" stroke="#1E293B" stroke-width="2.5"/>
+  </g>
+  <!-- Shield Frame -->
+  <path d="M36 12 H164 L182 30 V134 C182 174 142 198 100 212 C58 198 18 174 18 134 V30 Z" fill="none" stroke="#1E293B" stroke-width="4.5" stroke-linejoin="round"/>
+  <text x="100" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="10.5" fill="#0F172A">SMAN 1 BANYUASIN III</text>
+  <text x="100" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="7.5" fill="#0F172A">SUMATERA SELATAN</text>
+  <!-- Green Banyan Emblem -->
+  <path d="M100 66 C118 66 134 78 136 96 C140 112 126 134 100 144 C74 134 60 112 64 96 C66 78 82 66 100 66 Z" fill="#067D2C"/>
+  <!-- Lit Golden Torch -->
+  <path d="M100 50 C106 56 107 63 100 66 C93 63 94 56 100 50 Z" fill="#F97316"/>
+  <path d="M100 54 C103 58 103 63 100 65 C97 63 97 58 100 54 Z" fill="#FACC15"/>
+  <rect x="94" y="66" width="12" height="5" fill="#B45309"/>
+  <polygon points="96,71 104,71 102,106 98,106" fill="#D97706"/>
+  <!-- Open Book -->
+  <path d="M68 96 Q85 92 100 98 Q115 92 132 96 L136 120 Q116 116 100 123 Q84 116 64 120 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+  <line x1="100" y1="98" x2="100" y2="122" stroke="#1E293B" stroke-width="2"/>
+  <!-- Cupped Hands -->
+  <path d="M56 122 C54 142 74 156 96 156 L94 146 C78 145 66 135 64 120 Z" fill="#926C3B" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M144 122 C146 142 126 156 104 156 L106 146 C122 145 134 135 136 120 Z" fill="#926C3B" stroke="#1E293B" stroke-width="1.5"/>
+  <!-- Left Floral & Right Padi -->
+  <path d="M52 166 C34 138 30 92 48 64" fill="none" stroke="#15803D" stroke-width="6" stroke-linecap="round"/>
+  <path d="M52 166 C34 138 30 92 48 64" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="2 11"/>
+  <path d="M148 166 C166 138 170 92 152 64" fill="none" stroke="#EAB308" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 8"/>
+  <!-- 1987 Grey Ribbon -->
+  <path d="M40 158 Q100 144 160 158 L154 174 Q100 161 46 174 Z" fill="#8C939A" stroke="#1E293B" stroke-width="2"/>
+  <text x="100" y="169" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="13" fill="#0F172A">1987</text>
+  <!-- Bottom Chain Rings -->
+  <g fill="none" stroke="#1E293B" stroke-width="2">
+    <circle cx="72" cy="184" r="6"/><circle cx="86" cy="187" r="6"/><circle cx="100" cy="188" r="6"/><circle cx="114" cy="187" r="6"/><circle cx="128" cy="184" r="6"/>
+  </g>
+</svg>

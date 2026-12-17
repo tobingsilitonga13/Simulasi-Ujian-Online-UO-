@@ -22,6 +22,9 @@ export interface ThemePalette {
     accentText: string;
     tintBg: string;
     tintBorder: string;
+    panelFrom: string;
+    panelTo: string;
+    panelBorder: string;
   };
 }
 
@@ -30,26 +33,29 @@ export const PALETTE_STORAGE_KEY = 'simulasi-uo-palette-v1';
 export const THEME_PALETTES: ThemePalette[] = [
   {
     id: 'nusantara',
-    name: 'Biru Nusantara',
-    subtitle: 'Biru Akademik & Toska',
-    swatchColors: ['#002868', '#0F766E', '#F5B700'],
+    name: 'Biru & Kuning UT',
+    subtitle: 'Perpaduan Biru & Kuning Bawaan',
+    swatchColors: ['#003B8E', '#1D4ED8', '#EAB308'],
     vars: {
-      pageBg: '#F2F6FC',
-      headerTop: '#001B48',
-      headerMain: '#002868',
-      headerBorder: '#001D4D',
+      pageBg: '#EAF2FF',
+      headerTop: '#00225B',
+      headerMain: '#003B8E',
+      headerBorder: '#002868',
       heroFrom: '#00225B',
-      heroVia: '#0A4DA2',
-      heroTo: '#0D7B83',
+      heroVia: '#1D4ED8',
+      heroTo: '#CA8A04',
       primary: '#003B8E',
       primaryHover: '#002868',
-      secondary: '#0F766E',
-      secondaryHover: '#115E59',
-      accent: '#F5B700',
-      accentHover: '#FFD028',
+      secondary: '#1D4ED8',
+      secondaryHover: '#1E40AF',
+      accent: '#FACC15',
+      accentHover: '#FDE047',
       accentText: '#002868',
       tintBg: '#EFF6FF',
-      tintBorder: '#BFDBFE',
+      tintBorder: '#93C5FD',
+      panelFrom: '#F0F7FF',
+      panelTo: '#FEFCE8',
+      panelBorder: '#93C5FD',
     },
   },
   {
@@ -58,7 +64,7 @@ export const THEME_PALETTES: ThemePalette[] = [
     subtitle: 'Hijau Zamrud & Emas',
     swatchColors: ['#064E3B', '#059669', '#F59E0B'],
     vars: {
-      pageBg: '#F2FBF7',
+      pageBg: '#E6F6EE',
       headerTop: '#022C22',
       headerMain: '#064E3B',
       headerBorder: '#065F46',
@@ -72,8 +78,11 @@ export const THEME_PALETTES: ThemePalette[] = [
       accent: '#FBBF24',
       accentHover: '#FCD34D',
       accentText: '#022C22',
-      tintBg: '#ECFDF5',
-      tintBorder: '#A7F3D0',
+      tintBg: '#E4FBF1',
+      tintBorder: '#6EE7B7',
+      panelFrom: '#EEFCF5',
+      panelTo: '#D7F7E8',
+      panelBorder: '#9EE8C6',
     },
   },
   {
@@ -82,7 +91,7 @@ export const THEME_PALETTES: ThemePalette[] = [
     subtitle: 'Indigo Royal & Sian',
     swatchColors: ['#312E81', '#6D28D9', '#FBBF24'],
     vars: {
-      pageBg: '#F5F4FE',
+      pageBg: '#ECE9FE',
       headerTop: '#1E1B4B',
       headerMain: '#312E81',
       headerBorder: '#3730A3',
@@ -96,8 +105,11 @@ export const THEME_PALETTES: ThemePalette[] = [
       accent: '#FBBF24',
       accentHover: '#FDE047',
       accentText: '#1E1B4B',
-      tintBg: '#EEF2FF',
-      tintBorder: '#C7D2FE',
+      tintBg: '#EAE8FF',
+      tintBorder: '#A5B4FC',
+      panelFrom: '#F3F1FF',
+      panelTo: '#E3DFFE',
+      panelBorder: '#C0B7FD',
     },
   },
   {
@@ -106,7 +118,7 @@ export const THEME_PALETTES: ThemePalette[] = [
     subtitle: 'Merah Maritim & Amber',
     swatchColors: ['#7C2D12', '#C2410C', '#FBBF24'],
     vars: {
-      pageBg: '#FDF8F4',
+      pageBg: '#F9EFE5',
       headerTop: '#431407',
       headerMain: '#7C2D12',
       headerBorder: '#9A3412',
@@ -120,8 +132,11 @@ export const THEME_PALETTES: ThemePalette[] = [
       accent: '#FBBF24',
       accentHover: '#FCD34D',
       accentText: '#431407',
-      tintBg: '#FFF7ED',
-      tintBorder: '#FED7AA',
+      tintBg: '#FFF1E3',
+      tintBorder: '#FDBA74',
+      panelFrom: '#FFF7EE',
+      panelTo: '#FFE9D2',
+      panelBorder: '#FBCFA3',
     },
   },
 ];
@@ -179,5 +194,8 @@ export function applyPaletteToDocument(id: PaletteId): void {
   root.style.setProperty('--theme-accent-text', vars.accentText);
   root.style.setProperty('--theme-tint-bg', vars.tintBg);
   root.style.setProperty('--theme-tint-border', vars.tintBorder);
+  root.style.setProperty('--theme-panel-from', vars.panelFrom);
+  root.style.setProperty('--theme-panel-to', vars.panelTo);
+  root.style.setProperty('--theme-panel-border', vars.panelBorder);
   root.dataset.palette = palette.id;
 }

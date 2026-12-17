@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import { motion } from 'motion/react';
 import {
   Award,
   CheckCircle2,
@@ -8,6 +9,7 @@ import {
   User,
   XCircle,
 } from 'lucide-react';
+import celebrateBadgeAnim from '../assets/lottie/celebrateBadge.json';
 import { AnswersMap, CourseInfo, ProdiId, Question } from '../types/exam';
 import {
   calculateExamResult,
@@ -16,6 +18,8 @@ import {
 } from '../utils/examLogic';
 import { ReflectionSection } from './ReflectionSection';
 import { DeveloperRatingSection } from './DeveloperRatingSection';
+import { LottieIllustration } from './LottieIllustration';
+import { RoughHighlight } from './RoughHighlight';
 
 interface ExamResultsProps {
   course: CourseInfo;
@@ -64,7 +68,7 @@ export const ExamResults: React.FC<ExamResultsProps> = ({
   }, [questions, answers, filter]);
 
   return (
-    <div className="min-h-screen flex flex-col text-slate-900 transition-colors" style={{ backgroundColor: 'var(--theme-page-bg)' }}>
+    <div className="min-h-screen flex flex-col text-slate-900 bg-academic-canvas transition-colors">
       {/* Header */}
       <header
         className="text-white border-b-4 transition-colors"
@@ -92,22 +96,34 @@ export const ExamResults: React.FC<ExamResultsProps> = ({
 
       <main className="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-8 space-y-6">
         {/* Main Score Summary Card */}
-        <section className="bg-white rounded-xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+        <motion.section
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.26, ease: [0.16, 1, 0.3, 1] }}
+          className="bg-white rounded-xl border border-slate-200/90 p-6 sm:p-8 surface-elevated"
+        >
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-6 border-b border-slate-100">
-            <div className="space-y-1.5">
-              <div className="inline-flex items-center gap-2 text-xs font-bold" style={{ color: 'var(--theme-primary)' }}>
-                <Award className="w-4 h-4" style={{ color: 'var(--theme-accent)' }} aria-hidden="true" />
-                <span>Rekapitulasi Hasil Pengerjaan</span>
+            <div className="flex items-start gap-4">
+              <LottieIllustration animationData={celebrateBadgeAnim} className="w-14 h-14 hidden sm:block mt-1" />
+              <div className="space-y-1.5">
+                <div className="inline-flex items-center gap-2 text-xs font-bold" style={{ color: 'var(--theme-primary)' }}>
+                  <Award className="w-4 h-4" style={{ color: 'var(--theme-accent)' }} aria-hidden="true" />
+                  <span>Rekapitulasi Hasil Pengerjaan</span>
+                </div>
+                <h2 className="font-display text-2xl sm:text-3xl font-bold text-slate-900">
+                  Selamat Menyelesaikan Ujian,{' '}
+                  <RoughHighlight type="underline" color="var(--theme-accent)" strokeWidth={3} delay={200}>
+                    {studentName}
+                  </RoughHighlight>
+                </h2>
+                <p className="text-sm text-slate-600 tabular-nums">
+                  Waktu digunakan: {formatRemainingTime(elapsedSeconds)} · Total soal: {summary.totalQuestions} butir
+                </p>
               </div>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
-                Selamat Menyelesaikan Ujian, {studentName}
-              </h2>
-              <p className="text-sm text-slate-600 tabular-nums">
-                Waktu digunakan: {formatRemainingTime(elapsedSeconds)} · Total soal: {summary.totalQuestions} butir
-              </p>
             </div>
 
-            <div
+            <motion.div
+              whileHover={{ scale: 1.03, transition: { duration: 0.16 } }}
               className="text-white rounded-xl px-6 py-4 text-center border-2 shrink-0"
               style={{
                 backgroundColor: 'var(--theme-header-main)',
@@ -122,12 +138,12 @@ export const ExamResults: React.FC<ExamResultsProps> = ({
               >
                 {summary.examScore}
               </p>
-            </div>
+            </motion.div>
           </div>
 
           {/* 4-Metric Strip */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6">
-            <div className="p-4 rounded-lg bg-emerald-50 border border-emerald-200">
+            <motion.div whileHover={{ y: -3, transition: { duration: 0.15 } }} className="p-4 rounded-lg bg-emerald-50 border border-emerald-200">
               <div className="flex items-center gap-1.5 text-xs font-semibold text-emerald-800">
                 <CheckCircle2 className="w-4 h-4" aria-hidden="true" />
                 <span>Jawaban Benar</span>
@@ -135,9 +151,9 @@ export const ExamResults: React.FC<ExamResultsProps> = ({
               <p data-testid="correct-count" className="font-mono-tabular text-2xl font-extrabold text-emerald-900 mt-1">
                 {summary.correctCount} / {summary.totalQuestions}
               </p>
-            </div>
+            </motion.div>
 
-            <div className="p-4 rounded-lg bg-rose-50 border border-rose-200">
+            <motion.div whileHover={{ y: -3, transition: { duration: 0.15 } }} className="p-4 rounded-lg bg-rose-50 border border-rose-200">
               <div className="flex items-center gap-1.5 text-xs font-semibold text-rose-800">
                 <XCircle className="w-4 h-4" aria-hidden="true" />
                 <span>Jawaban Salah</span>
@@ -145,9 +161,9 @@ export const ExamResults: React.FC<ExamResultsProps> = ({
               <p className="font-mono-tabular text-2xl font-extrabold text-rose-900 mt-1">
                 {summary.wrongCount}
               </p>
-            </div>
+            </motion.div>
 
-            <div className="p-4 rounded-lg bg-slate-50 border border-slate-200">
+            <motion.div whileHover={{ y: -3, transition: { duration: 0.15 } }} className="p-4 rounded-lg bg-slate-50 border border-slate-200">
               <div className="flex items-center gap-1.5 text-xs font-semibold text-slate-600">
                 <MinusCircle className="w-4 h-4" aria-hidden="true" />
                 <span>Tidak Dijawab</span>
@@ -155,14 +171,14 @@ export const ExamResults: React.FC<ExamResultsProps> = ({
               <p className="font-mono-tabular text-2xl font-extrabold text-slate-800 mt-1">
                 {summary.unansweredCount}
               </p>
-            </div>
+            </motion.div>
 
-            <div className="p-4 rounded-lg bg-[#EFF6FF] border border-blue-200">
+            <motion.div whileHover={{ y: -3, transition: { duration: 0.15 } }} className="p-4 rounded-lg bg-[#EFF6FF] border border-blue-200">
               <p className="text-xs font-semibold text-[#003B8E]">Ketepatan Jawaban</p>
               <p className="font-mono-tabular text-2xl font-extrabold text-[#002868] mt-1">
                 {Math.round((summary.correctCount / summary.totalQuestions) * 100)}%
               </p>
-            </div>
+            </motion.div>
           </div>
 
           {/* Primary Actions: Retake Exam & Back Home */}
@@ -189,7 +205,7 @@ export const ExamResults: React.FC<ExamResultsProps> = ({
               <span>Kembali ke Halaman Awal</span>
             </button>
           </div>
-        </section>
+        </motion.section>
 
         {/* Weighted Final Grade Simulator (50/50 TTM or 60/40 Praktik) */}
         <section className="bg-white rounded-xl border border-slate-200 p-6 sm:p-8 shadow-sm">
@@ -268,7 +284,7 @@ export const ExamResults: React.FC<ExamResultsProps> = ({
               <h3 className="text-lg font-bold text-[#002868]">
                 Tinjauan Jawaban &amp; Pembahasan ({questions.length} Butir)
               </h3>
-              <p className="text-sm text-slate-600">
+              <p className="text-sm text-slate-600 leading-relaxed prose-justify">
                 Periksa kembali setiap jawaban beserta kunci dan pembahasan materi BMP.
               </p>
             </div>
@@ -338,13 +354,13 @@ export const ExamResults: React.FC<ExamResultsProps> = ({
                       )}
                     </div>
 
-                    <p className="text-sm sm:text-base font-semibold text-slate-900 leading-relaxed">
+                    <p className="text-sm sm:text-base font-semibold text-slate-900 leading-relaxed whitespace-pre-line prose-justify">
                       {q.prompt}
                     </p>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm">
                       <div
-                        className={`p-3 rounded-lg border ${
+                        className={`p-3 rounded-lg border leading-relaxed prose-justify ${
                           isEmpty
                             ? 'bg-slate-50 border-slate-200 text-slate-600'
                             : isCorrect
@@ -356,13 +372,13 @@ export const ExamResults: React.FC<ExamResultsProps> = ({
                         {chosen ? `${chosen}. ${q.options[chosen]}` : 'Belum dipilih'}
                       </div>
 
-                      <div className="p-3 rounded-lg border bg-emerald-50/70 border-emerald-200 text-emerald-950">
+                      <div className="p-3 rounded-lg border bg-emerald-50/70 border-emerald-200 text-emerald-950 leading-relaxed prose-justify">
                         <span className="font-bold">Kunci Jawaban: </span>
                         {q.correctAnswer}. {q.options[q.correctAnswer]}
                       </div>
                     </div>
 
-                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed bg-[#F4F7FB] p-3 rounded-lg">
+                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed prose-justify bg-[#F4F7FB] p-3 rounded-lg">
                       <strong className="text-slate-800">Pembahasan:</strong> {q.explanation}
                     </p>
                   </article>
