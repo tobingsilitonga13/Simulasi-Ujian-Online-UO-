@@ -680,7 +680,7 @@ export const WelcomeEntryGate: React.FC<WelcomeEntryGateProps> = ({
                             setReflectionAnswer(e.target.value);
                             if (errorMsg) setErrorMsg(null);
                           }}
-                          placeholder="Ceritakan singkat di sini ya... (terpantau oleh pengembang untuk menyapa dan menyemangati peserta)"
+                          placeholder="Ceritakan singkat di sini ya 😀"
                           className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-slate-900 placeholder:text-slate-400 bg-white resize-y focus:outline-none focus:ring-2 focus:border-[#003B8E] focus:ring-[#003B8E]/20"
                         />
                       </div>

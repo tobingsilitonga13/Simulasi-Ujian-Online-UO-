@@ -345,6 +345,51 @@ const MOOD_PROMPTS: Record<CheckinMoodId, (dayName: string) => string> = {
     `pasti aktivitasmu lagi padat banget—hal apa yang bikin kamu capek di hari ${day} ini? Jangan lupa istirahat sebentar ya.`,
 };
 
+const MOOD_CLOSINGS: Record<CheckinMoodId, { returning: string; first: string }> = {
+  bersyukur: {
+    returning:
+      'Senang sekali rasanya kamu berkunjung lagi ke sini, semoga dalam keberkahan ya 😀.',
+    first:
+      'Senang sekali rasanya kamu mampir ke sini, semoga rasa syukurmu terus mengalir dan dimudahkan belajarnya ya 😀.',
+  },
+  bahagia: {
+    returning:
+      'Asyik banget lihat kamu balik lagi dengan aura positif—semoga kebahagiaanmu hari ini bikin belajarmu makin lancar 😄!',
+    first:
+      'Ikut senang dengarnya! Semoga mood bagus ini bikin semua materi dan latihan hari ini gampang nempel ya ✨.',
+  },
+  semangat: {
+    returning:
+      'Keren banget konsistensimu balik lagi ke sini! Gas terus targetmu hari ini sampai tuntas ya 🔥.',
+    first:
+      'Energi positifmu luar biasa! Ayo salurkan semangat itu jadi progres belajar yang nyata hari ini 💪.',
+  },
+  sedih: {
+    returning:
+      'Terima kasih sudah tetap menyempatkan diri mampir lagi walau hati sedang berat—pelan-pelan ya, kamu nggak sendirian 🤍.',
+    first:
+      'Nggak apa-apa banget kalau hari ini terasa berat. Ambil napas sejenak, semoga suasana hatimu lekas membaik dan tenang lagi 🌷.',
+  },
+  bingung: {
+    returning:
+      'Senang kamu kembali mencari titik terang di sini—kita urai satu per satu pelan-pelan sampai semuanya terasa jelas ya 🌱.',
+    first:
+      'Wajar banget kalau sesekali merasa bingung saat belajar. Yuk pelan-pelan rapikan fokusmu, nanti pasti ketemu alurnya 🙂.',
+  },
+  ragu: {
+    returning:
+      'Terima kasih sudah kembali melangkah hari ini—keraguan itu pelan-pelan akan hilang begitu kamu mencoba selangkah demi selangkah 🙌.',
+    first:
+      'Rasa ragu di awal itu manusiawi kok. Percaya sama prosesmu hari ini, mulai dari langkah kecil dulu ya 🌟.',
+  },
+  lelah: {
+    returning:
+      'Hebat banget kamu masih menyempatkan mampir di tengah rasa lelah—kerjakan secukupnya lalu jangan lupa istirahat ya ☕.',
+    first:
+      'Terima kasih sudah bertahan sejauh ini! Nggak perlu buru-buru, kerjakan semampunya dan tetap jaga kesehatanmu ya 🫶.',
+  },
+};
+
 export function buildContextualCheckinGreeting(params: {
   studentName: string;
   mood: CheckinMoodId;
@@ -356,10 +401,8 @@ export function buildContextualCheckinGreeting(params: {
   const greeting = getIndonesianTimeGreeting(now);
   const dayName = getIndonesianDayName(now);
   const moodQuestion = MOOD_PROMPTS[params.mood](dayName);
-  const visitSentence =
-    (params.visitCount ?? 2) > 1
-      ? 'Senang sekali rasanya kamu berkunjung lagi ke sini, semoga dalam keberkahan ya 😀.'
-      : 'Senang sekali rasanya kamu berkunjung ke sini, semoga dalam keberkahan dan dimudahkan belajarnya ya 😀.';
+  const closings = MOOD_CLOSINGS[params.mood];
+  const visitSentence = (params.visitCount ?? 2) > 1 ? closings.returning : closings.first;
 
   return `${greeting} ${cleanName}, ${moodQuestion} ${visitSentence}`;
 }

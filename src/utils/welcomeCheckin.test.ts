@@ -67,6 +67,15 @@ test('buildContextualCheckinGreeting adapts to name, mood, weekday, time of day,
   });
   assert.match(worriedGreeting, /^Selamat Malam Budi,/);
   assert.match(worriedGreeting, /bingung di hari Kamis ini/);
+  assert.doesNotMatch(worriedGreeting, /keberkahan/);
+
+  const happyGreeting = buildContextualCheckinGreeting({
+    studentName: 'Sari',
+    mood: 'bahagia',
+    visitCount: 2,
+    now: thursdayNight,
+  });
+  assert.notEqual(happyGreeting.split('? ').pop(), worriedGreeting.split('? ').pop());
 });
 
 test('validateInitialCheckin and buildFirestoreCheckinPayload enforce bounds and clean output', () => {
